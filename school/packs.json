@@ -1,6 +1,6 @@
 {
- "v": 2,
- "updated": "2026-11-23",
+ "v": 3,
+ "updated": "2026-12-07",
  "subjects": [],
  "exhibits": [
   {
@@ -626,12 +626,456 @@
      "Szerokie stopy rozkładają ciężar, więc lądownik stoi pewnie na miękkim pyle."
     ]
    }
+  },
+  {
+   "id": "soap",
+   "sub": "chem",
+   "y": -2800,
+   "e": "🧼",
+   "bg": "#E6F4FF",
+   "svg": "<g class=\"deco\" stroke=\"none\"><circle cx=\"34\" cy=\"40\" r=\"4\" fill=\"#BFE3FF\"/><circle cx=\"270\" cy=\"30\" r=\"5\" fill=\"#BFE3FF\"/><circle cx=\"280\" cy=\"120\" r=\"3.5\" fill=\"#BFE3FF\"/></g>\n<g data-p=\"pot\"><path d=\"M24 118 H124 C124 170 112 200 74 200 C36 200 24 170 24 118 Z\" fill=\"#B9C3CF\"/><ellipse cx=\"74\" cy=\"118\" rx=\"54\" ry=\"10\" fill=\"#D6DEE6\"/><ellipse cx=\"74\" cy=\"118\" rx=\"44\" ry=\"6\" fill=\"#FFF3C4\" stroke=\"none\"/><path d=\"M96 120 L118 64\" stroke=\"#8B5E3C\" stroke-width=\"7\"/><circle cx=\"119\" cy=\"61\" r=\"6\" fill=\"#C99A6B\"/><path d=\"M40 140 C40 160 46 176 58 186\" stroke=\"#E9EEF3\" stroke-width=\"5\"/></g>\n<g data-p=\"mould\"><rect x=\"150\" y=\"184\" width=\"126\" height=\"40\" rx=\"8\" fill=\"#E0B98A\"/><path d=\"M192 190 V218 M234 190 V218\" stroke=\"#B07A4F\" stroke-width=\"3\"/><rect x=\"156\" y=\"190\" width=\"30\" height=\"10\" rx=\"3\" fill=\"#FFE3EF\" stroke=\"none\"/><rect x=\"198\" y=\"190\" width=\"30\" height=\"10\" rx=\"3\" fill=\"#FFE3EF\" stroke=\"none\"/><rect x=\"240\" y=\"190\" width=\"30\" height=\"10\" rx=\"3\" fill=\"#FFE3EF\" stroke=\"none\"/></g>\n<g data-p=\"bar\" class=\"a-bob\"><rect x=\"158\" y=\"112\" width=\"110\" height=\"58\" rx=\"18\" fill=\"#FFC9DE\"/><path d=\"M172 124 H196\" stroke=\"#FFFFFF\" stroke-width=\"4\"/><circle cx=\"198\" cy=\"144\" r=\"3.5\" fill=\"#3A2E4F\" stroke=\"none\"/><circle cx=\"228\" cy=\"144\" r=\"3.5\" fill=\"#3A2E4F\" stroke=\"none\"/><path d=\"M206 152 Q213 158 220 152\" stroke-width=\"2.5\"/><circle cx=\"188\" cy=\"153\" r=\"5\" fill=\"#FF9EC1\" stroke=\"none\"/><circle cx=\"238\" cy=\"153\" r=\"5\" fill=\"#FF9EC1\" stroke=\"none\"/></g>\n<g data-p=\"foam\"><path d=\"M166 114 C160 100 176 90 186 98 C190 84 210 84 214 96 C222 86 240 88 242 100 C254 96 264 106 258 114 Z\" fill=\"#FFFFFF\"/></g>\n<g data-p=\"bubbles\"><g class=\"a-float\"><circle cx=\"186\" cy=\"62\" r=\"16\" fill=\"#DDF1FF\"/><path d=\"M178 56 Q181 51 186 50\" stroke=\"#FFFFFF\" stroke-width=\"3\"/></g><g class=\"a-float d2\"><circle cx=\"232\" cy=\"44\" r=\"22\" fill=\"#E7DDFF\"/><path d=\"M221 36 Q225 29 232 28\" stroke=\"#FFFFFF\" stroke-width=\"3\"/></g><g class=\"a-float d3\"><circle cx=\"150\" cy=\"30\" r=\"11\" fill=\"#D8F5E8\"/></g><g class=\"a-float d1\"><circle cx=\"268\" cy=\"78\" r=\"9\" fill=\"#FFE8F1\"/></g></g>",
+   "en": {
+    "n": "Soap",
+    "w": "about 2800 BC · Mesopotamia",
+    "who": "people of ancient Mesopotamia",
+    "i": "Soap helps us wash away dirt and germs. Almost five thousand years ago, people in Mesopotamia, in what is now Iraq, were already making a kind of soap by cooking fat with wood ash. Soap is still made in a very similar way today!",
+    "m": [
+     [
+      "🫒",
+      "fat or oil",
+      "Animal fat or plant oil, like olive oil, is the main part of every soap."
+     ],
+     [
+      "🪵",
+      "wood ash",
+      "Ash from burnt wood, soaked in water, makes a strong liquid that changes fat into soap."
+     ],
+     [
+      "💧",
+      "water",
+      "Water mixes everything together, and later helps soap make lovely foam."
+     ]
+    ],
+    "s": [
+     [
+      "Fat or oil goes into a big pot with ash water. Soap makers stir and warm it for a long time.",
+      "pot"
+     ],
+     [
+      "The thick, gloopy mixture is poured into a mould to set.",
+      "mould"
+     ],
+     [
+      "When it is firm, it is cut into bars and left to dry for a few weeks.",
+      "bar"
+     ],
+     [
+      "Rub the soap with water, and look: foam and bubbles!",
+      "foam bubbles"
+     ]
+    ],
+    "p": {
+     "pot": [
+      "Pot",
+      "Here fat and ash water are cooked together. Slowly they change into something brand new: soap! A change like this is called a chemical reaction."
+     ],
+     "mould": [
+      "Mould",
+      "The warm, runny soap is poured into a wooden box and left to go firm, a bit like a jelly."
+     ],
+     "bar": [
+      "Bar of soap",
+      "The bar dries for a few weeks, so it becomes hard and gentle on your skin."
+     ],
+     "foam": [
+      "Foam",
+      "Foam is lots and lots of tiny bubbles squashed together. It helps to carry the dirt away."
+     ],
+     "bubbles": [
+      "Bubbles",
+      "Every tiny bit of soap has two ends. One end loves water, and the other loves grease. The grease-loving ends grab the dirt, and the water rinses it away!"
+     ]
+    },
+    "q": [
+     "How does soap help to wash away greasy dirt?",
+     "it grabs the grease so water can rinse it away",
+     "it paints over the dirt",
+     "it tells the dirt a joke",
+     "One end of each soap bit holds on to grease, and the other end holds on to water, so the dirt gets washed away."
+    ]
+   },
+   "pl": {
+    "n": "Mydło",
+    "w": "ok. 2800 p.n.e. · Mezopotamia",
+    "who": "mieszkańcy starożytnej Mezopotamii",
+    "i": "Mydło pomaga nam zmyć brud i zarazki. Już prawie pięć tysięcy lat temu ludzie w Mezopotamii, tam gdzie dziś leży Irak, robili coś w rodzaju mydła, gotując tłuszcz z popiołem drzewnym. Dzisiaj mydło powstaje w bardzo podobny sposób!",
+    "m": [
+     [
+      "🫒",
+      "tłuszcz albo olej",
+      "Tłuszcz zwierzęcy albo olej roślinny, na przykład oliwa, to najważniejsza część każdego mydła."
+     ],
+     [
+      "🪵",
+      "popiół drzewny",
+      "Popiół ze spalonego drewna, namoczony w wodzie, daje mocny płyn, który zamienia tłuszcz w mydło."
+     ],
+     [
+      "💧",
+      "woda",
+      "Woda łączy wszystko razem, a później pomaga mydłu robić piękną pianę."
+     ]
+    ],
+    "s": [
+     [
+      "Tłuszcz albo olej trafia do dużego garnka razem z wodą z popiołu. Mydlarze długo to mieszają i podgrzewają.",
+      "pot"
+     ],
+     [
+      "Gęstą, ciągnącą się masę wlewa się do formy, żeby stężała.",
+      "mould"
+     ],
+     [
+      "Kiedy stwardnieje, kroi się ją na kostki i zostawia na kilka tygodni do wyschnięcia.",
+      "bar"
+     ],
+     [
+      "Potrzyj mydło wodą i patrz: piana i bańki!",
+      "foam bubbles"
+     ]
+    ],
+    "p": {
+     "pot": [
+      "Garnek",
+      "Tu gotuje się tłuszcz z wodą z popiołu. Powoli zmieniają się w coś zupełnie nowego: w mydło! Taką przemianę nazywamy reakcją chemiczną."
+     ],
+     "mould": [
+      "Forma",
+      "Ciepłe, płynne mydło wlewa się do drewnianej skrzynki i czeka, aż stężeje, trochę jak galaretka."
+     ],
+     "bar": [
+      "Kostka mydła",
+      "Kostka schnie przez kilka tygodni, dzięki czemu robi się twarda i delikatna dla skóry."
+     ],
+     "foam": [
+      "Piana",
+      "Piana to mnóstwo malutkich baniek ściśniętych razem. Pomaga wynieść brud."
+     ],
+     "bubbles": [
+      "Bańki",
+      "Każdy malutki kawałeczek mydła ma dwa końce. Jeden lubi wodę, a drugi tłuszcz. Końce, które lubią tłuszcz, łapią brud, a woda go spłukuje!"
+     ]
+    },
+    "q": [
+     "Jak mydło pomaga zmyć tłusty brud?",
+     "łapie tłuszcz, a woda go spłukuje",
+     "zamalowuje brud farbą",
+     "opowiada brudowi dowcip",
+     "Jeden koniec każdego kawałeczka mydła trzyma się tłuszczu, a drugi wody, więc brud spływa razem z wodą."
+    ]
+   }
+  },
+  {
+   "id": "hourglass",
+   "sub": "math",
+   "y": 1338,
+   "e": "⏳",
+   "bg": "#FFF4DC",
+   "svg": "<g class=\"deco a-tw\" stroke=\"none\"><path d=\"M54 60 L58 70 L68 74 L58 78 L54 88 L50 78 L40 74 L50 70 Z\" fill=\"#FFD43B\"/></g>\n<g class=\"deco a-tw d2\" stroke=\"none\"><path d=\"M248 150 L251 158 L259 161 L251 164 L248 172 L245 164 L237 161 L245 158 Z\" fill=\"#FFD43B\"/><circle cx=\"252\" cy=\"60\" r=\"4\" fill=\"#FFE08A\"/><circle cx=\"48\" cy=\"170\" r=\"4\" fill=\"#FFE08A\"/></g>\n<g data-p=\"top\"><path d=\"M108 38 H192 C192 82 162 100 155 120 H145 C138 100 108 82 108 38 Z\" fill=\"#EAF6FF\"/><path d=\"M120 48 C121 66 128 78 136 88\" stroke=\"#FFFFFF\" stroke-width=\"4\"/></g>\n<g data-p=\"bottom\"><path d=\"M145 120 H155 C162 140 192 158 192 202 H108 C108 158 138 140 145 120 Z\" fill=\"#EAF6FF\"/><path d=\"M120 190 C120 176 124 166 130 158\" stroke=\"#FFFFFF\" stroke-width=\"4\"/></g>\n<g data-p=\"sand\"><path d=\"M128 76 H172 C168 88 160 96 152 106 H148 C140 96 132 88 128 76 Z\" fill=\"#F7C873\"/><path d=\"M114 200 C118 178 138 170 150 168 C162 170 182 178 186 200 Z\" fill=\"#F7C873\"/><path d=\"M150 108 V166\" stroke=\"#E9A93F\" stroke-width=\"3\" class=\"a-shine\"/><circle cx=\"150\" cy=\"140\" r=\"2\" fill=\"#E9A93F\" stroke=\"none\" class=\"a-shine d1\"/></g>\n<g data-p=\"neck\"><rect x=\"134\" y=\"113\" width=\"32\" height=\"14\" rx=\"7\" fill=\"#FFD8A8\"/></g>\n<g data-p=\"frame\"><rect x=\"82\" y=\"20\" width=\"136\" height=\"20\" rx=\"8\" fill=\"#C99A6B\"/><rect x=\"82\" y=\"200\" width=\"136\" height=\"20\" rx=\"8\" fill=\"#C99A6B\"/><rect x=\"88\" y=\"40\" width=\"12\" height=\"160\" rx=\"6\" fill=\"#DDB287\"/><rect x=\"200\" y=\"40\" width=\"12\" height=\"160\" rx=\"6\" fill=\"#DDB287\"/><circle cx=\"94\" cy=\"120\" r=\"7\" fill=\"#B07A4F\"/><circle cx=\"206\" cy=\"120\" r=\"7\" fill=\"#B07A4F\"/></g>",
+   "en": {
+    "n": "Hourglass",
+    "w": "1300s · Europe",
+    "who": "unknown glassmakers",
+    "i": "An hourglass is a clock made of sand. People in Europe were using hourglasses in the 1300s, and the oldest picture of one that we know is in a painting from 1338 in Siena, Italy. Turn it over, and the sand always takes the same time to run through!",
+    "m": [
+     [
+      "🫙",
+      "glass",
+      "Clear glass lets you watch the sand and see how much time is left."
+     ],
+     [
+      "🏖️",
+      "very fine sand",
+      "The grains must be tiny, dry and smooth. Some makers even used crushed marble or powdered eggshells!"
+     ],
+     [
+      "🪵",
+      "wood",
+      "A wooden frame keeps the delicate glass safe and lets the hourglass stand up."
+     ]
+    ],
+    "s": [
+     [
+      "First, a glassmaker shapes two round glass bulbs, joined by a very narrow neck.",
+      "top bottom neck"
+     ],
+     [
+      "Fine, dry sand is poured in. It must have no lumps, so it runs smoothly.",
+      "sand"
+     ],
+     [
+      "The glass is closed up and put inside a sturdy frame.",
+      "frame"
+     ],
+     [
+      "Turn it upside down and watch the sand trickle. When the top is empty, the time is up!",
+      ""
+     ]
+    ],
+    "p": {
+     "top": [
+      "Top bulb",
+      "This bulb holds the sand at the start. When it is empty, the time is finished."
+     ],
+     "bottom": [
+      "Bottom bulb",
+      "The sand falls into this bulb and makes a little hill. Then you turn the hourglass over and start again."
+     ],
+     "neck": [
+      "Neck",
+      "The tiny gap in the middle lets only a few grains through at a time. A wider neck would make the time shorter."
+     ],
+     "sand": [
+      "Sand",
+      "The same amount of sand falls through every time, so the hourglass measures the same amount of time again and again. That is measuring!"
+     ],
+     "frame": [
+      "Frame",
+      "The frame protects the glass. Sailors kept hourglasses on ships, because the sand still runs at the same speed when the ship rocks on the waves."
+     ]
+    },
+    "q": [
+     "Why did sailors like to use hourglasses on ships?",
+     "they keep working even when the ship rocks",
+     "they can catch fish",
+     "they sing sea songs",
+     "Rocking waves do not change how fast the sand falls, so sailors could still keep track of time at sea."
+    ]
+   },
+   "pl": {
+    "n": "Klepsydra",
+    "w": "XIV wiek · Europa",
+    "who": "nieznani szklarze",
+    "i": "Klepsydra to zegar z piasku. Ludzie w Europie używali klepsydr już w XIV wieku, a najstarszy znany nam obraz klepsydry pochodzi z malowidła z 1338 roku w Sienie we Włoszech. Odwróć ją, a piasek zawsze przesypie się w tym samym czasie!",
+    "m": [
+     [
+      "🫙",
+      "szkło",
+      "Przez przezroczyste szkło widać piasek i to, ile czasu jeszcze zostało."
+     ],
+     [
+      "🏖️",
+      "bardzo drobny piasek",
+      "Ziarenka muszą być malutkie, suche i gładkie. Niektórzy używali nawet kruszonego marmuru albo zmielonych skorupek jajek!"
+     ],
+     [
+      "🪵",
+      "drewno",
+      "Drewniana rama chroni delikatne szkło i sprawia, że klepsydra może stać."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw szklarz wydmuchuje dwie okrągłe bańki ze szkła, połączone bardzo wąską szyjką.",
+      "top bottom neck"
+     ],
+     [
+      "Do środka wsypuje się drobny, suchy piasek. Nie może mieć grudek, żeby płynął równo.",
+      "sand"
+     ],
+     [
+      "Szkło zamyka się i wkłada do mocnej ramy.",
+      "frame"
+     ],
+     [
+      "Odwróć ją do góry nogami i patrz, jak sypie się piasek. Gdy góra jest pusta, czas minął!",
+      ""
+     ]
+    ],
+    "p": {
+     "top": [
+      "Górna bańka",
+      "Na początku w tej bańce jest cały piasek. Kiedy zrobi się pusta, czas się kończy."
+     ],
+     "bottom": [
+      "Dolna bańka",
+      "Piasek spada do tej bańki i usypuje małą górkę. Potem odwracasz klepsydrę i zaczynasz od nowa."
+     ],
+     "neck": [
+      "Szyjka",
+      "Malutka dziurka pośrodku przepuszcza tylko kilka ziarenek naraz. Gdyby była szersza, czas byłby krótszy."
+     ],
+     "sand": [
+      "Piasek",
+      "Za każdym razem przesypuje się tyle samo piasku, więc klepsydra odmierza wciąż taki sam kawałek czasu. To właśnie jest mierzenie!"
+     ],
+     "frame": [
+      "Rama",
+      "Rama chroni szkło. Żeglarze trzymali klepsydry na statkach, bo piasek sypie się tak samo szybko, nawet gdy statek kołysze się na falach."
+     ]
+    },
+    "q": [
+     "Dlaczego żeglarze lubili klepsydry na statkach?",
+     "działają nawet wtedy, gdy statek się kołysze",
+     "umieją łowić ryby",
+     "śpiewają szanty",
+     "Kołysanie fal nie zmienia tego, jak szybko spada piasek, więc żeglarze mogli mierzyć czas na morzu."
+    ]
+   }
+  },
+  {
+   "id": "harp",
+   "sub": "music",
+   "y": -3000,
+   "e": "🎶",
+   "bg": "#F3EAFF",
+   "svg": "<g class=\"deco\" stroke=\"none\"><g class=\"a-float\"><circle cx=\"262\" cy=\"150\" r=\"7\" fill=\"#B197FC\"/><path d=\"M268 150 V124\" stroke=\"#B197FC\" stroke-width=\"3\"/></g><g class=\"a-float d2\"><circle cx=\"40\" cy=\"80\" r=\"6\" fill=\"#F783AC\"/><path d=\"M45 80 V58 L56 62\" stroke=\"#F783AC\" stroke-width=\"3\"/></g><g class=\"a-float d3\"><circle cx=\"276\" cy=\"40\" r=\"5\" fill=\"#74C0FC\"/><path d=\"M280 40 V22\" stroke=\"#74C0FC\" stroke-width=\"3\"/></g></g>\n<g data-p=\"strings\" class=\"a-vib\"><path d=\"M104 45 V208\" stroke=\"#FF6B6B\" stroke-width=\"2.5\"/><path d=\"M116 45 V196\" stroke=\"#B0A3C9\" stroke-width=\"2.5\"/><path d=\"M128 48 V184\" stroke=\"#B0A3C9\" stroke-width=\"2.5\"/><path d=\"M140 52 V172\" stroke=\"#5C7CFA\" stroke-width=\"2.5\"/><path d=\"M152 57 V160\" stroke=\"#B0A3C9\" stroke-width=\"2.5\"/><path d=\"M164 61 V148\" stroke=\"#B0A3C9\" stroke-width=\"2.5\"/><path d=\"M176 63 V136\" stroke=\"#B0A3C9\" stroke-width=\"2.5\"/><path d=\"M188 62 V124\" stroke=\"#FF6B6B\" stroke-width=\"2.5\"/><path d=\"M200 57 V112\" stroke=\"#B0A3C9\" stroke-width=\"2.5\"/><path d=\"M212 54 V100\" stroke=\"#B0A3C9\" stroke-width=\"2.5\"/><path d=\"M224 56 V88\" stroke=\"#5C7CFA\" stroke-width=\"2.5\"/></g>\n<g data-p=\"soundbox\"><path d=\"M96 214 L232 70 C242 60 256 70 250 84 L118 226 C110 234 90 224 96 214 Z\" fill=\"#E8B985\"/><path d=\"M128 206 L234 92\" stroke=\"#F6D7B0\" stroke-width=\"4\"/><circle cx=\"176\" cy=\"160\" r=\"6\" fill=\"#B07A4F\"/><circle cx=\"206\" cy=\"128\" r=\"5\" fill=\"#B07A4F\"/></g>\n<g data-p=\"pillar\"><rect x=\"70\" y=\"40\" width=\"20\" height=\"178\" rx=\"10\" fill=\"#DDB287\"/><path d=\"M76 60 V200\" stroke=\"#F6D7B0\" stroke-width=\"3\"/><circle cx=\"80\" cy=\"36\" r=\"12\" fill=\"#FFD43B\"/><rect x=\"56\" y=\"212\" width=\"84\" height=\"16\" rx=\"8\" fill=\"#C99A6B\"/></g>\n<g data-p=\"neck\"><path d=\"M84 40 C120 10 160 62 196 44 C216 34 236 40 246 58 L238 70 C228 54 214 50 198 58 C160 78 120 26 88 54 Z\" fill=\"#C99A6B\"/></g>\n<g data-p=\"pins\"><circle cx=\"104\" cy=\"38\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"38\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"41\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"45\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"152\" cy=\"50\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"164\" cy=\"54\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"176\" cy=\"56\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"55\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"50\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"212\" cy=\"47\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/><circle cx=\"224\" cy=\"49\" r=\"3.2\" fill=\"#FFD43B\" stroke-width=\"2\"/></g>",
+   "en": {
+    "n": "Harp",
+    "w": "about 3000 BC · Mesopotamia and Egypt",
+    "who": "ancient musicians",
+    "i": "The harp is one of the oldest musical instruments in the world. About five thousand years ago, musicians in Mesopotamia and Egypt were already plucking harps. Long strings sing low notes, and short strings sing high notes.",
+    "m": [
+     [
+      "🪵",
+      "wood",
+      "Light, thin wood, often spruce, makes the soundbox ring. Strong wood is used for the frame."
+     ],
+     [
+      "🧵",
+      "gut or nylon strings",
+      "The strings must be strong and springy, so they can be pulled tight and still wobble when plucked."
+     ],
+     [
+      "🔩",
+      "metal",
+      "Little metal pins hold and tune the strings. The longest, deepest strings are wrapped in wire."
+     ]
+    ],
+    "s": [
+     [
+      "First, a hollow wooden box is made. It will make the sound big and round.",
+      "soundbox"
+     ],
+     [
+      "A curvy neck and a strong, straight pillar are added, making a big triangle.",
+      "neck pillar"
+     ],
+     [
+      "Little tuning pins are fixed all along the neck.",
+      "pins"
+     ],
+     [
+      "Strings are stretched from the neck down to the box. Pluck them with your fingers and listen!",
+      "strings"
+     ]
+    ],
+    "p": {
+     "strings": [
+      "Strings",
+      "Long strings make low, deep notes. Short strings make high, tinkly notes. A big concert harp has 47 strings, and the red ones are all C notes, which helps the harpist find their way."
+     ],
+     "soundbox": [
+      "Soundbox",
+      "A hollow box with a thin wooden top. It wobbles along with the strings and makes the sound much louder."
+     ],
+     "pillar": [
+      "Pillar",
+      "All the tight strings pull very hard. This strong, straight post stops the harp from bending."
+     ],
+     "neck": [
+      "Neck",
+      "The curvy top of the harp. It holds the top ends of all the strings."
+     ],
+     "pins": [
+      "Tuning pins",
+      "Turning a pin makes a string tighter or looser. A tighter string sounds higher. That is how a harpist tunes the harp."
+     ]
+    },
+    "q": [
+     "Which harp strings play the lowest notes?",
+     "the longest ones",
+     "the shortest ones",
+     "the invisible ones",
+     "Long strings wobble more slowly, and slow wobbles make low, deep sounds."
+    ]
+   },
+   "pl": {
+    "n": "Harfa",
+    "w": "ok. 3000 p.n.e. · Mezopotamia i Egipt",
+    "who": "dawni muzycy",
+    "i": "Harfa to jeden z najstarszych instrumentów na świecie. Już około pięciu tysięcy lat temu muzycy w Mezopotamii i Egipcie szarpali struny harfy. Długie struny śpiewają nisko, a krótkie wysoko.",
+    "m": [
+     [
+      "🪵",
+      "drewno",
+      "Lekkie, cienkie drewno, często świerkowe, sprawia, że pudło pięknie dźwięczy. Na ramę bierze się mocne drewno."
+     ],
+     [
+      "🧵",
+      "struny z jelit albo z nylonu",
+      "Struny muszą być mocne i sprężyste, żeby dało się je mocno naciągnąć, a i tak drgały po szarpnięciu."
+     ],
+     [
+      "🔩",
+      "metal",
+      "Małe metalowe kołki trzymają i stroją struny. Najdłuższe, najniższe struny są owinięte drucikiem."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw robi się puste w środku drewniane pudło. Dzięki niemu dźwięk będzie duży i okrągły.",
+      "soundbox"
+     ],
+     [
+      "Dokłada się wygiętą szyję i mocną, prostą kolumnę. Razem tworzą wielki trójkąt.",
+      "neck pillar"
+     ],
+     [
+      "Wzdłuż szyi mocuje się małe kołki do strojenia.",
+      "pins"
+     ],
+     [
+      "Struny naciąga się od szyi aż do pudła. Szarpnij je palcami i posłuchaj!",
+      "strings"
+     ]
+    ],
+    "p": {
+     "strings": [
+      "Struny",
+      "Długie struny grają nisko i głęboko, a krótkie wysoko i dźwięcznie. Duża harfa koncertowa ma 47 strun, a wszystkie czerwone to dźwięk C. Dzięki temu harfiarz łatwo się nie gubi."
+     ],
+     "soundbox": [
+      "Pudło rezonansowe",
+      "Puste pudło z cienką drewnianą płytą na wierzchu. Drga razem ze strunami i sprawia, że dźwięk jest dużo głośniejszy."
+     ],
+     "pillar": [
+      "Kolumna",
+      "Wszystkie naciągnięte struny bardzo mocno ciągną. Ta mocna, prosta kolumna nie pozwala harfie się wygiąć."
+     ],
+     "neck": [
+      "Szyja",
+      "Wygięta górna część harfy. Trzyma górne końce wszystkich strun."
+     ],
+     "pins": [
+      "Kołki",
+      "Kręcenie kołkiem napina albo luzuje strunę. Mocniej napięta struna gra wyżej. Tak harfiarz stroi harfę."
+     ]
+    },
+    "q": [
+     "Które struny harfy grają najniżej?",
+     "najdłuższe",
+     "najkrótsze",
+     "niewidzialne",
+     "Długie struny drgają wolniej, a wolne drgania dają niski, głęboki dźwięk."
+    ]
+   }
   }
  ],
  "figs": {},
  "newIds": [
-  "thermometer",
-  "butterfly",
-  "moonlander"
+  "soap",
+  "hourglass",
+  "harp"
  ]
 }

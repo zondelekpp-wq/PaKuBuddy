@@ -72,13 +72,14 @@ Figure ids that exist in the app (for `figs`): imhotep, hatshepsut, ahmes, hippo
 - nature: [ ] seed and sprout, [x] butterfly life cycle, [ ] bird's nest, [ ] magnifying glass, [ ] herbarium
 - space: [ ] astrolabe, [ ] space suit, [ ] International Space Station, [ ] Hubble telescope, [x] Moon lander
 - physics: [x] printing press, [ ] steam engine, [ ] bicycle, [ ] windmill, [ ] lever and pulley, [ ] hot-air balloon
-- chem: [ ] soap, [ ] candle, [ ] periodic table card, [ ] paper making, [ ] crystal growing
-- math: [ ] ruler and compass (geometry), [ ] hourglass, [ ] scales and weights, [ ] Ishango bone, [ ] tangram
+- chem: [x] soap, [ ] candle, [ ] periodic table card, [ ] paper making, [ ] crystal growing
+- math: [ ] ruler and compass (geometry), [x] hourglass, [ ] scales and weights, [ ] Ishango bone, [ ] tangram
 - geo: [ ] map of the world (Mercator), [ ] sextant, [ ] lighthouse, [ ] weather vane, [ ] barometer
 - art: [ ] cave painting of Lascaux, [ ] Egyptian bust of Nefertiti, [ ] Girl with a Pearl Earring, [ ] stained-glass window, [ ] potter's wheel
-- music: [ ] drum, [ ] harp, [ ] trumpet, [ ] pipe organ, [ ] guitar, [ ] music box
+- music: [ ] drum, [x] harp, [ ] trumpet, [ ] pipe organ, [ ] guitar, [ ] music box
 
 ## Log
 
 - 2026-11-22: pack v1 – printing press (physics).
 - 2026-11-23: pack v2 – thermometer (body), butterfly life cycle (nature), Moon lander Eagle (space).
+- 2026-12-07: pack v3 – soap (chem), hourglass (math), harp (music).
