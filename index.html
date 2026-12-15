@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>PaKuBuddy</title>
+<title>MaZuZoBuddy</title>
 <meta name="theme-color" content="#E35D96">
 <meta name="description" content="Build a buddy from the inside out: anatomy, jobs, care, stories, music and a time machine. Free, offline, read aloud.">
 <link rel="manifest" href="manifest.webmanifest">
@@ -750,14 +750,14 @@ button:active{transform:scale(.93)}
 
 <section class="screen on" id="start">
   <div class="bgblobs"><i></i><i></i><i></i><i></i></div><div class="float">🐰🐶🐥🐝🐠</div>
-  <h1>PaKu<span>Buddy</span></h1>
+  <h1>MaZuZo<span>Buddy</span></h1>
   <button class="bigbtn" id="go">▶ Let's play!</button>
   <div class="langpick"><button data-lang="en">🇬🇧 English</button><button data-lang="pl">🇵🇱 Polski</button></div>
   <button class="mini gear" style="position:absolute;top:16px;right:18px" aria-label="Settings">⚙️</button>
 </section>
 
 <section class="screen" id="choose">
-  <div class="top"><div class="logo">PaKu<span>Buddy</span></div><div class="sp"></div>
+  <div class="top"><div class="logo">MaZuZo<span>Buddy</span></div><div class="sp"></div>
     <button class="mini" data-act="slow" aria-label="Slower voice">🐢</button><button class="mini" data-act="mute" aria-label="Sound">🔊</button></div>
   <div class="cards" id="cards"></div>
   <div class="bottom"><div class="bubble" data-cap></div><button class="bigbtn hidden" id="pick">Let's build! 🔨</button></div>
@@ -859,7 +859,7 @@ button:active{transform:scale(.93)}
   <div class="bottom"><div class="bubble" data-cap></div></div>
 </section>
 <section class="screen" id="build">
-  <div class="top"><div class="logo">PaKu<span>Buddy</span></div><div class="sp"></div>
+  <div class="top"><div class="logo">MaZuZo<span>Buddy</span></div><div class="sp"></div>
     <button class="mini" data-act="slow" aria-label="Slower voice">🐢</button><button class="mini" data-act="mute" aria-label="Sound">🔊</button><button class="mini tmBtn" aria-label="School">🏫</button><button class="mini" id="reset" aria-label="New buddy">🔄</button><button class="mini gear" aria-label="Settings">⚙️</button></div>
   <div class="build">
     <div class="avpanel" id="avp"><div class="avname" id="avName"></div><div id="av" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:44px 10px 10px"></div>
@@ -888,8 +888,8 @@ button:active{transform:scale(.93)}
   <div class="setl">Speaking speed</div><input type="range" id="rateR" min="0.8" max="1.15" step="0.05">
   <div class="note" id="voiceTip"></div>
   <button class="bigbtn lil" id="sndTest">🔊 Sound test</button><div class="note" id="sndInfo"></div>
-  <div class="setl">PaKuBuddy</div>
-  <div class="morebtns"><button data-more="about">💜 About</button><button data-more="family">🏡 PaKu family</button><button data-more="share">🔗 Share</button><button data-more="terms">📄 Terms and privacy</button><button data-more="coffee">☕ Buy me a coffee</button></div>
+  <div class="setl">MaZuZoBuddy</div>
+  <div class="morebtns"><button data-more="about">💜 About</button><button data-more="family">🏡 MaZuZo family</button><button data-more="share">🔗 Share</button><button data-more="terms">📄 Terms and privacy</button><button data-more="coffee">☕ Buy me a coffee</button></div>
   <div class="morebox" id="moreBox"></div>
   <button class="bigbtn lil" id="setClose">Done</button></div></div>
 <div class="confirm" id="meet"><div class="meetbox"><button class="mini mclose" id="mClose" aria-label="Close">✖</button>
@@ -2360,7 +2360,7 @@ $('setClose').onclick=()=>$('settings').classList.remove('on');
 function sndDiag(){
   const has='speechSynthesis' in window,all=has?speechSynthesis.getVoices():[],mine=voiceList(),ios=/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)&&'ontouchend' in document,andr=/Android/.test(navigator.userAgent);
   let t='';
-  if(!has)t=TR('This browser cannot speak. Please open PaKuBuddy in Chrome (Android) or Safari (iPhone/iPad).','Ta przeglądarka nie umie mówić. Otwórz PaKuBuddy w Chrome (Android) albo w Safari (iPhone/iPad).');
+  if(!has)t=TR('This browser cannot speak. Please open MaZuZoBuddy in Chrome (Android) or Safari (iPhone/iPad).','Ta przeglądarka nie umie mówić. Otwórz MaZuZoBuddy w Chrome (Android) albo w Safari (iPhone/iPad).');
   else{t=TR(`Voices on this device: ${all.length}. Voices for this language: ${mine.length}.`,`Głosy na tym urządzeniu: ${all.length}. Głosy w tym języku: ${mine.length}.`)+(voice?' '+TR('Chosen: ','Wybrany: ')+voice.name+'.':'')+(lastSpeechErr?' '+TR('Last problem: ','Ostatni problem: ')+lastSpeechErr+'.':'');
     if(!mine.length)t+=' '+(ios?TR('Add a voice: Settings → Accessibility → Spoken Content → Voices → English (UK) → Serena or Kate (Premium), download.','Dodaj głos: Ustawienia → Dostępność → Treść mówiona → Głosy → Polski → Zosia (Rozszerzona), pobierz.')
       :andr?TR('Add a voice: Settings → Accessibility → Text-to-speech → Google speech services → Install voice data → English (UK).','Dodaj głos: Ustawienia → Ułatwienia dostępu → Zamiana tekstu na mowę → Usługi mowy Google → Zainstaluj dane głosowe → Polski.')
@@ -4013,16 +4013,16 @@ $('navbar').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=
   if(n==='body')openBuild(true);else if(n==='dress')openDress();else if(n==='home')openHome(false);else if(n==='work')goWork();else if(n==='school'){fromSchool=false;openSchool();}
 };
 window.addEventListener('resize',()=>{const s=document.querySelector('.screen.on');if(s)updNav(s.id);});
-/* ===================== PaKu family integration ===================== */
+/* ===================== MaZuZo family integration ===================== */
 const APP_URL='https://zondelekpp-wq.github.io/PaKuBuddy/',COFFEE='https://buymeacoffee.com/Hieronim';
 const MORE={
- about:{en:["PaKuBuddy lets children build a friend from the inside out: bones, muscles, heart, lungs, brain and more. Then they dress it, choose a job, look after it at home, read stories, play music and travel through history in a time machine.","Everything is read aloud, so children who can't read yet can play on their own. There are no ads, no time pressure and no punishments: mistakes are explained kindly and you can always try again.","Who it's for: curious children from about 5 to 10, including neurodivergent children, and their grown-ups. It works fully offline and collects no data."],
-  pl:["PaKuBuddy pozwala dzieciom zbudować przyjaciela od środka: kości, mięśnie, serce, płuca, mózg i więcej. Potem można go ubrać, wybrać mu pracę, opiekować się nim w domu, czytać bajki, grać muzykę i podróżować wehikułem czasu przez historię.","Wszystko jest czytane na głos, więc dzieci, które jeszcze nie czytają, mogą bawić się samodzielnie. Nie ma reklam, presji czasu ani kar: błędy są życzliwie wyjaśniane i zawsze można spróbować jeszcze raz.","Dla kogo: dla ciekawych świata dzieci w wieku około 5–10 lat, także neuroatypowych, i ich dorosłych. Działa w pełni offline i nie zbiera żadnych danych."]},
- terms:{en:["PaKuBuddy is free. Created by Piotr Żondełek. Contact: zondelek.p.p@gmail.com","Privacy: the app does not collect, send or store any personal data on a server. Your buddy and progress are kept only on this device. No ads, no trackers, no accounts.","The content is educational and simplified for children. It does not replace advice from a doctor, vet or other professional.","Stories are retold from public-domain classics. Historical figures are shown as friendly cartoon characters, not real likenesses.","© 2026 Piotr Żondełek. All rights reserved. Copying, modifying or redistributing the app or its content without written permission is not allowed. Sharing a link to the app is very welcome."],
-  pl:["PaKuBuddy jest darmowy. Autor: Piotr Żondełek. Kontakt: zondelek.p.p@gmail.com","Prywatność: aplikacja nie zbiera, nie wysyła i nie przechowuje żadnych danych osobowych na serwerze. Kumpel i postępy są zapisane tylko na tym urządzeniu. Bez reklam, bez śledzenia, bez kont.","Treści są edukacyjne i uproszczone dla dzieci. Nie zastępują porady lekarza, weterynarza ani innego specjalisty.","Bajki są opowiedziane na nowo na podstawie klasyki z domeny publicznej. Postaci historyczne są pokazane jako sympatyczne postacie rysunkowe, a nie ich prawdziwe wizerunki.","© 2026 Piotr Żondełek. Wszelkie prawa zastrzeżone. Kopiowanie, modyfikowanie i rozpowszechnianie aplikacji lub jej treści bez pisemnej zgody jest zabronione. Udostępnianie linku do aplikacji jest bardzo mile widziane."]},
- coffee:{en:["Everything in PaKuBuddy is and always will be free. A coffee is voluntary support for the creative process."],pl:["Wszystko w PaKuBuddy jest i zawsze będzie darmowe. Kawa to dobrowolne wsparcie procesu twórczego."]},
- share:{en:["Scan the code or send the link, and install PaKuBuddy on another phone or tablet."],pl:["Zeskanuj kod albo wyślij link i zainstaluj PaKuBuddy na innym telefonie lub tablecie."]}};
-const MLAB={about:['💜 About','💜 O aplikacji'],family:['🏡 PaKu family','🏡 Rodzina PaKu'],share:['🔗 Share','🔗 Udostępnij'],terms:['📄 Terms and privacy','📄 Regulamin i prywatność'],coffee:['☕ Buy me a coffee','☕ Postaw mi kawę']};
+ about:{en:["MaZuZoBuddy lets children build a friend from the inside out: bones, muscles, heart, lungs, brain and more. Then they dress it, choose a job, look after it at home, read stories, play music and travel through history in a time machine.","Everything is read aloud, so children who can't read yet can play on their own. There are no ads, no time pressure and no punishments: mistakes are explained kindly and you can always try again.","Who it's for: curious children from about 5 to 10, including neurodivergent children, and their grown-ups. It works fully offline and collects no data."],
+  pl:["MaZuZoBuddy pozwala dzieciom zbudować przyjaciela od środka: kości, mięśnie, serce, płuca, mózg i więcej. Potem można go ubrać, wybrać mu pracę, opiekować się nim w domu, czytać bajki, grać muzykę i podróżować wehikułem czasu przez historię.","Wszystko jest czytane na głos, więc dzieci, które jeszcze nie czytają, mogą bawić się samodzielnie. Nie ma reklam, presji czasu ani kar: błędy są życzliwie wyjaśniane i zawsze można spróbować jeszcze raz.","Dla kogo: dla ciekawych świata dzieci w wieku około 5–10 lat, także neuroatypowych, i ich dorosłych. Działa w pełni offline i nie zbiera żadnych danych."]},
+ terms:{en:["MaZuZoBuddy is free. Created by Piotr Żondełek. Contact: zondelek.p.p@gmail.com","Privacy: the app does not collect, send or store any personal data on a server. Your buddy and progress are kept only on this device. No ads, no trackers, no accounts.","The content is educational and simplified for children. It does not replace advice from a doctor, vet or other professional.","Stories are retold from public-domain classics. Historical figures are shown as friendly cartoon characters, not real likenesses.","© 2026 Piotr Żondełek. All rights reserved. Copying, modifying or redistributing the app or its content without written permission is not allowed. Sharing a link to the app is very welcome."],
+  pl:["MaZuZoBuddy jest darmowy. Autor: Piotr Żondełek. Kontakt: zondelek.p.p@gmail.com","Prywatność: aplikacja nie zbiera, nie wysyła i nie przechowuje żadnych danych osobowych na serwerze. Kumpel i postępy są zapisane tylko na tym urządzeniu. Bez reklam, bez śledzenia, bez kont.","Treści są edukacyjne i uproszczone dla dzieci. Nie zastępują porady lekarza, weterynarza ani innego specjalisty.","Bajki są opowiedziane na nowo na podstawie klasyki z domeny publicznej. Postaci historyczne są pokazane jako sympatyczne postacie rysunkowe, a nie ich prawdziwe wizerunki.","© 2026 Piotr Żondełek. Wszelkie prawa zastrzeżone. Kopiowanie, modyfikowanie i rozpowszechnianie aplikacji lub jej treści bez pisemnej zgody jest zabronione. Udostępnianie linku do aplikacji jest bardzo mile widziane."]},
+ coffee:{en:["Everything in MaZuZoBuddy is and always will be free. A coffee is voluntary support for the creative process."],pl:["Wszystko w MaZuZoBuddy jest i zawsze będzie darmowe. Kawa to dobrowolne wsparcie procesu twórczego."]},
+ share:{en:["Scan the code or send the link, and install MaZuZoBuddy on another phone or tablet."],pl:["Zeskanuj kod albo wyślij link i zainstaluj MaZuZoBuddy na innym telefonie lub tablecie."]}};
+const MLAB={about:['💜 About','💜 O aplikacji'],family:['🏡 MaZuZo family','🏡 Rodzina MaZuZo'],share:['🔗 Share','🔗 Udostępnij'],terms:['📄 Terms and privacy','📄 Regulamin i prywatność'],coffee:['☕ Buy me a coffee','☕ Postaw mi kawę']};
 document.querySelectorAll('[data-more]').forEach(b=>{const k=b.dataset.more;b.textContent=MLAB[k][VOICE_LANG==='pl'?1:0];b.onclick=()=>showMore(k);});
 function escH(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 async function showMore(k){
@@ -4040,7 +4040,7 @@ async function showMore(k){
   box.innerHTML=html;
   const c=$('copyLink');if(c)c.onclick=()=>{try{navigator.clipboard.writeText(APP_URL);c.textContent=L==='pl'?'Skopiowano ✓':'Copied ✓';}catch(e){}};
 }
-/* keep the app below the PaKu install bar / "back to all PaKu apps" bar */
+/* keep the app below the MaZuZo install bar / "back to all MaZuZo apps" bar */
 (function(){const fit=()=>{const b=document.getElementById('pakuInstall')||document.getElementById('pakuBack');document.documentElement.style.setProperty('--barH',(b?b.offsetHeight:0)+'px');};
  try{new MutationObserver(fit).observe(document.body,{childList:true});}catch(e){}addEventListener('resize',fit);setTimeout(fit,300);})();
 /* offline */
@@ -5500,7 +5500,7 @@ $('setClose').onclick=()=>$('settings').classList.remove('on');
 function sndDiag(){
   const has='speechSynthesis' in window,all=has?speechSynthesis.getVoices():[],mine=voiceList(),ios=/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)&&'ontouchend' in document,andr=/Android/.test(navigator.userAgent);
   let t='';
-  if(!has)t=TR('This browser cannot speak. Please open PaKuBuddy in Chrome (Android) or Safari (iPhone/iPad).','Ta przeglądarka nie umie mówić. Otwórz PaKuBuddy w Chrome (Android) albo w Safari (iPhone/iPad).');
+  if(!has)t=TR('This browser cannot speak. Please open MaZuZoBuddy in Chrome (Android) or Safari (iPhone/iPad).','Ta przeglądarka nie umie mówić. Otwórz MaZuZoBuddy w Chrome (Android) albo w Safari (iPhone/iPad).');
   else{t=TR(`Voices on this device: ${all.length}. Voices for this language: ${mine.length}.`,`Głosy na tym urządzeniu: ${all.length}. Głosy w tym języku: ${mine.length}.`)+(voice?' '+TR('Chosen: ','Wybrany: ')+voice.name+'.':'')+(lastSpeechErr?' '+TR('Last problem: ','Ostatni problem: ')+lastSpeechErr+'.':'');
     if(!mine.length)t+=' '+(ios?TR('Add a voice: Settings → Accessibility → Spoken Content → Voices → English (UK) → Serena or Kate (Premium), download.','Dodaj głos: Ustawienia → Dostępność → Treść mówiona → Głosy → Polski → Zosia (Rozszerzona), pobierz.')
       :andr?TR('Add a voice: Settings → Accessibility → Text-to-speech → Google speech services → Install voice data → English (UK).','Dodaj głos: Ustawienia → Ułatwienia dostępu → Zamiana tekstu na mowę → Usługi mowy Google → Zainstaluj dane głosowe → Polski.')
@@ -7153,16 +7153,16 @@ $('navbar').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=
   if(n==='body')openBuild(true);else if(n==='dress')openDress();else if(n==='home')openHome(false);else if(n==='work')goWork();else if(n==='school'){fromSchool=false;openSchool();}
 };
 window.addEventListener('resize',()=>{const s=document.querySelector('.screen.on');if(s)updNav(s.id);});
-/* ===================== PaKu family integration ===================== */
+/* ===================== MaZuZo family integration ===================== */
 const APP_URL='https://zondelekpp-wq.github.io/PaKuBuddy/',COFFEE='https://buymeacoffee.com/Hieronim';
 const MORE={
- about:{en:["PaKuBuddy lets children build a friend from the inside out: bones, muscles, heart, lungs, brain and more. Then they dress it, choose a job, look after it at home, read stories, play music and travel through history in a time machine.","Everything is read aloud, so children who can't read yet can play on their own. There are no ads, no time pressure and no punishments: mistakes are explained kindly and you can always try again.","Who it's for: curious children from about 5 to 10, including neurodivergent children, and their grown-ups. It works fully offline and collects no data."],
-  pl:["PaKuBuddy pozwala dzieciom zbudować przyjaciela od środka: kości, mięśnie, serce, płuca, mózg i więcej. Potem można go ubrać, wybrać mu pracę, opiekować się nim w domu, czytać bajki, grać muzykę i podróżować wehikułem czasu przez historię.","Wszystko jest czytane na głos, więc dzieci, które jeszcze nie czytają, mogą bawić się samodzielnie. Nie ma reklam, presji czasu ani kar: błędy są życzliwie wyjaśniane i zawsze można spróbować jeszcze raz.","Dla kogo: dla ciekawych świata dzieci w wieku około 5–10 lat, także neuroatypowych, i ich dorosłych. Działa w pełni offline i nie zbiera żadnych danych."]},
- terms:{en:["PaKuBuddy is free. Created by Piotr Żondełek. Contact: zondelek.p.p@gmail.com","Privacy: the app does not collect, send or store any personal data on a server. Your buddy and progress are kept only on this device. No ads, no trackers, no accounts.","The content is educational and simplified for children. It does not replace advice from a doctor, vet or other professional.","Stories are retold from public-domain classics. Historical figures are shown as friendly cartoon characters, not real likenesses.","© 2026 Piotr Żondełek. All rights reserved. Copying, modifying or redistributing the app or its content without written permission is not allowed. Sharing a link to the app is very welcome."],
-  pl:["PaKuBuddy jest darmowy. Autor: Piotr Żondełek. Kontakt: zondelek.p.p@gmail.com","Prywatność: aplikacja nie zbiera, nie wysyła i nie przechowuje żadnych danych osobowych na serwerze. Kumpel i postępy są zapisane tylko na tym urządzeniu. Bez reklam, bez śledzenia, bez kont.","Treści są edukacyjne i uproszczone dla dzieci. Nie zastępują porady lekarza, weterynarza ani innego specjalisty.","Bajki są opowiedziane na nowo na podstawie klasyki z domeny publicznej. Postaci historyczne są pokazane jako sympatyczne postacie rysunkowe, a nie ich prawdziwe wizerunki.","© 2026 Piotr Żondełek. Wszelkie prawa zastrzeżone. Kopiowanie, modyfikowanie i rozpowszechnianie aplikacji lub jej treści bez pisemnej zgody jest zabronione. Udostępnianie linku do aplikacji jest bardzo mile widziane."]},
- coffee:{en:["Everything in PaKuBuddy is and always will be free. A coffee is voluntary support for the creative process."],pl:["Wszystko w PaKuBuddy jest i zawsze będzie darmowe. Kawa to dobrowolne wsparcie procesu twórczego."]},
- share:{en:["Scan the code or send the link, and install PaKuBuddy on another phone or tablet."],pl:["Zeskanuj kod albo wyślij link i zainstaluj PaKuBuddy na innym telefonie lub tablecie."]}};
-const MLAB={about:['💜 About','💜 O aplikacji'],family:['🏡 PaKu family','🏡 Rodzina PaKu'],share:['🔗 Share','🔗 Udostępnij'],terms:['📄 Terms and privacy','📄 Regulamin i prywatność'],coffee:['☕ Buy me a coffee','☕ Postaw mi kawę']};
+ about:{en:["MaZuZoBuddy lets children build a friend from the inside out: bones, muscles, heart, lungs, brain and more. Then they dress it, choose a job, look after it at home, read stories, play music and travel through history in a time machine.","Everything is read aloud, so children who can't read yet can play on their own. There are no ads, no time pressure and no punishments: mistakes are explained kindly and you can always try again.","Who it's for: curious children from about 5 to 10, including neurodivergent children, and their grown-ups. It works fully offline and collects no data."],
+  pl:["MaZuZoBuddy pozwala dzieciom zbudować przyjaciela od środka: kości, mięśnie, serce, płuca, mózg i więcej. Potem można go ubrać, wybrać mu pracę, opiekować się nim w domu, czytać bajki, grać muzykę i podróżować wehikułem czasu przez historię.","Wszystko jest czytane na głos, więc dzieci, które jeszcze nie czytają, mogą bawić się samodzielnie. Nie ma reklam, presji czasu ani kar: błędy są życzliwie wyjaśniane i zawsze można spróbować jeszcze raz.","Dla kogo: dla ciekawych świata dzieci w wieku około 5–10 lat, także neuroatypowych, i ich dorosłych. Działa w pełni offline i nie zbiera żadnych danych."]},
+ terms:{en:["MaZuZoBuddy is free. Created by Piotr Żondełek. Contact: zondelek.p.p@gmail.com","Privacy: the app does not collect, send or store any personal data on a server. Your buddy and progress are kept only on this device. No ads, no trackers, no accounts.","The content is educational and simplified for children. It does not replace advice from a doctor, vet or other professional.","Stories are retold from public-domain classics. Historical figures are shown as friendly cartoon characters, not real likenesses.","© 2026 Piotr Żondełek. All rights reserved. Copying, modifying or redistributing the app or its content without written permission is not allowed. Sharing a link to the app is very welcome."],
+  pl:["MaZuZoBuddy jest darmowy. Autor: Piotr Żondełek. Kontakt: zondelek.p.p@gmail.com","Prywatność: aplikacja nie zbiera, nie wysyła i nie przechowuje żadnych danych osobowych na serwerze. Kumpel i postępy są zapisane tylko na tym urządzeniu. Bez reklam, bez śledzenia, bez kont.","Treści są edukacyjne i uproszczone dla dzieci. Nie zastępują porady lekarza, weterynarza ani innego specjalisty.","Bajki są opowiedziane na nowo na podstawie klasyki z domeny publicznej. Postaci historyczne są pokazane jako sympatyczne postacie rysunkowe, a nie ich prawdziwe wizerunki.","© 2026 Piotr Żondełek. Wszelkie prawa zastrzeżone. Kopiowanie, modyfikowanie i rozpowszechnianie aplikacji lub jej treści bez pisemnej zgody jest zabronione. Udostępnianie linku do aplikacji jest bardzo mile widziane."]},
+ coffee:{en:["Everything in MaZuZoBuddy is and always will be free. A coffee is voluntary support for the creative process."],pl:["Wszystko w MaZuZoBuddy jest i zawsze będzie darmowe. Kawa to dobrowolne wsparcie procesu twórczego."]},
+ share:{en:["Scan the code or send the link, and install MaZuZoBuddy on another phone or tablet."],pl:["Zeskanuj kod albo wyślij link i zainstaluj MaZuZoBuddy na innym telefonie lub tablecie."]}};
+const MLAB={about:['💜 About','💜 O aplikacji'],family:['🏡 MaZuZo family','🏡 Rodzina MaZuZo'],share:['🔗 Share','🔗 Udostępnij'],terms:['📄 Terms and privacy','📄 Regulamin i prywatność'],coffee:['☕ Buy me a coffee','☕ Postaw mi kawę']};
 document.querySelectorAll('[data-more]').forEach(b=>{const k=b.dataset.more;b.textContent=MLAB[k][VOICE_LANG==='pl'?1:0];b.onclick=()=>showMore(k);});
 function escH(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 async function showMore(k){
@@ -7180,7 +7180,7 @@ async function showMore(k){
   box.innerHTML=html;
   const c=$('copyLink');if(c)c.onclick=()=>{try{navigator.clipboard.writeText(APP_URL);c.textContent=L==='pl'?'Skopiowano ✓':'Copied ✓';}catch(e){}};
 }
-/* keep the app below the PaKu install bar / "back to all PaKu apps" bar */
+/* keep the app below the MaZuZo install bar / "back to all MaZuZo apps" bar */
 (function(){const fit=()=>{const b=document.getElementById('pakuInstall')||document.getElementById('pakuBack');document.documentElement.style.setProperty('--barH',(b?b.offsetHeight:0)+'px');};
  try{new MutationObserver(fit).observe(document.body,{childList:true});}catch(e){}addEventListener('resize',fit);setTimeout(fit,300);})();
 /* offline */

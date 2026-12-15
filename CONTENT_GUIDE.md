@@ -1,4 +1,4 @@
-# PaKuBuddy School – content guide
+# MaZuZoBuddy School – content guide
 
 New school content is published by adding it to `school/packs.json`. The app reads that file every time it starts online, keeps a copy for offline use and marks new things with a **NEW** badge. The bundled content lives inside `index.html` (constants `SUBJ`, `SUBJ_FIG`, `EXH`) and is **never edited** by regular updates – packs only add.
 
