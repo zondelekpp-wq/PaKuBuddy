@@ -1,7 +1,21 @@
 {
- "v": 3,
- "updated": "2026-12-07",
- "subjects": [],
+ "v": 4,
+ "updated": "2026-12-21",
+ "subjects": [
+  {
+   "id": "lit",
+   "e": "📚",
+   "bg": "#EAF7D9",
+   "en": [
+    "Literature",
+    "Welcome to the literature classroom! Stories, books, and all the clever ways people found to write them down."
+   ],
+   "pl": [
+    "Literatura",
+    "Witaj w sali literatury! Opowieści, książki i wszystkie sprytne sposoby, które ludzie wymyślili, żeby je zapisać."
+   ]
+  }
+ ],
  "exhibits": [
   {
    "id": "press",
@@ -1070,12 +1084,512 @@
      "Długie struny drgają wolniej, a wolne drgania dają niski, głęboki dźwięk."
     ]
    }
+  },
+  {
+   "id": "papyrus",
+   "sub": "lit",
+   "y": -3000,
+   "e": "📜",
+   "bg": "#FFF3DA",
+   "svg": "<g class=\"deco\" stroke=\"#8CC8E8\" stroke-width=\"4\"><path d=\"M6 228 C16 220 26 236 36 228 C46 220 56 236 66 228 C76 220 86 236 96 228\"/></g>\n<g class=\"deco a-tw\" stroke=\"none\"><path d=\"M286 16 L290 22 L296 26 L290 30 L286 36 L282 30 L276 26 L282 22 Z\" fill=\"#FFD43B\"/></g>\n<g class=\"deco a-tw d2\" stroke=\"none\"><circle cx=\"100\" cy=\"26\" r=\"4\" fill=\"#FFE08A\"/><circle cx=\"290\" cy=\"190\" r=\"4\" fill=\"#FFE08A\"/></g>\n<g data-p=\"plant\"><g class=\"a-sway\"><path d=\"M44 224 C44 170 46 120 48 80\" stroke=\"#5FA35F\" stroke-width=\"7\"/><path d=\"M66 224 C66 186 68 150 70 114\" stroke=\"#5FA35F\" stroke-width=\"6\"/><path d=\"M48 82 L16 44 Q48 14 80 44 Z\" fill=\"#B5E3A1\"/><path d=\"M48 80 L30 36 M48 80 L48 28 M48 80 L66 36\" stroke=\"#7CC46E\" stroke-width=\"2\"/><path d=\"M70 116 L50 90 Q70 72 90 90 Z\" fill=\"#C8EDB5\"/><path d=\"M70 114 L60 84 M70 114 L80 84\" stroke=\"#7CC46E\" stroke-width=\"2\"/></g></g>\n<g data-p=\"sheet\"><rect x=\"110\" y=\"50\" width=\"164\" height=\"110\" fill=\"#F7E8C1\"/><path d=\"M134 54 V156\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M150 54 V156\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M166 54 V156\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M182 54 V156\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M198 54 V156\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M214 54 V156\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M230 54 V156\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M246 54 V156\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M114 64 H270\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M114 78 H270\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M114 92 H270\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M114 106 H270\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M114 120 H270\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M114 134 H270\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><path d=\"M114 148 H270\" stroke=\"#EAD3A0\" stroke-width=\"2\"/><rect x=\"110\" y=\"50\" width=\"164\" height=\"110\" fill=\"none\"/></g>\n<g data-p=\"writing\" stroke=\"#6B4A2E\" stroke-width=\"3\"><path d=\"M134 72 H176\" stroke=\"#E0604F\" stroke-width=\"5\"/><path d=\"M134 92 H146\"/><circle cx=\"158\" cy=\"92\" r=\"4\" fill=\"#6B4A2E\" stroke=\"none\"/><path d=\"M170 95 L174 89 L178 95 L182 89\"/><path d=\"M192 86 V98\"/><path d=\"M202 95 Q208 84 214 95\"/><path d=\"M222 92 H234\"/><circle cx=\"246\" cy=\"92\" r=\"4\" fill=\"#6B4A2E\" stroke=\"none\"/><path d=\"M134 115 L138 109 L142 115 L146 109\"/><path d=\"M156 106 V118\"/><path d=\"M166 115 Q172 104 178 115\"/><path d=\"M186 112 H198\"/><circle cx=\"210\" cy=\"112\" r=\"4\" fill=\"#6B4A2E\" stroke=\"none\"/><path d=\"M222 115 L226 109 L230 115 L234 109\"/><path d=\"M244 106 V118\"/><path d=\"M134 135 Q140 124 146 135\"/><path d=\"M154 132 H166\"/><circle cx=\"178\" cy=\"132\" r=\"4\" fill=\"#6B4A2E\" stroke=\"none\"/><path d=\"M190 135 L194 129 L198 135 L202 129\"/><path d=\"M212 126 V138\"/><path d=\"M222 135 Q228 124 234 135\"/><path d=\"M242 132 H254\"/></g>\n<g data-p=\"roll\"><rect x=\"97\" y=\"42\" width=\"26\" height=\"126\" rx=\"13\" fill=\"#E6C98A\"/><ellipse cx=\"110\" cy=\"48\" rx=\"13\" ry=\"6\" fill=\"#F3DDA8\"/><path d=\"M105 62 V150\" stroke=\"#F6E4B8\" stroke-width=\"4\"/><rect x=\"261\" y=\"42\" width=\"26\" height=\"126\" rx=\"13\" fill=\"#E6C98A\"/><ellipse cx=\"274\" cy=\"48\" rx=\"13\" ry=\"6\" fill=\"#F3DDA8\"/><path d=\"M269 62 V150\" stroke=\"#F6E4B8\" stroke-width=\"4\"/></g>\n<g data-p=\"pen\"><path d=\"M125.8 228.1 L213.8 190.1 L210.2 181.9 L122.2 219.9 Z\" fill=\"#D8B47A\"/><circle cx=\"122\" cy=\"225\" r=\"5\" fill=\"#3A2E4F\"/></g>\n<g data-p=\"ink\"><rect x=\"218\" y=\"184\" width=\"70\" height=\"40\" rx=\"12\" fill=\"#E3C796\"/><circle cx=\"240\" cy=\"204\" r=\"10\" fill=\"#3A2E4F\"/><circle cx=\"266\" cy=\"204\" r=\"10\" fill=\"#E0604F\"/><circle cx=\"237\" cy=\"200\" r=\"3\" fill=\"#FFFFFF\" stroke=\"none\"/><circle cx=\"263\" cy=\"200\" r=\"3\" fill=\"#FFFFFF\" stroke=\"none\"/></g>",
+   "en": {
+    "n": "Papyrus scroll",
+    "w": "about 3000 BC · Egypt",
+    "who": "ancient Egyptian scribes",
+    "i": "Long before paper, people in ancient Egypt wrote on papyrus, made from a tall plant that grows by the River Nile. The sheets were glued together into long rolls called scrolls. The oldest papyrus roll ever found is nearly 5,000 years old, and it is completely blank!",
+    "m": [
+     [
+      "🌿",
+      "papyrus stems",
+      "The soft, white inside of the stems is cut into strips that dry into a smooth sheet."
+     ],
+     [
+      "🖌️",
+      "a reed pen",
+      "A thin reed stem with a frayed tip works like a tiny paintbrush."
+     ],
+     [
+      "⚫",
+      "soot ink",
+      "Black ink was made from soot, and red ink from a reddish earth called ochre."
+     ]
+    ],
+    "s": [
+     [
+      "First, tall papyrus plants are picked from the banks of the River Nile.",
+      "plant"
+     ],
+     [
+      "The soft inside of each stem is cut into thin strips. One layer goes across, the next goes up and down, and they are pressed flat and dried in the sun.",
+      "sheet"
+     ],
+     [
+      "Many sheets are glued edge to edge into one long strip, and then it is rolled up.",
+      "roll"
+     ],
+     [
+      "A scribe dips a reed pen into black or red ink.",
+      "pen ink"
+     ],
+     [
+      "The scribe writes in neat columns, and the reader unrolls the scroll bit by bit.",
+      "writing"
+     ]
+    ],
+    "p": {
+     "plant": [
+      "Papyrus plant",
+      "Papyrus is a tall plant with a fluffy green top, like a firework. It loves wet, muddy riverbanks."
+     ],
+     "sheet": [
+      "Sheet",
+      "Look closely and you can see the strips crossing like a woven mat. Pressed tightly, they stick together as they dry."
+     ],
+     "writing": [
+      "Writing",
+      "Scribes wrote in columns. Red ink was often used to start a new part, so it was easy to spot."
+     ],
+     "roll": [
+      "Rolled ends",
+      "A scroll has no pages to turn. You unroll one end and roll up the other as you read along."
+     ],
+     "pen": [
+      "Reed pen",
+      "The scribe's pen was a thin reed. Its soft, frayed tip painted the little signs."
+     ],
+     "ink": [
+      "Ink palette",
+      "Scribes carried a palette with two dried cakes of ink, black and red. A drop of water made them ready to use."
+     ]
+    },
+    "q": [
+     "Which word comes from the word papyrus?",
+     "paper",
+     "pizza",
+     "puppy",
+     "Papyrus was the paper of the ancient world, so its name gave us the word paper."
+    ]
+   },
+   "pl": {
+    "n": "Zwój papirusu",
+    "w": "ok. 3000 p.n.e. · Egipt",
+    "who": "skrybowie w starożytnym Egipcie",
+    "i": "Dawno temu, zanim wymyślono papier, ludzie w starożytnym Egipcie pisali na papirusie. Robiono go z wysokiej rośliny, która rośnie nad Nilem. Arkusze sklejano w długie wstęgi i zwijano w zwoje. Najstarszy znaleziony zwój papirusu ma prawie 5000 lat i jest zupełnie pusty!",
+    "m": [
+     [
+      "🌿",
+      "łodygi papirusu",
+      "Miękki, biały środek łodyg kroi się na paski, które po wyschnięciu tworzą gładki arkusz."
+     ],
+     [
+      "🖌️",
+      "trzcinowe pióro",
+      "Cienka łodyżka z rozmierzwionym końcem działa jak malutki pędzelek."
+     ],
+     [
+      "⚫",
+      "atrament z sadzy",
+      "Czarny atrament robiono z sadzy, a czerwony z rudej ziemi zwanej ochrą."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw zrywa się wysokie rośliny papirusu rosnące nad brzegami Nilu.",
+      "plant"
+     ],
+     [
+      "Miękki środek łodyg kroi się na cienkie paski. Jedną warstwę układa się w poprzek, drugą wzdłuż, a potem mocno się je dociska i suszy na słońcu.",
+      "sheet"
+     ],
+     [
+      "Wiele arkuszy skleja się brzegami w jeden długi pas i zwija w rulon.",
+      "roll"
+     ],
+     [
+      "Skryba macza trzcinowe pióro w czarnym albo czerwonym atramencie.",
+      "pen ink"
+     ],
+     [
+      "Skryba pisze w równych kolumnach, a czytelnik rozwija zwój po kawałku.",
+      "writing"
+     ]
+    ],
+    "p": {
+     "plant": [
+      "Papirus",
+      "Papirus to wysoka roślina z puszystym zielonym czubkiem, podobnym do fajerwerku. Lubi mokre, błotniste brzegi rzek."
+     ],
+     "sheet": [
+      "Arkusz",
+      "Przyjrzyj się, a zobaczysz paski skrzyżowane jak w plecionej macie. Mocno dociśnięte sklejają się, kiedy schną."
+     ],
+     "writing": [
+      "Pismo",
+      "Skrybowie pisali w kolumnach. Czerwonym atramentem często zaczynano nową część, żeby łatwo było ją znaleźć."
+     ],
+     "roll": [
+      "Zwinięte końce",
+      "Zwój nie ma kartek do przewracania. Podczas czytania rozwijasz jeden koniec, a drugi zwijasz."
+     ],
+     "pen": [
+      "Trzcinowe pióro",
+      "Piórem skryby była cienka trzcinka. Jej miękki, rozmierzwiony koniec malował małe znaki."
+     ],
+     "ink": [
+      "Paletka z atramentem",
+      "Skrybowie nosili paletkę z dwiema suchymi kostkami atramentu: czarną i czerwoną. Wystarczyła kropla wody, żeby dało się nimi pisać."
+     ]
+    },
+    "q": [
+     "Jakie słowo pochodzi od słowa papirus?",
+     "papier",
+     "pizza",
+     "papuga",
+     "Papirus był papierem starożytnego świata, dlatego od jego nazwy pochodzi słowo papier."
+    ]
+   }
+  },
+  {
+   "id": "quill",
+   "sub": "lit",
+   "y": 600,
+   "e": "🪶",
+   "bg": "#EEF0FF",
+   "svg": "<g class=\"deco a-tw\" stroke=\"none\"><path d=\"M40 29 L44 36 L51 40 L44 44 L40 51 L36 44 L29 40 L36 36 Z\" fill=\"#FFD43B\"/></g>\n<g class=\"deco a-tw d2\" stroke=\"none\"><path d=\"M116 89 L118 94 L123 96 L118 98 L116 103 L114 98 L109 96 L114 94 Z\" fill=\"#FFE08A\"/><circle cx=\"290\" cy=\"110\" r=\"4\" fill=\"#FFE08A\"/></g>\n<g data-p=\"page\"><path d=\"M104 172 H284 C290 172 292 176 292 182 V224 C292 230 288 232 282 232 H106 C100 232 98 228 98 222 V182 C98 176 100 172 104 172 Z\" fill=\"#FFF6E0\"/><path d=\"M112 188 C118 180 122 194 128 186 C134 178 140 194 146 186 C152 178 158 194 164 186 C170 178 176 194 182 186 C188 180 196 192 204 186 H232 C240 180 246 192 254 186 C260 180 268 192 276 186\" stroke=\"#3A4A8F\" stroke-width=\"2.5\"/><path d=\"M112 206 C118 198 122 212 128 204 C134 196 140 212 146 202\" stroke=\"#3A4A8F\" stroke-width=\"2.5\" class=\"a-draw\"/><path d=\"M112 220 H180\" stroke=\"#E7D5B0\" stroke-width=\"2.5\"/></g>\n<g data-p=\"inkpot\"><path d=\"M22 228 C18 198 24 176 38 170 H72 C86 176 92 198 88 228 Z\" fill=\"#9DB0EE\"/><rect x=\"40\" y=\"152\" width=\"30\" height=\"20\" rx=\"6\" fill=\"#B9C6F4\"/><ellipse cx=\"55\" cy=\"153\" rx=\"14\" ry=\"4.5\" fill=\"#3A4A8F\"/><path d=\"M32 210 C30 196 34 186 40 182\" stroke=\"#FFFFFF\" stroke-width=\"4\"/></g>\n<g data-p=\"vane\"><g class=\"a-bob\"><path d=\"M177.2 144.8 C159.1 119.3 174.9 59.7 217.2 14.3 C230.0 3.0 245.2 4.2 249.4 13.3 C253.7 56.3 234.4 114.0 183.5 145.8 Z\" fill=\"#EFE8FF\"/><path d=\"M189.4 121.8 L181.0 101.5\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/><path d=\"M187.6 125.4 L205.1 120.0\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/><path d=\"M199.8 102.4 L191.3 82.1\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/><path d=\"M197.9 105.9 L215.5 100.6\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/><path d=\"M210.1 83.0 L201.7 62.6\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/><path d=\"M208.2 86.5 L225.8 81.1\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/><path d=\"M220.4 63.6 L212.0 43.2\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/><path d=\"M218.5 67.1 L236.1 61.7\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/><path d=\"M230.7 44.1 L222.3 23.8\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/><path d=\"M228.9 47.7 L246.5 42.3\" stroke=\"#C7B6EE\" stroke-width=\"2.5\"/></g></g>\n<g data-p=\"shaft\"><path d=\"M183.8 132.4 L243.9 19.4\" stroke=\"#B9A57E\" stroke-width=\"3\"/><path d=\"M155.9 174.2 L178.4 131.8 C180.8 127.4 189.6 132.1 187.3 136.5 L164.7 178.9 Z\" fill=\"#FFF8E6\"/></g>\n<g data-p=\"nib\"><path d=\"M149.1 197.8 L155.0 173.8 L165.6 179.4 Z\" fill=\"#FFE7B0\"/><path d=\"M151.9 192.5 L157.0 182.8\" stroke-width=\"2\"/><circle cx=\"149.5\" cy=\"196.9\" r=\"3\" fill=\"#3A4A8F\"/></g>",
+   "en": {
+    "n": "Quill pen",
+    "w": "about 600 · Europe",
+    "who": "scribes and writers in Europe",
+    "i": "A quill pen is made from a big bird's feather. People in Europe wrote with quills for more than a thousand years, and William Shakespeare wrote his plays with one! Even our word pen comes from the Latin word for feather.",
+    "m": [
+     [
+      "🪶",
+      "a goose feather",
+      "Big wing feathers from geese are strong and have a long hollow tube to hold ink. Swan and crow feathers were used too."
+     ],
+     [
+      "🫙",
+      "oak gall ink",
+      "A dark ink was made from little round bumps that grow on oak trees, called oak galls."
+     ],
+     [
+      "📜",
+      "parchment or paper",
+      "A smooth page lets the sharp point glide along without catching."
+     ]
+    ],
+    "s": [
+     [
+      "First, big wing feathers are gathered. Geese lose their old feathers by themselves every year.",
+      "vane"
+     ],
+     [
+      "A grown-up warms the feather in hot sand. This makes the hollow tube hard and strong.",
+      "shaft"
+     ],
+     [
+      "Then the end is carefully cut into a sharp point, with a tiny slit down the middle.",
+      "nib"
+     ],
+     [
+      "The ink pot is filled with dark ink.",
+      "inkpot"
+     ],
+     [
+      "Dip, write a few words, dip again! The letters flow onto the page.",
+      "page"
+     ]
+    ],
+    "p": {
+     "page": [
+      "Page",
+      "With a sharp quill you could write thin and thick lines, and make beautiful curly letters."
+     ],
+     "inkpot": [
+      "Ink pot",
+      "A quill holds only a little ink, so the ink pot always stood close by on the desk."
+     ],
+     "vane": [
+      "Feathery vane",
+      "The soft, feathery part made the pen look beautiful. Many writers trimmed some of it off, so the pen was easier to hold."
+     ],
+     "shaft": [
+      "Hollow tube",
+      "The tube inside a feather is hollow, like a drinking straw. It holds a little drop of ink while you write."
+     ],
+     "nib": [
+      "Nib",
+      "The nib is the cut point. Its tiny slit lets the ink run down onto the page. When it got blunt, it was cut sharp again."
+     ]
+    },
+    "q": [
+     "Why did writers keep dipping the quill into the ink pot?",
+     "the hollow tube holds only a little ink",
+     "the goose wanted it back",
+     "to wash the feather",
+     "A quill carries just a small drop of ink, so writers dipped it again after every few words."
+    ]
+   },
+   "pl": {
+    "n": "Gęsie pióro",
+    "w": "ok. 600 · Europa",
+    "who": "skrybowie i pisarze w Europie",
+    "i": "Gęsie pióro to przybór do pisania zrobiony z dużego ptasiego pióra. Ludzie w Europie pisali nim przez ponad tysiąc lat, a William Szekspir pisał nim swoje sztuki! Dlatego po polsku słowo pióro oznacza i część ptaka, i przybór do pisania.",
+    "m": [
+     [
+      "🪶",
+      "gęsie pióro",
+      "Duże pióra ze skrzydeł gęsi są mocne i mają długą, pustą w środku rurkę na atrament. Używano też piór łabędzi i wron."
+     ],
+     [
+      "🫙",
+      "atrament z galasówek",
+      "Ciemny atrament robiono z małych, okrągłych narośli na dębach, zwanych galasówkami."
+     ],
+     [
+      "📜",
+      "pergamin albo papier",
+      "Po gładkiej kartce ostry koniec pióra sunie, niczego nie zaczepiając."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw zbiera się duże pióra ze skrzydeł. Gęsi co roku same gubią stare pióra.",
+      "vane"
+     ],
+     [
+      "Dorosły ogrzewa pióro w gorącym piasku. Dzięki temu pusta rurka staje się twarda i mocna.",
+      "shaft"
+     ],
+     [
+      "Potem koniec ostrożnie przycina się w ostry szpic z malutkim nacięciem pośrodku.",
+      "nib"
+     ],
+     [
+      "Kałamarz napełnia się ciemnym atramentem.",
+      "inkpot"
+     ],
+     [
+      "Zanurz, napisz kilka słów i zanurz znowu! Litery płyną po kartce.",
+      "page"
+     ]
+    ],
+    "p": {
+     "page": [
+      "Kartka",
+      "Ostrym piórem można było pisać cienkie i grube kreski i stawiać piękne, zakręcone litery."
+     ],
+     "inkpot": [
+      "Kałamarz",
+      "Gęsie pióro mieści bardzo mało atramentu, więc kałamarz zawsze stał tuż obok na biurku."
+     ],
+     "vane": [
+      "Chorągiewka",
+      "Tak nazywa się miękka, pierzasta część pióra. Wyglądała pięknie, ale wielu pisarzy obcinało jej kawałek, żeby pióro wygodniej było trzymać."
+     ],
+     "shaft": [
+      "Pusta rurka",
+      "Rurka w środku pióra jest pusta jak słomka do picia. Podczas pisania mieści się w niej kropla atramentu."
+     ],
+     "nib": [
+      "Szpic",
+      "Szpic to przycięty koniec pióra. Przez malutkie nacięcie atrament spływa na kartkę. Gdy szpic się stępił, przycinano go od nowa."
+     ]
+    },
+    "q": [
+     "Dlaczego pisarze ciągle maczali pióro w kałamarzu?",
+     "pusta rurka mieści tylko trochę atramentu",
+     "gęś chciała je z powrotem",
+     "żeby umyć pióro",
+     "Gęsie pióro zabiera tylko małą kropelkę atramentu, więc po kilku słowach trzeba je było zanurzyć znowu."
+    ]
+   }
+  },
+  {
+   "id": "braille",
+   "sub": "lit",
+   "y": 1824,
+   "e": "👆",
+   "bg": "#E6F6EF",
+   "svg": "<g class=\"deco a-tw\" stroke=\"none\"><path d=\"M30 29 L34 36 L41 40 L34 44 L30 51 L26 44 L19 40 L26 36 Z\" fill=\"#FFD43B\"/></g>\n<g class=\"deco a-tw d2\" stroke=\"none\"><path d=\"M150 53 L152 58 L157 60 L152 62 L150 67 L148 62 L143 60 L148 58 Z\" fill=\"#FFE08A\"/><circle cx=\"64\" cy=\"80\" r=\"4\" fill=\"#FFE08A\"/></g>\n<g data-p=\"cover\"><path d=\"M14 116 C44 108 80 112 110 124 C140 112 176 108 206 116 V218 C176 210 140 212 110 226 C80 212 44 210 14 218 Z\" fill=\"#7FC8A9\"/></g>\n<g data-p=\"pages\"><path d=\"M22 110 C50 102 84 106 110 118 V214 C84 202 50 202 22 208 Z\" fill=\"#FFFBEF\"/><path d=\"M110 118 C136 106 170 102 198 110 V208 C170 202 136 202 110 214 Z\" fill=\"#FFFBEF\"/></g>\n<g data-p=\"dots\"><circle cx=\"36\" cy=\"128\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"36\" cy=\"134\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"36\" cy=\"140\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"42\" cy=\"134\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"51\" cy=\"128\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"57\" cy=\"134\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"66\" cy=\"128\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"81\" cy=\"128\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"87\" cy=\"128\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"87\" cy=\"134\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"36\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"42\" cy=\"152\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"42\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"42\" cy=\"164\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"51\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"57\" cy=\"152\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"66\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"66\" cy=\"164\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"72\" cy=\"152\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"72\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"81\" cy=\"152\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"81\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"87\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"36\" cy=\"176\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"36\" cy=\"182\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"36\" cy=\"188\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"51\" cy=\"176\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"51\" cy=\"188\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"57\" cy=\"182\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"66\" cy=\"176\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"66\" cy=\"182\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"66\" cy=\"188\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"72\" cy=\"188\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"81\" cy=\"176\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"87\" cy=\"182\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"124\" cy=\"128\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"124\" cy=\"134\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"139\" cy=\"128\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"139\" cy=\"140\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"145\" cy=\"134\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"154\" cy=\"128\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"154\" cy=\"140\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"160\" cy=\"134\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"169\" cy=\"128\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"169\" cy=\"140\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"124\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"124\" cy=\"164\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"130\" cy=\"152\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"130\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"139\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"145\" cy=\"152\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"154\" cy=\"152\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"154\" cy=\"164\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"160\" cy=\"152\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"169\" cy=\"152\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"175\" cy=\"158\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"124\" cy=\"176\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"124\" cy=\"182\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"130\" cy=\"176\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"139\" cy=\"176\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"139\" cy=\"188\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"145\" cy=\"188\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"154\" cy=\"176\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"154\" cy=\"188\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"160\" cy=\"176\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/><circle cx=\"160\" cy=\"182\" r=\"2.4\" fill=\"#7E6BB8\" stroke=\"none\"/></g>\n<g data-p=\"cell\"><g class=\"a-bob\"><rect x=\"200\" y=\"16\" width=\"78\" height=\"96\" rx=\"26\" fill=\"#FFF0C2\"/><circle cx=\"224\" cy=\"40\" r=\"10\" fill=\"#9C88D8\"/><circle cx=\"221\" cy=\"37\" r=\"3\" fill=\"#FFFFFF\" stroke=\"none\"/><circle cx=\"224\" cy=\"66\" r=\"10\" fill=\"#9C88D8\"/><circle cx=\"221\" cy=\"63\" r=\"3\" fill=\"#FFFFFF\" stroke=\"none\"/><circle cx=\"224\" cy=\"92\" r=\"7\" fill=\"#FFFFFF\" stroke=\"#CFC5E6\" stroke-width=\"2.5\"/><circle cx=\"254\" cy=\"40\" r=\"10\" fill=\"#9C88D8\"/><circle cx=\"251\" cy=\"37\" r=\"3\" fill=\"#FFFFFF\" stroke=\"none\"/><circle cx=\"254\" cy=\"66\" r=\"10\" fill=\"#9C88D8\"/><circle cx=\"251\" cy=\"63\" r=\"3\" fill=\"#FFFFFF\" stroke=\"none\"/><circle cx=\"254\" cy=\"92\" r=\"7\" fill=\"#FFFFFF\" stroke=\"#CFC5E6\" stroke-width=\"2.5\"/></g></g>\n<g data-p=\"slate\"><rect x=\"214\" y=\"142\" width=\"76\" height=\"52\" rx=\"10\" fill=\"#C3D3E4\"/><rect x=\"224\" y=\"152\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#F3F7FB\"/><rect x=\"224\" y=\"172\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#F3F7FB\"/><rect x=\"240\" y=\"152\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#F3F7FB\"/><rect x=\"240\" y=\"172\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#F3F7FB\"/><rect x=\"256\" y=\"152\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#F3F7FB\"/><rect x=\"256\" y=\"172\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#F3F7FB\"/><rect x=\"272\" y=\"152\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#F3F7FB\"/><rect x=\"272\" y=\"172\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#F3F7FB\"/><circle cx=\"219\" cy=\"168\" r=\"2.5\" fill=\"#8FA4BC\" stroke=\"none\"/></g>\n<g data-p=\"stylus\"><path d=\"M238 222 L262 210 L265 216 L241 228 Z\" fill=\"#B8C2CC\"/><ellipse cx=\"276\" cy=\"208\" rx=\"16\" ry=\"11\" fill=\"#F7B2A0\"/><path d=\"M270 202 C274 199 280 199 284 202\" stroke=\"#FFFFFF\" stroke-width=\"3\"/></g>",
+   "en": {
+    "n": "Braille book",
+    "w": "1824 · France",
+    "who": "Louis Braille",
+    "i": "Braille is a way of reading with your fingertips. Louis Braille, who could not see, invented it at his school in Paris when he was only 15 years old. Each letter is a pattern of tiny raised dots, and people all over the world still read Braille today.",
+    "m": [
+     [
+      "📄",
+      "thick paper",
+      "Strong paper keeps the little bumps standing up, even after many fingers have read them."
+     ],
+     [
+      "🔩",
+      "metal",
+      "The slate and the point of the stylus are metal, so they stay firm and press neat dots."
+     ],
+     [
+      "🪵",
+      "wood",
+      "A round handle, often made of wood, makes the stylus comfy to hold."
+     ]
+    ],
+    "s": [
+     [
+      "First, Louis had an idea: what if letters could be felt instead of seen?",
+      ""
+     ],
+     [
+      "He made a little box with six places for dots, in two columns of three, like the six on a dice.",
+      "cell"
+     ],
+     [
+      "Every letter gets its own pattern of raised dots.",
+      "dots"
+     ],
+     [
+      "To write, you put thick paper into a slate and press the dots with a stylus.",
+      "slate stylus"
+     ],
+     [
+      "The pages are bound together inside a strong cover, and the book is ready to read with your fingers!",
+      "pages cover"
+     ]
+    ],
+    "p": {
+     "cover": [
+      "Cover",
+      "Braille books are much bigger than ordinary books, because the dots need lots of space. One story can fill several big, thick books!"
+     ],
+     "pages": [
+      "Pages",
+      "The pages are thick and strong, so the dots do not get squashed."
+     ],
+     "dots": [
+      "Raised dots",
+      "The dots stick up from the page. A reader slides a fingertip along the line and feels each letter."
+     ],
+     "cell": [
+      "Braille cell",
+      "Every letter fits into a cell with six places for dots, like the six on a dice. This pattern means the letter G."
+     ],
+     "slate": [
+      "Slate",
+      "The slate holds the paper still and has little windows, one for each letter. You press the dots from the back, so you write from right to left, then turn the paper over to read!"
+     ],
+     "stylus": [
+      "Stylus",
+      "The stylus has a round handle and a blunt metal point. Press, press, press: each push makes one bump."
+     ]
+    },
+    "q": [
+     "How many places for dots are there in one Braille cell?",
+     "six",
+     "two",
+     "a hundred",
+     "Each Braille cell has six places for dots, in two columns of three. Different patterns make different letters."
+    ]
+   },
+   "pl": {
+    "n": "Książka brajlowska",
+    "w": "1824 · Francja",
+    "who": "Louis Braille",
+    "i": "Brajl to pismo, które czyta się opuszkami palców. Wymyślił je niewidomy chłopiec Louis Braille w swojej szkole w Paryżu, gdy miał zaledwie 15 lat. Każda litera to wzór z malutkich wypukłych kropek, a ludzie na całym świecie czytają brajlem do dziś.",
+    "m": [
+     [
+      "📄",
+      "gruby papier",
+      "Mocny papier sprawia, że wypukłe kropki się nie spłaszczają, nawet gdy dotyka ich wiele palców."
+     ],
+     [
+      "🔩",
+      "metal",
+      "Tabliczka i czubek rylca są z metalu, więc są twarde i wyciskają równe kropki."
+     ],
+     [
+      "🪵",
+      "drewno",
+      "Okrągła rączka, często drewniana, sprawia, że rylec wygodnie leży w dłoni."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw Louis wpadł na pomysł: a gdyby litery można było poczuć, a nie zobaczyć?",
+      ""
+     ],
+     [
+      "Wymyślił małe pole z sześcioma miejscami na kropki, w dwóch słupkach po trzy, jak szóstka na kostce do gry.",
+      "cell"
+     ],
+     [
+      "Każda litera dostaje swój własny wzór wypukłych kropek.",
+      "dots"
+     ],
+     [
+      "Żeby pisać, wkłada się gruby papier do tabliczki i wyciska kropki rylcem.",
+      "slate stylus"
+     ],
+     [
+      "Kartki zszywa się i oprawia w mocną okładkę. Książka jest gotowa do czytania palcami!",
+      "pages cover"
+     ]
+    ],
+    "p": {
+     "cover": [
+      "Okładka",
+      "Książki brajlowskie są dużo większe od zwykłych, bo kropki zajmują sporo miejsca. Jedna opowieść potrafi zająć kilka grubych tomów!"
+     ],
+     "pages": [
+      "Kartki",
+      "Kartki są grube i mocne, żeby kropki się nie zgniotły."
+     ],
+     "dots": [
+      "Wypukłe kropki",
+      "Kropki wystają z kartki. Czytelnik przesuwa opuszek palca wzdłuż linijki i wyczuwa każdą literę."
+     ],
+     "cell": [
+      "Sześciopunkt",
+      "Każda litera mieści się w polu z sześcioma miejscami na kropki, jak szóstka na kostce do gry. Ten wzór oznacza literę G."
+     ],
+     "slate": [
+      "Tabliczka",
+      "Tabliczka trzyma papier w miejscu i ma małe okienka, po jednym na każdą literę. Kropki wyciska się od tyłu, więc pisze się od prawej do lewej, a potem odwraca kartkę, żeby przeczytać!"
+     ],
+     "stylus": [
+      "Rylec",
+      "Rylec ma okrągłą rączkę i tępy metalowy czubek. Klik, klik, klik: każde naciśnięcie robi jedną wypukłą kropkę."
+     ]
+    },
+    "q": [
+     "Ile miejsc na kropki ma jedno pole w brajlu?",
+     "sześć",
+     "dwa",
+     "sto",
+     "Każde pole ma sześć miejsc na kropki, w dwóch słupkach po trzy. Różne wzory to różne litery."
+    ]
+   }
   }
  ],
- "figs": {},
+ "figs": {
+  "lit": [
+   [
+    "hildegard",
+    1150
+   ],
+   [
+    "shakespeare",
+    1600
+   ],
+   [
+    "lindgren",
+    1945
+   ]
+  ]
+ },
  "newIds": [
-  "soap",
-  "hourglass",
-  "harp"
+  "lit",
+  "papyrus",
+  "quill",
+  "braille"
  ]
 }

@@ -83,3 +83,4 @@ Figure ids that exist in the app (for `figs`): imhotep, hatshepsut, ahmes, hippo
 - 2026-11-22: pack v1 – printing press (physics).
 - 2026-11-23: pack v2 – thermometer (body), butterfly life cycle (nature), Moon lander Eagle (space).
 - 2026-12-07: pack v3 – soap (chem), hourglass (math), harp (music).
+- 2026-12-21: pack v4 – new subject Literature (lit) with papyrus scroll, quill pen, Braille book; figs: hildegard, shakespeare, lindgren.
