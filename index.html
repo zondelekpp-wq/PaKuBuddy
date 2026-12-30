@@ -913,6 +913,7 @@ button:active{transform:scale(.93)}
 <div class="confirm" id="confirm"><div>Make a new buddy?<br><small>(this one will be gone)</small>
   <button class="bigbtn" id="yesReset">Yes, new buddy</button><button class="bigbtn lil" id="noReset">No, keep it</button></div></div>
 
+<script src="paint.js"></script>
 <script>var LANG='en';try{LANG=localStorage.getItem('buddyLang')||'en'}catch(e){}if(LANG!=='pl')LANG='en';document.documentElement.lang=LANG;</script>
 <script>(function(){if(LANG!=='en')return;
 
@@ -1026,6 +1027,7 @@ const ZORDER=['bones','muscles','breath','tummy','blood','nerves'];
 
 let RC=0;
 function render(id,built,o={}){
+  if(window.PT&&PT.ok)try{return PT.render(id,built,o,{C,HATS,GLASSES,NECK,SHOES,HOLD,BACK,lash,darken,starPts});}catch(e){console.error(e);}
   const c=C[id],Lk=o.look||{},F=o.outfit||{},A=ANC[id];
   const coat=Lk.coat?[Lk.coat,darken(Lk.coat,0.8)]:c.coat;
   let s=`<svg viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -1284,7 +1286,9 @@ document.querySelectorAll('[data-act]').forEach(b=>b.addEventListener('click',()
 }));
 document.querySelectorAll('[data-act="slow"]').forEach(x=>x.classList.add('off'));
 
+let ptWait=0;
 $('go').onclick=()=>{
+  if(window.PT&&!PT.ok&&!ptWait){ptWait=1;const go=()=>$('go').onclick();Promise.race([PT.ready,new Promise(r=>setTimeout(r,4000))]).then(go);return;}
   if(S.creature&&S.name&&!S.gender){tmpC=S.creature;openGender(true);return;}
   if(S.creature&&S.name){openBuild(true);return;}
   openChoose();
@@ -1601,7 +1605,7 @@ function drawDress(){
     const list=CATS[tab],ent=Object.entries(list).filter(([id])=>!isLocked(tab,id));
     const selId=tab==='hair'?(S.look.hair||'short'):(cur?cur.id:'none');
     $('items').innerHTML=(tab==='hair'?'':`<button class="it ${selId==='none'?'sel':''}" data-i="none">❌<small>${LANG==="pl"?"Nic":"None"}</small></button>`)+
-      ent.map(([id,v])=>`<button class="it ${id===selId?'sel':''}" data-i="${id}">${v.e}<small>${v.n}</small></button>`).join('');
+      ent.map(([id,v])=>`<button class="it ${id===selId?'sel':''}" data-i="${id}">${window.PT&&PT.thumb(tab,id,cur,S.look.hairColor)||v.e}<small>${v.n}</small></button>`).join('');
     $('items').querySelectorAll('.it').forEach(b=>b.onclick=()=>pickItem(b.dataset.i));
   }
   const pal=tab==='body'?COATS[S.creature]:tab==='hair'?HAIRC:PAL;
@@ -4166,6 +4170,7 @@ const ZORDER=['bones','muscles','breath','tummy','blood','nerves'];
 
 let RC=0;
 function render(id,built,o={}){
+  if(window.PT&&PT.ok)try{return PT.render(id,built,o,{C,HATS,GLASSES,NECK,SHOES,HOLD,BACK,lash,darken,starPts});}catch(e){console.error(e);}
   const c=C[id],Lk=o.look||{},F=o.outfit||{},A=ANC[id];
   const coat=Lk.coat?[Lk.coat,darken(Lk.coat,0.8)]:c.coat;
   let s=`<svg viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -4424,7 +4429,9 @@ document.querySelectorAll('[data-act]').forEach(b=>b.addEventListener('click',()
 }));
 document.querySelectorAll('[data-act="slow"]').forEach(x=>x.classList.add('off'));
 
+let ptWait=0;
 $('go').onclick=()=>{
+  if(window.PT&&!PT.ok&&!ptWait){ptWait=1;const go=()=>$('go').onclick();Promise.race([PT.ready,new Promise(r=>setTimeout(r,4000))]).then(go);return;}
   if(S.creature&&S.name&&!S.gender){tmpC=S.creature;openGender(true);return;}
   if(S.creature&&S.name){openBuild(true);return;}
   openChoose();
@@ -4741,7 +4748,7 @@ function drawDress(){
     const list=CATS[tab],ent=Object.entries(list).filter(([id])=>!isLocked(tab,id));
     const selId=tab==='hair'?(S.look.hair||'short'):(cur?cur.id:'none');
     $('items').innerHTML=(tab==='hair'?'':`<button class="it ${selId==='none'?'sel':''}" data-i="none">❌<small>${LANG==="pl"?"Nic":"None"}</small></button>`)+
-      ent.map(([id,v])=>`<button class="it ${id===selId?'sel':''}" data-i="${id}">${v.e}<small>${v.n}</small></button>`).join('');
+      ent.map(([id,v])=>`<button class="it ${id===selId?'sel':''}" data-i="${id}">${window.PT&&PT.thumb(tab,id,cur,S.look.hairColor)||v.e}<small>${v.n}</small></button>`).join('');
     $('items').querySelectorAll('.it').forEach(b=>b.onclick=()=>pickItem(b.dataset.i));
   }
   const pal=tab==='body'?COATS[S.creature]:tab==='hair'?HAIRC:PAL;
