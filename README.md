@@ -5,6 +5,7 @@ Aplikacja z rodziny MaZuZo dla dzieci (ok. 5–10 lat): budowanie kumpla od śro
 - Języki: angielski (domyślny) i polski – przełącznik na ekranie startowym i w ⚙️ ustawieniach dla dorosłych
 - Działa offline (PWA), bez reklam, bez zbierania danych
 - `index.html` – cała aplikacja
+- `art.js` – malowane domki, miejsca pracy i mebelki (obrazki w środku)
 - `paint.js` – malowane postacie, szkielety i ubranka (obrazki w środku); gdyby się nie wczytał, `index.html` rysuje po staremu
 - `family.js`, `install.js` – wspólne pliki rodziny MaZuZo (pasek „Zainstaluj”, lista aplikacji)
 - `sw.js` – praca offline (przy zmianach podbij `VERSION`)

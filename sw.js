@@ -1,7 +1,7 @@
 /* MaZuZoBuddy service worker – always the newest version when online, full app offline */
-const VERSION='2026.12.30-2';
+const VERSION='2026.12.30-3';
 const CACHE='pakubuddy-'+VERSION;
-const FILES=['./','index.html','paint.js','family.js','install.js','manifest.webmanifest','icon.svg','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png','qr.svg'];
+const FILES=['./','index.html','paint.js','art.js','family.js','install.js','manifest.webmanifest','icon.svg','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png','qr.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('pakubuddy-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim()));});
 const fresh=req=>fetch(req,{cache:'no-cache'}).then(res=>{if(res.ok){const cp=res.clone();caches.open(CACHE).then(c=>c.put(req,cp));}return res;});

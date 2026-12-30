@@ -914,6 +914,7 @@ button:active{transform:scale(.93)}
   <button class="bigbtn" id="yesReset">Yes, new buddy</button><button class="bigbtn lil" id="noReset">No, keep it</button></div></div>
 
 <script src="paint.js"></script>
+<script src="art.js" defer></script>
 <script>var LANG='en';try{LANG=localStorage.getItem('buddyLang')||'en'}catch(e){}if(LANG!=='pl')LANG='en';document.documentElement.lang=LANG;</script>
 <script>(function(){if(LANG!=='en')return;
 
@@ -1873,8 +1874,8 @@ function openWork(){
   show('work');
   const skip=(S.day||0)%j.sc.length;
   W={j,list:shuffle(j.sc.filter((_,i)=>i!==skip)),i:-1,earned:0};
-  $('avp3').style.background=j.bg;
-  $('scene').innerHTML=j.deco.map((e,i)=>`<span style="left:${[6,78,12,82,45][i]}%;top:${[8,12,70,66,4][i]}%">${e}</span>`).join('');
+  $('avp3').style.background=j.bg;const ptJ=window.PT&&PT.bg&&PT.bg($('avp3'),'job',j.id);
+  $('scene').innerHTML=ptJ?'':j.deco.map((e,i)=>`<span style="left:${[6,78,12,82,45][i]}%;top:${[8,12,70,66,4][i]}%">${e}</span>`).join('');
   $('avName3').textContent=S.name;$('badge').textContent=j.e;
   $('av3').innerHTML=render(S.creature,S.built,OPT());$('av3').classList.add('walkin');setTimeout(()=>$('av3').classList.remove('walkin'),1300);
   updWorkTop();
@@ -2309,8 +2310,8 @@ function openMusic(){
 }
 function openHome(fromWork){
   show('home');night=false;lastAct=null;stopSong();$('avp4').classList.remove('night');$('wake').classList.add('hidden');
-  const [bg,deco]=ROOM[S.creature];$('avp4').style.background=bg;
-  $('scene4').innerHTML=deco.map((e,i)=>`<span class="tap" data-i="${i}" role="button" style="left:${[5,82,6,84,4][i]}%;top:${[10,10,72,70,41][i]}%;animation-delay:-${(i*0.9).toFixed(1)}s">${e}</span>`).join('');
+  const [bg,deco]=ROOM[S.creature];$('avp4').style.background=bg;if(window.PT&&PT.bg)PT.bg($('avp4'),'home',S.creature);
+  $('scene4').innerHTML=deco.map((e,i)=>`<span class="tap" data-i="${i}" role="button" style="left:${[5,82,6,84,4][i]}%;top:${[10,10,72,70,41][i]}%;animation-delay:-${(i*0.9).toFixed(1)}s">${window.PT&&PT.room?PT.room(S.creature,i,e):e}</span>`).join('');
   $('scene4').querySelectorAll('.tap').forEach(s=>s.onclick=ev=>{ev.stopPropagation();roomTap(+s.dataset.i,s);});
   $('avp4').classList.remove('furnishing','lampon');try{drawFurn(false);}catch(e){}
   $('avName4').textContent=S.name;$('homeTitle').innerHTML=`${S.name}'s <span>home</span>`;
@@ -3883,7 +3884,7 @@ function openShop(tabName){
    <div class="shoptabs"><button data-st="songs" class="${shopTab==='songs'?'sel':''}">🎵 ${TR('Songs','Piosenki')}</button><button data-st="furn" class="${shopTab==='furn'?'sel':''}">🛋️ ${TR('Furniture','Meble')}</button></div>`;
   let body='';
   if(shopTab==='songs')body=SHOP_SONGS.map(s=>{const own=S.songs[s.id];return `<div class="sitemx ${own?'own':''}"><span class="se">${s.e}</span><b>${s.t}</b><button class="prev" data-pv="${s.id}">▶</button>${own?`<span class="owned">✓ ${TR('Yours','Masz')}</span>`:`<button class="buy" data-buy="s:${s.id}">⭐ ${s.price}</button>`}</div>`;}).join('');
-  else body=FURN.map(f=>{const own=S.home.owned[f.id];return `<div class="sitemx ${own?'own':''}"><span class="se">${f.e}</span><b>${LP(f.en,f.pl)}</b>${own?`<span class="owned">✓ ${TR('Yours','Masz')}</span>`:`<button class="buy" data-buy="f:${f.id}">⭐ ${f.price}</button>`}</div>`;}).join('')+`<div class="gbtns" style="margin-top:8px"><button id="toFurnish">🛋️ ${TR('Arrange my home','Urządzaj domek')}</button></div>`;
+  else body=FURN.map(f=>{const own=S.home.owned[f.id];return `<div class="sitemx ${own?'own':''}"><span class="se">${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}</span><b>${LP(f.en,f.pl)}</b>${own?`<span class="owned">✓ ${TR('Yours','Masz')}</span>`:`<button class="buy" data-buy="f:${f.id}">⭐ ${f.price}</button>`}</div>`;}).join('')+`<div class="gbtns" style="margin-top:8px"><button id="toFurnish">🛋️ ${TR('Arrange my home','Urządzaj domek')}</button></div>`;
   sub.innerHTML=head+`<div class="shoplist">${body}</div>`;
   $('xSub').onclick=()=>{stopSong();closeSub();};
   sub.querySelectorAll('.shoptabs button').forEach(b=>b.onclick=()=>{stopSong();openShop(b.dataset.st);});
@@ -3906,7 +3907,7 @@ function buy(key,btn){
 function drawFurn(edit){
   HOME();let L=$('furn');if(!L){L=document.createElement('div');L.id='furn';$('avp4').appendChild(L);}
   L.className=edit?'edit':'';
-  L.innerHTML=S.home.placed.map((p,i)=>{const f=FURN.find(x=>x.id===p.id);return f?`<span class="fu" data-i="${i}" style="left:${p.x}%;top:${p.y}%">${f.e}${edit?'<b class="fx">✖</b>':''}</span>`:'';}).join('');
+  L.innerHTML=S.home.placed.map((p,i)=>{const f=FURN.find(x=>x.id===p.id);return f?`<span class="fu" data-i="${i}" style="left:${p.x}%;top:${p.y}%">${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}${edit?'<b class="fx">✖</b>':''}</span>`:'';}).join('');
   L.querySelectorAll('.fu').forEach(el=>{
     const i=+el.dataset.i;
     if(!edit){el.onclick=ev=>{ev.stopPropagation();furnFx(S.home.placed[i].id,el);};return;}
@@ -3927,7 +3928,7 @@ function placeFurn(id){
 }
 function drawTray(){
   const t=$('ftray');if(!t)return;const own=FURN.filter(f=>S.home.owned[f.id]);
-  t.innerHTML=own.length?own.map(f=>`<button class="ft" data-f="${f.id}"><span>${f.e}</span>${LP(f.en,f.pl)}${S.home.placed.some(p=>p.id===f.id)?' <i>✓</i>':''}</button>`).join(''):`<div class="note">${TR('You have no furniture yet. Buy some in the star shop!','Nie masz jeszcze mebli. Kup je w sklepiku za gwiazdki!')}</div>`;
+  t.innerHTML=own.length?own.map(f=>`<button class="ft" data-f="${f.id}"><span>${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}</span>${LP(f.en,f.pl)}${S.home.placed.some(p=>p.id===f.id)?' <i>✓</i>':''}</button>`).join(''):`<div class="note">${TR('You have no furniture yet. Buy some in the star shop!','Nie masz jeszcze mebli. Kup je w sklepiku za gwiazdki!')}</div>`;
   t.querySelectorAll('.ft').forEach(b=>b.onclick=()=>placeFurn(b.dataset.f));
 }
 function openFurnish(){
@@ -3990,7 +3991,7 @@ function drawAwards(){
   const all=[];['hat','top','back','neck'].forEach(cat=>Object.entries(CATS[cat]).forEach(([id,it])=>{if(it.award)all.push([cat,id,it]);}));
   const mine=all.filter(([c,id])=>AWD()[id]),myJobs=(JOBS[S.creature]||[]).map(j=>j.id),reach=new Set(['starcape',...myJobs.map(j=>AW_R2[j]),...myJobs.map(j=>'m_'+j)]),locked=all.filter(([c,id,it])=>!AWD()[id]&&reach.has(id));
   const hint=(id,it)=>{if(it.job)return TR('3 days in this job','3 dni w tej pracy');if(id==='starcape')return TR('10 days in one job','10 dni w jednej pracy');return TR('6 days in a job','6 dni w pracy');};
-  $('items').innerHTML=mine.map(([c,id,it])=>`<button class="it ${S.outfit[c]&&S.outfit[c].id===id?'sel':''}" data-aw="${c}:${id}">${it.e}<small>${it.n}</small></button>`).join('')+
+  $('items').innerHTML=mine.map(([c,id,it])=>`<button class="it ${S.outfit[c]&&S.outfit[c].id===id?'sel':''}" data-aw="${c}:${id}">${window.PT&&PT.thumb(c,id)||it.e}<small>${it.n}</small></button>`).join('')+
     locked.slice(0,12).map(([c,id,it])=>`<button class="it lockit" data-lk="${c}:${id}">🔒<small>${it.n}<br><i>${hint(id,it)}</i></small></button>`).join('')+(mine.length||locked.length?'':`<div class="note">${TR('Work to win special clothes!','Pracuj, żeby zdobyć specjalne ubrania!')}</div>`);
   $('items').querySelectorAll('[data-aw]').forEach(b=>b.onclick=()=>{const [c,id]=b.dataset.aw.split(':');const prev=S.outfit[c]||{};S.outfit[c]={id,c:prev.c||'#FFD43B',p:prev.p||'plain'};save();tab=c;drawDress();praise(null,$('avp2'));say(TR(`${CATS[c][id].n}! A special reward for hard work!`,`${CATS[c][id].n}! Specjalna nagroda za ciężką pracę!`));});
   $('items').querySelectorAll('[data-lk]').forEach(b=>b.onclick=()=>{const [c,id]=b.dataset.lk.split(':'),it=CATS[c][id];say(TR(`This is a promotion reward: ${it.n}. Go to work to win it!`,`To nagroda za awans: ${it.n}. Chodź do pracy, żeby ją zdobyć!`));});
@@ -5016,8 +5017,8 @@ function openWork(){
   show('work');
   const skip=(S.day||0)%j.sc.length;
   W={j,list:shuffle(j.sc.filter((_,i)=>i!==skip)),i:-1,earned:0};
-  $('avp3').style.background=j.bg;
-  $('scene').innerHTML=j.deco.map((e,i)=>`<span style="left:${[6,78,12,82,45][i]}%;top:${[8,12,70,66,4][i]}%">${e}</span>`).join('');
+  $('avp3').style.background=j.bg;const ptJ=window.PT&&PT.bg&&PT.bg($('avp3'),'job',j.id);
+  $('scene').innerHTML=ptJ?'':j.deco.map((e,i)=>`<span style="left:${[6,78,12,82,45][i]}%;top:${[8,12,70,66,4][i]}%">${e}</span>`).join('');
   $('avName3').textContent=S.name;$('badge').textContent=j.e;
   $('av3').innerHTML=render(S.creature,S.built,OPT());$('av3').classList.add('walkin');setTimeout(()=>$('av3').classList.remove('walkin'),1300);
   updWorkTop();
@@ -5452,8 +5453,8 @@ function openMusic(){
 }
 function openHome(fromWork){
   show('home');night=false;lastAct=null;stopSong();$('avp4').classList.remove('night');$('wake').classList.add('hidden');
-  const [bg,deco]=ROOM[S.creature];$('avp4').style.background=bg;
-  $('scene4').innerHTML=deco.map((e,i)=>`<span class="tap" data-i="${i}" role="button" style="left:${[5,82,6,84,4][i]}%;top:${[10,10,72,70,41][i]}%;animation-delay:-${(i*0.9).toFixed(1)}s">${e}</span>`).join('');
+  const [bg,deco]=ROOM[S.creature];$('avp4').style.background=bg;if(window.PT&&PT.bg)PT.bg($('avp4'),'home',S.creature);
+  $('scene4').innerHTML=deco.map((e,i)=>`<span class="tap" data-i="${i}" role="button" style="left:${[5,82,6,84,4][i]}%;top:${[10,10,72,70,41][i]}%;animation-delay:-${(i*0.9).toFixed(1)}s">${window.PT&&PT.room?PT.room(S.creature,i,e):e}</span>`).join('');
   $('scene4').querySelectorAll('.tap').forEach(s=>s.onclick=ev=>{ev.stopPropagation();roomTap(+s.dataset.i,s);});
   $('avp4').classList.remove('furnishing','lampon');try{drawFurn(false);}catch(e){}
   $('avName4').textContent=S.name;$('homeTitle').innerHTML=`Domek <span>${S.name}</span>`;
@@ -7026,7 +7027,7 @@ function openShop(tabName){
    <div class="shoptabs"><button data-st="songs" class="${shopTab==='songs'?'sel':''}">🎵 ${TR('Songs','Piosenki')}</button><button data-st="furn" class="${shopTab==='furn'?'sel':''}">🛋️ ${TR('Furniture','Meble')}</button></div>`;
   let body='';
   if(shopTab==='songs')body=SHOP_SONGS.map(s=>{const own=S.songs[s.id];return `<div class="sitemx ${own?'own':''}"><span class="se">${s.e}</span><b>${s.t}</b><button class="prev" data-pv="${s.id}">▶</button>${own?`<span class="owned">✓ ${TR('Yours','Masz')}</span>`:`<button class="buy" data-buy="s:${s.id}">⭐ ${s.price}</button>`}</div>`;}).join('');
-  else body=FURN.map(f=>{const own=S.home.owned[f.id];return `<div class="sitemx ${own?'own':''}"><span class="se">${f.e}</span><b>${LP(f.en,f.pl)}</b>${own?`<span class="owned">✓ ${TR('Yours','Masz')}</span>`:`<button class="buy" data-buy="f:${f.id}">⭐ ${f.price}</button>`}</div>`;}).join('')+`<div class="gbtns" style="margin-top:8px"><button id="toFurnish">🛋️ ${TR('Arrange my home','Urządzaj domek')}</button></div>`;
+  else body=FURN.map(f=>{const own=S.home.owned[f.id];return `<div class="sitemx ${own?'own':''}"><span class="se">${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}</span><b>${LP(f.en,f.pl)}</b>${own?`<span class="owned">✓ ${TR('Yours','Masz')}</span>`:`<button class="buy" data-buy="f:${f.id}">⭐ ${f.price}</button>`}</div>`;}).join('')+`<div class="gbtns" style="margin-top:8px"><button id="toFurnish">🛋️ ${TR('Arrange my home','Urządzaj domek')}</button></div>`;
   sub.innerHTML=head+`<div class="shoplist">${body}</div>`;
   $('xSub').onclick=()=>{stopSong();closeSub();};
   sub.querySelectorAll('.shoptabs button').forEach(b=>b.onclick=()=>{stopSong();openShop(b.dataset.st);});
@@ -7049,7 +7050,7 @@ function buy(key,btn){
 function drawFurn(edit){
   HOME();let L=$('furn');if(!L){L=document.createElement('div');L.id='furn';$('avp4').appendChild(L);}
   L.className=edit?'edit':'';
-  L.innerHTML=S.home.placed.map((p,i)=>{const f=FURN.find(x=>x.id===p.id);return f?`<span class="fu" data-i="${i}" style="left:${p.x}%;top:${p.y}%">${f.e}${edit?'<b class="fx">✖</b>':''}</span>`:'';}).join('');
+  L.innerHTML=S.home.placed.map((p,i)=>{const f=FURN.find(x=>x.id===p.id);return f?`<span class="fu" data-i="${i}" style="left:${p.x}%;top:${p.y}%">${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}${edit?'<b class="fx">✖</b>':''}</span>`:'';}).join('');
   L.querySelectorAll('.fu').forEach(el=>{
     const i=+el.dataset.i;
     if(!edit){el.onclick=ev=>{ev.stopPropagation();furnFx(S.home.placed[i].id,el);};return;}
@@ -7070,7 +7071,7 @@ function placeFurn(id){
 }
 function drawTray(){
   const t=$('ftray');if(!t)return;const own=FURN.filter(f=>S.home.owned[f.id]);
-  t.innerHTML=own.length?own.map(f=>`<button class="ft" data-f="${f.id}"><span>${f.e}</span>${LP(f.en,f.pl)}${S.home.placed.some(p=>p.id===f.id)?' <i>✓</i>':''}</button>`).join(''):`<div class="note">${TR('You have no furniture yet. Buy some in the star shop!','Nie masz jeszcze mebli. Kup je w sklepiku za gwiazdki!')}</div>`;
+  t.innerHTML=own.length?own.map(f=>`<button class="ft" data-f="${f.id}"><span>${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}</span>${LP(f.en,f.pl)}${S.home.placed.some(p=>p.id===f.id)?' <i>✓</i>':''}</button>`).join(''):`<div class="note">${TR('You have no furniture yet. Buy some in the star shop!','Nie masz jeszcze mebli. Kup je w sklepiku za gwiazdki!')}</div>`;
   t.querySelectorAll('.ft').forEach(b=>b.onclick=()=>placeFurn(b.dataset.f));
 }
 function openFurnish(){
@@ -7133,7 +7134,7 @@ function drawAwards(){
   const all=[];['hat','top','back','neck'].forEach(cat=>Object.entries(CATS[cat]).forEach(([id,it])=>{if(it.award)all.push([cat,id,it]);}));
   const mine=all.filter(([c,id])=>AWD()[id]),myJobs=(JOBS[S.creature]||[]).map(j=>j.id),reach=new Set(['starcape',...myJobs.map(j=>AW_R2[j]),...myJobs.map(j=>'m_'+j)]),locked=all.filter(([c,id,it])=>!AWD()[id]&&reach.has(id));
   const hint=(id,it)=>{if(it.job)return TR('3 days in this job','3 dni w tej pracy');if(id==='starcape')return TR('10 days in one job','10 dni w jednej pracy');return TR('6 days in a job','6 dni w pracy');};
-  $('items').innerHTML=mine.map(([c,id,it])=>`<button class="it ${S.outfit[c]&&S.outfit[c].id===id?'sel':''}" data-aw="${c}:${id}">${it.e}<small>${it.n}</small></button>`).join('')+
+  $('items').innerHTML=mine.map(([c,id,it])=>`<button class="it ${S.outfit[c]&&S.outfit[c].id===id?'sel':''}" data-aw="${c}:${id}">${window.PT&&PT.thumb(c,id)||it.e}<small>${it.n}</small></button>`).join('')+
     locked.slice(0,12).map(([c,id,it])=>`<button class="it lockit" data-lk="${c}:${id}">🔒<small>${it.n}<br><i>${hint(id,it)}</i></small></button>`).join('')+(mine.length||locked.length?'':`<div class="note">${TR('Work to win special clothes!','Pracuj, żeby zdobyć specjalne ubrania!')}</div>`);
   $('items').querySelectorAll('[data-aw]').forEach(b=>b.onclick=()=>{const [c,id]=b.dataset.aw.split(':');const prev=S.outfit[c]||{};S.outfit[c]={id,c:prev.c||'#FFD43B',p:prev.p||'plain'};save();tab=c;drawDress();praise(null,$('avp2'));say(TR(`${CATS[c][id].n}! A special reward for hard work!`,`${CATS[c][id].n}! Specjalna nagroda za ciężką pracę!`));});
   $('items').querySelectorAll('[data-lk]').forEach(b=>b.onclick=()=>{const [c,id]=b.dataset.lk.split(':'),it=CATS[c][id];say(TR(`This is a promotion reward: ${it.n}. Go to work to win it!`,`To nagroda za awans: ${it.n}. Chodź do pracy, żeby ją zdobyć!`));});
