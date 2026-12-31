@@ -1,5 +1,5 @@
 {
- "v": 5,
+ "v": 6,
  "updated": "2026-12-31",
  "subjects": [
   {
@@ -69,6 +69,20 @@
    "pl": [
     "Informatyka",
     "Witaj w sali informatyki! Programy, roboty i to, co kryje się w środku laptopa."
+   ]
+  },
+  {
+   "id": "econ",
+   "after": "math",
+   "e": "🪙",
+   "bg": "#FFF4D2",
+   "en": [
+    "Economics",
+    "Welcome to the economics classroom! Money, saving, prices and choices. Let's find out how it all works."
+   ],
+   "pl": [
+    "Ekonomia",
+    "Witaj w sali ekonomii! Pieniądze, oszczędzanie, ceny i wybory. Sprawdźmy, jak to wszystko działa."
    ]
   },
   {
@@ -4206,6 +4220,786 @@
      "Dzięki przytulaniu serce i oddech zwalniają, i czujemy się bezpieczniej."
     ]
    }
+  },
+  {
+   "id": "coin",
+   "sub": "econ",
+   "y": -600,
+   "e": "🪙",
+   "bg": "#FFF4D2",
+   "svg": "<g data-p=\"metal\"><rect x=\"16\" y=\"186\" width=\"84\" height=\"38\" rx=\"10\" fill=\"#FFE08A\"/><path class=\"a-shine\" d=\"M30 198 H66\" stroke=\"#FFF8DC\" stroke-width=\"6\"/></g>\n<g data-p=\"disc\"><circle cx=\"150\" cy=\"120\" r=\"82\" fill=\"#FFCB47\"/></g>\n<g data-p=\"rim\"><circle cx=\"150\" cy=\"120\" r=\"82\" fill=\"none\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"120\" r=\"74\" stroke=\"#D99A1C\" stroke-width=\"7\" stroke-dasharray=\"5 9\"/></g>\n<g data-p=\"lion\"><circle cx=\"150\" cy=\"118\" r=\"44\" fill=\"#E89B3C\"/><circle cx=\"118\" cy=\"84\" r=\"11\" fill=\"#E89B3C\"/><circle cx=\"182\" cy=\"84\" r=\"11\" fill=\"#E89B3C\"/><circle cx=\"150\" cy=\"122\" r=\"31\" fill=\"#FFE2A3\"/><circle cx=\"138\" cy=\"116\" r=\"4\" fill=\"#3A2E4F\"/><circle cx=\"162\" cy=\"116\" r=\"4\" fill=\"#3A2E4F\"/><path d=\"M143 126 H157 L150 133 Z\" fill=\"#3A2E4F\"/><path d=\"M150 133 Q143 142 137 136 M150 133 Q157 142 163 136\"/></g>\n<g data-p=\"hammer\"><g class=\"a-wig\"><path d=\"M244 84 L268 226\" stroke-width=\"15\"/><path d=\"M244 84 L268 226\" stroke=\"#C98F5E\" stroke-width=\"9\"/><rect x=\"212\" y=\"50\" width=\"70\" height=\"36\" rx=\"8\" fill=\"#9AA6BC\" transform=\"rotate(-9 247 68)\"/></g></g>",
+   "en": {
+    "n": "Coin",
+    "w": "about 600 BC · Lydia, today Türkiye",
+    "who": "craftsmen in Lydia",
+    "i": "Long ago there were no shops with prices. People swapped: you give me eggs, I give you shoes. But what if the shoemaker does not want any eggs? Then somebody in the kingdom of Lydia had an idea: little lumps of metal that everybody will take. Coins!",
+    "m": [
+     [
+      "✨",
+      "electrum",
+      "This is a natural mix of gold and silver. People found it in rivers."
+     ],
+     [
+      "🔨",
+      "a stamp and a hammer",
+      "The picture was cut into hard metal and then hammered into the coin."
+     ]
+    ],
+    "s": [
+     [
+      "First, metal is melted.",
+      "metal"
+     ],
+     [
+      "It is divided into small pieces, and each piece weighs the same.",
+      "disc"
+     ],
+     [
+      "A piece goes on top of a stamp. Bang! One blow of the hammer.",
+      "hammer"
+     ],
+     [
+      "Now there is a lion on it, the sign of the king of Lydia.",
+      "lion"
+     ],
+     [
+      "Later people added neat rims, so nobody could secretly cut a bit off.",
+      "rim"
+     ]
+    ],
+    "p": {
+     "metal": [
+      "Metal",
+      "Gold and silver do not rust, there is not much of them, and everybody likes them. That is why they were good for money."
+     ],
+     "disc": [
+      "Disc",
+      "Every coin weighed the same, so nobody had to weigh the metal while shopping."
+     ],
+     "rim": [
+      "Rim",
+      "Look at the edge of a coin at home. It often has tiny lines. They once helped people notice that somebody had filed some metal away!"
+     ],
+     "lion": [
+      "Lion",
+      "The sign meant: the king promises that this coin is good. Money works because people trust it."
+     ],
+     "hammer": [
+      "Hammer",
+      "Coins were made by hand, one by one. Today a machine in a mint makes hundreds of them in one minute."
+     ]
+    },
+    "q": [
+     "Why did people invent coins?",
+     "swapping things was tricky",
+     "they needed buttons",
+     "they were bored",
+     "With coins you can sell your eggs to one person and buy shoes from somebody else."
+    ]
+   },
+   "pl": {
+    "n": "Moneta",
+    "w": "ok. 600 p.n.e. · Lidia, dzisiejsza Turcja",
+    "who": "rzemieślnicy z Lidii",
+    "i": "Dawno temu nie było sklepów z cenami. Ludzie się wymieniali: ty mi dasz jajka, ja ci dam buty. Ale co zrobić, jeśli szewc nie chce jajek? W królestwie Lidii ktoś wpadł na pomysł: małe kawałki metalu, które przyjmie każdy. Monety!",
+    "m": [
+     [
+      "✨",
+      "elektrum",
+      "To naturalna mieszanka złota i srebra. Znajdowano ją w rzekach."
+     ],
+     [
+      "🔨",
+      "stempel i młotek",
+      "Obrazek wycinano w twardym metalu, a potem wybijano na monecie."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw topi się metal.",
+      "metal"
+     ],
+     [
+      "Dzieli się go na małe kawałki i każdy waży tyle samo.",
+      "disc"
+     ],
+     [
+      "Kawałek kładzie się na stemplu. Bach! Jedno uderzenie młotka.",
+      "hammer"
+     ],
+     [
+      "I już jest na nim lew, znak króla Lidii.",
+      "lion"
+     ],
+     [
+      "Później zaczęto robić równe brzegi, żeby nikt nie mógł po cichu odciąć kawałka.",
+      "rim"
+     ]
+    ],
+    "p": {
+     "metal": [
+      "Metal",
+      "Złoto i srebro nie rdzewieją, jest ich mało i wszystkim się podobają. Dlatego nadawały się na pieniądze."
+     ],
+     "disc": [
+      "Krążek",
+      "Każda moneta ważyła tyle samo, więc na zakupach nie trzeba było ważyć metalu."
+     ],
+     "rim": [
+      "Brzeg",
+      "Obejrzyj w domu brzeg monety. Często ma malutkie kreseczki. Dawniej dzięki nim było widać, że ktoś spiłował trochę metalu!"
+     ],
+     "lion": [
+      "Lew",
+      "Ten znak mówił: król obiecuje, że moneta jest dobra. Pieniądze działają, bo ludzie im ufają."
+     ],
+     "hammer": [
+      "Młotek",
+      "Monety robiono ręcznie, jedną po drugiej. Dziś maszyna w mennicy wybija ich setki w ciągu minuty."
+     ]
+    },
+    "q": [
+     "Po co ludzie wymyślili monety?",
+     "bo wymienianie się było kłopotliwe",
+     "bo brakowało im guzików",
+     "z nudów",
+     "Dzięki monetom możesz sprzedać jajka jednej osobie, a buty kupić u kogoś innego."
+    ]
+   }
+  },
+  {
+   "id": "banknote",
+   "sub": "econ",
+   "y": 1024,
+   "e": "💵",
+   "bg": "#E3F4E6",
+   "svg": "<g data-p=\"coins\"><g fill=\"#A9A3B8\"><circle cx=\"38\" cy=\"206\" r=\"20\"/><circle cx=\"66\" cy=\"196\" r=\"20\"/><circle cx=\"94\" cy=\"208\" r=\"20\"/></g><g fill=\"#E3F4E6\"><rect x=\"32\" y=\"200\" width=\"12\" height=\"12\"/><rect x=\"60\" y=\"190\" width=\"12\" height=\"12\"/><rect x=\"88\" y=\"202\" width=\"12\" height=\"12\"/></g></g>\n<g data-p=\"paper\"><rect x=\"88\" y=\"14\" width=\"132\" height=\"176\" rx=\"8\" fill=\"#FFF3D6\"/><rect x=\"98\" y=\"24\" width=\"112\" height=\"156\" rx=\"5\" stroke=\"#6FAF86\" stroke-width=\"4\"/></g>\n<g data-p=\"picture\"><path d=\"M108 90 Q126 56 146 72 Q168 42 200 90 Z\" fill=\"#A8DDB5\"/><path d=\"M130 90 V72 L146 60 L162 72 V90 Z\" fill=\"#FFB98A\"/></g>\n<g data-p=\"number\"><path d=\"M112 36 H196 M112 48 H176\" stroke=\"#6C5B96\" stroke-width=\"6\"/></g>\n<g data-p=\"seal\"><g class=\"a-pulse\"><rect x=\"156\" y=\"124\" width=\"44\" height=\"44\" rx=\"7\" fill=\"#FF6B5E\"/><path d=\"M166 136 H190 M166 146 H182 M174 136 V158 M190 146 V158\" stroke=\"#FFE9E4\" stroke-width=\"4\"/></g></g>\n<g data-p=\"fibres\"><path d=\"M112 112 Q120 104 130 112 M116 134 Q128 128 138 138 M112 158 Q122 150 132 160\" stroke=\"#D9B27A\" stroke-width=\"3\"/></g>\n<g data-p=\"press\"><g class=\"a-key\"><rect x=\"236\" y=\"96\" width=\"50\" height=\"34\" rx=\"6\" fill=\"#C98F5E\"/><path d=\"M261 96 V72\" stroke-width=\"13\"/><path d=\"M261 96 V72\" stroke=\"#E0B184\" stroke-width=\"7\"/></g></g>",
+   "en": {
+    "n": "Banknote",
+    "w": "1024 · China",
+    "who": "merchants in Sichuan",
+    "i": "In the Chinese province of Sichuan coins were made of iron. For big shopping you needed a cart full of money! So merchants left the coins in a safe place and got a piece of paper in return. In 1024 the government began to print this paper money itself.",
+    "m": [
+     [
+      "🌳",
+      "mulberry bark",
+      "The bark was boiled and turned into tough paper."
+     ],
+     [
+      "🖌️",
+      "ink",
+      "Different colours of ink made the notes harder to copy."
+     ]
+    ],
+    "s": [
+     [
+      "It began with a problem: a heap of heavy iron coins.",
+      "coins"
+     ],
+     [
+      "Strong paper was made from the bark of the mulberry tree.",
+      "paper fibres"
+     ],
+     [
+      "Pictures and signs were printed on it with a carved block.",
+      "press picture"
+     ],
+     [
+      "The value was added: how much it is worth.",
+      "number"
+     ],
+     [
+      "And a red seal at the end. Now it is real money!",
+      "seal"
+     ]
+    ],
+    "p": {
+     "coins": [
+      "Iron coins",
+      "Chinese coins had a square hole, so you could thread them on a string and carry them."
+     ],
+     "paper": [
+      "Paper",
+      "A piece of paper weighs almost nothing, and it can be worth as much as a whole sack of coins."
+     ],
+     "picture": [
+      "Picture",
+      "Detailed pictures are difficult to copy. That is why banknotes still have so many tiny lines."
+     ],
+     "number": [
+      "Value",
+      "The paper itself is cheap. It is worth something, because everybody agrees and trusts it."
+     ],
+     "seal": [
+      "Seal",
+      "A seal showed that the note was real. Today we have shiny strips and pictures that appear when you hold the note up to the light."
+     ],
+     "fibres": [
+      "Fibres",
+      "Long fibres make the paper strong. Euro notes are made from cotton, so they feel different from a page in a notebook."
+     ],
+     "press": [
+      "Printing block",
+      "The pattern was carved in a block, covered with ink and pressed onto the paper."
+     ]
+    },
+    "q": [
+     "Why did paper money appear?",
+     "iron coins were too heavy",
+     "paper tastes better",
+     "coins ran away",
+     "A light note replaced a heavy sack of iron coins."
+    ]
+   },
+   "pl": {
+    "n": "Banknot",
+    "w": "1024 · Chiny",
+    "who": "kupcy z Syczuanu",
+    "i": "W chińskiej prowincji Syczuan monety robiono z żelaza. Na duże zakupy trzeba było wieźć cały wóz pieniędzy! Dlatego kupcy zostawiali monety w bezpiecznym miejscu i dostawali za nie kartkę. W 1024 roku takie papierowe pieniądze zaczęło drukować samo państwo.",
+    "m": [
+     [
+      "🌳",
+      "kora morwy",
+      "Korę gotowano i robiono z niej mocny papier."
+     ],
+     [
+      "🖌️",
+      "tusz",
+      "Różne kolory tuszu sprawiały, że banknoty trudniej było podrobić."
+     ]
+    ],
+    "s": [
+     [
+      "Zaczęło się od kłopotu: sterty ciężkich żelaznych monet.",
+      "coins"
+     ],
+     [
+      "Z kory drzewa morwowego zrobiono mocny papier.",
+      "paper fibres"
+     ],
+     [
+      "Rzeźbionym klockiem odbito na nim obrazki i znaki.",
+      "press picture"
+     ],
+     [
+      "Dopisano wartość, czyli ile banknot jest wart.",
+      "number"
+     ],
+     [
+      "Na koniec czerwona pieczęć. Teraz to prawdziwe pieniądze!",
+      "seal"
+     ]
+    ],
+    "p": {
+     "coins": [
+      "Żelazne monety",
+      "Chińskie monety miały kwadratową dziurkę, żeby można było nawlec je na sznurek."
+     ],
+     "paper": [
+      "Papier",
+      "Kartka prawie nic nie waży, a może być warta tyle, co cały worek monet."
+     ],
+     "picture": [
+      "Obrazek",
+      "Szczegółowy obrazek trudno podrobić. Dlatego banknoty do dziś mają tyle cieniutkich kreseczek."
+     ],
+     "number": [
+      "Wartość",
+      "Sam papier jest tani. Banknot jest coś wart, bo wszyscy się na to umówili i sobie ufają."
+     ],
+     "seal": [
+      "Pieczęć",
+      "Pieczęć pokazywała, że banknot jest prawdziwy. Dziś mamy błyszczące paski i obrazki, które widać dopiero pod światło."
+     ],
+     "fibres": [
+      "Włókna",
+      "Długie włókna wzmacniają papier. Dzisiejsze banknoty często robi się z bawełny, dlatego są inne w dotyku niż kartka z zeszytu."
+     ],
+     "press": [
+      "Klocek do druku",
+      "Wzór rzeźbiono w klocku, smarowano tuszem i odciskano na papierze."
+     ]
+    },
+    "q": [
+     "Dlaczego powstały papierowe pieniądze?",
+     "bo żelazne monety były za ciężkie",
+     "bo papier jest smaczniejszy",
+     "bo monety uciekały",
+     "Lekki banknot zastąpił ciężki worek żelaznych monet."
+    ]
+   }
+  },
+  {
+   "id": "piggybank",
+   "sub": "econ",
+   "y": 1350,
+   "e": "🐷",
+   "bg": "#FFE7EE",
+   "svg": "<g data-p=\"feet\"><path d=\"M92 176 H120 V218 H92 Z M176 176 H204 V218 H176 Z\" fill=\"#E88FA6\"/></g>\n<g data-p=\"belly\"><ellipse cx=\"150\" cy=\"138\" rx=\"96\" ry=\"62\" fill=\"#FFA9C0\"/><path d=\"M244 128 Q268 118 262 138 Q254 152 270 156\" stroke-width=\"5\"/><path d=\"M96 112 Q112 92 138 88\" stroke=\"#FFD3DE\" stroke-width=\"7\"/></g>\n<g data-p=\"savings\"><g class=\"a-tw\" fill=\"#FFD43B\"><circle cx=\"132\" cy=\"172\" r=\"12\"/><circle cx=\"156\" cy=\"176\" r=\"12\"/><circle cx=\"180\" cy=\"170\" r=\"12\"/><circle cx=\"146\" cy=\"156\" r=\"12\"/><circle cx=\"168\" cy=\"154\" r=\"12\"/></g></g>\n<g data-p=\"face\"><path d=\"M86 108 L84 66 L124 88 Z\" fill=\"#FF8FAC\"/><circle cx=\"82\" cy=\"122\" r=\"6\" fill=\"#3A2E4F\"/><ellipse cx=\"48\" cy=\"142\" rx=\"21\" ry=\"25\" fill=\"#FF8FAC\"/><ellipse cx=\"42\" cy=\"136\" rx=\"4\" ry=\"6\" fill=\"#B34F6C\" stroke=\"none\"/><ellipse cx=\"54\" cy=\"148\" rx=\"4\" ry=\"6\" fill=\"#B34F6C\" stroke=\"none\"/></g>\n<g data-p=\"slot\"><rect x=\"134\" y=\"72\" width=\"48\" height=\"12\" rx=\"6\" fill=\"#6B2E44\"/></g>\n<g data-p=\"coin\"><g class=\"a-bob\"><circle cx=\"158\" cy=\"38\" r=\"22\" fill=\"#FFD43B\"/><circle cx=\"158\" cy=\"38\" r=\"14\" stroke=\"#D99A1C\"/></g></g>",
+   "en": {
+    "n": "Piggy bank",
+    "w": "about 1350 · Java",
+    "who": "potters on the island of Java",
+    "i": "Why do we keep coins in a pig? Potters on the island of Java were already making clay pigs with a slot in the back about seven hundred years ago. A round pig was a sign of plenty. You feed it one coin at a time, and one day it is full!",
+    "m": [
+     [
+      "🏺",
+      "clay",
+      "The first pigs were made of baked clay. There was no way to open them, so you had to break them!"
+     ],
+     [
+      "🪙",
+      "coins",
+      "Every little coin counts, because small sums add up."
+     ]
+    ],
+    "s": [
+     [
+      "First, a round belly is made from soft clay.",
+      "belly"
+     ],
+     [
+      "Then come feet and a friendly face.",
+      "feet face"
+     ],
+     [
+      "A narrow slot is cut in the back, and the pig is baked in a fire.",
+      "slot"
+     ],
+     [
+      "Now drop a coin in. Clink!",
+      "coin"
+     ],
+     [
+      "Coin after coin, your savings grow.",
+      "savings"
+     ]
+    ],
+    "p": {
+     "feet": [
+      "Feet",
+      "Sturdy little feet hold up the heavy belly. Coins weigh a lot!"
+     ],
+     "belly": [
+      "Belly",
+      "The belly is empty inside. The more patient you are, the heavier it gets."
+     ],
+     "savings": [
+      "Savings",
+      "Saving means: I am not spending it today, so that I can have something bigger later. Put in two coins every week, and after a year you will have more than a hundred!"
+     ],
+     "face": [
+      "Face",
+      "A friendly face reminds you of your dream. You can stick a picture of it on your own money box."
+     ],
+     "slot": [
+      "Slot",
+      "A coin goes in easily, but it does not want to come out. That helps, when you are tempted to spend it."
+     ],
+     "coin": [
+      "Coin",
+      "A clever trick is to divide your pocket money into three parts: to spend, to save and to share."
+     ]
+    },
+    "q": [
+     "What does saving mean?",
+     "keeping some money for later",
+     "spending everything at once",
+     "feeding real pigs",
+     "When you save a little at a time, you can buy something that costs more."
+    ]
+   },
+   "pl": {
+    "n": "Świnka skarbonka",
+    "w": "ok. 1350 · Jawa",
+    "who": "garncarze z wyspy Jawa",
+    "i": "Dlaczego trzymamy monety w śwince? Garncarze z wyspy Jawa lepili gliniane świnki z otworem na grzbiecie już około siedemset lat temu. Okrągła świnka oznaczała dostatek. Karmisz ją monetą po monecie, aż pewnego dnia jest pełna!",
+    "m": [
+     [
+      "🏺",
+      "glina",
+      "Pierwsze świnki były z wypalonej gliny. Nie dało się ich otworzyć, trzeba było je rozbić!"
+     ],
+     [
+      "🪙",
+      "monety",
+      "Liczy się każda, bo z małych sum robi się duża."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw z miękkiej gliny lepi się okrągły brzuszek.",
+      "belly"
+     ],
+     [
+      "Potem nóżki i miły pyszczek.",
+      "feet face"
+     ],
+     [
+      "Na grzbiecie wycina się wąski otwór i wypala świnkę w ogniu.",
+      "slot"
+     ],
+     [
+      "Teraz wrzuć monetę. Brzdęk!",
+      "coin"
+     ],
+     [
+      "Moneta po monecie rosną twoje oszczędności.",
+      "savings"
+     ]
+    ],
+    "p": {
+     "feet": [
+      "Nóżki",
+      "Mocne nóżki dźwigają ciężki brzuszek. Monety sporo ważą!"
+     ],
+     "belly": [
+      "Brzuszek",
+      "W środku jest pusty. Im więcej masz cierpliwości, tym robi się cięższy."
+     ],
+     "savings": [
+      "Oszczędności",
+      "Oszczędzać to znaczy: nie wydaję dziś, żeby później mieć coś większego. Wrzucaj dwie monety co tydzień, a po roku będzie ich ponad sto!"
+     ],
+     "face": [
+      "Pyszczek",
+      "Miły pyszczek przypomina o marzeniu. Na swojej skarbonce możesz nakleić jego obrazek."
+     ],
+     "slot": [
+      "Otwór",
+      "Moneta łatwo wpada, ale trudno ją wyjąć. To pomaga, kiedy kusi, żeby ją wydać."
+     ],
+     "coin": [
+      "Moneta",
+      "Sprytny sposób to podzielić kieszonkowe na trzy części: na wydatki, na oszczędności i na dzielenie się z innymi."
+     ]
+    },
+    "q": [
+     "Co to znaczy oszczędzać?",
+     "odkładać trochę pieniędzy na później",
+     "wydać wszystko od razu",
+     "karmić prawdziwe świnki",
+     "Kiedy odkładasz po trochu, możesz potem kupić coś droższego."
+    ]
+   }
+  },
+  {
+   "id": "market",
+   "sub": "econ",
+   "y": 1776,
+   "e": "🍋",
+   "bg": "#FFF9DB",
+   "svg": "<g data-p=\"roof\"><path d=\"M32 66 L56 18 H244 L268 66 Z\" fill=\"#FF8FA3\"/><path d=\"M80 66 L94 18 H130 L122 66 Z M172 66 L168 18 H206 L220 66 Z\" fill=\"#FFF6F0\"/><path d=\"M48 66 V150 M252 66 V150\" stroke-width=\"7\"/></g>\n<g data-p=\"seller\"><path d=\"M80 146 Q78 112 106 110 Q134 112 132 146 Z\" fill=\"#7CC8FF\"/><circle cx=\"106\" cy=\"92\" r=\"21\" fill=\"#FFDCC8\"/><path d=\"M85 88 Q88 66 108 68 Q128 70 127 88 Q106 78 85 88 Z\" fill=\"#8A5A3C\"/><circle cx=\"99\" cy=\"93\" r=\"2.500\" fill=\"#3A2E4F\"/><circle cx=\"113\" cy=\"93\" r=\"2.500\" fill=\"#3A2E4F\"/><path d=\"M99 101 Q106 107 113 101\"/></g>\n<g data-p=\"counter\"><rect x=\"34\" y=\"146\" width=\"232\" height=\"78\" rx=\"8\" fill=\"#D9A066\"/><path d=\"M34 170 H266\" stroke=\"#B97F45\"/></g>\n<g data-p=\"lemonade\"><path d=\"M160 100 H198 L193 146 H165 Z\" fill=\"#FFF0A0\"/><path d=\"M198 108 Q214 110 208 130 L196 130\" /><circle class=\"a-bob\" cx=\"178\" cy=\"122\" r=\"9\" fill=\"#FFD43B\"/><path d=\"M222 122 H244 L240 146 H226 Z\" fill=\"#FFF0A0\"/></g>\n<g data-p=\"price\"><rect x=\"52\" y=\"178\" width=\"66\" height=\"36\" rx=\"7\" fill=\"#fff\"/><circle cx=\"72\" cy=\"196\" r=\"10\" fill=\"#FFD43B\"/><circle cx=\"96\" cy=\"196\" r=\"10\" fill=\"#FFD43B\"/></g>\n<g data-p=\"box\"><rect x=\"176\" y=\"180\" width=\"70\" height=\"36\" rx=\"6\" fill=\"#8EE0A0\"/><path d=\"M196 190 H226\" stroke-width=\"5\"/><circle class=\"a-tw\" cx=\"211\" cy=\"204\" r=\"6\" fill=\"#FFD43B\"/></g>",
+   "en": {
+    "n": "Lemonade stall",
+    "w": "1776 · Scotland",
+    "who": "Adam Smith",
+    "i": "Let's open a shop! How much should lemonade cost? The Scottish thinker Adam Smith wrote a famous book about it in 1776. He explained why people trade, where prices come from, and why it is worth sharing the work. Economics is the science of choosing well.",
+    "m": [
+     [
+      "🍋",
+      "costs",
+      "Lemons, sugar and cups cost money. You have to pay for them first."
+     ],
+     [
+      "⏰",
+      "work and time",
+      "Somebody has to squeeze the lemons. Work is worth something too."
+     ]
+    ],
+    "s": [
+     [
+      "We need a place to sell.",
+      "counter roof"
+     ],
+     [
+      "We buy lemons and make lemonade. Those are our costs.",
+      "lemonade"
+     ],
+     [
+      "Now we choose a price: not too low, and not too high.",
+      "price"
+     ],
+     [
+      "The seller smiles, and the customers come.",
+      "seller"
+     ],
+     [
+      "In the evening we count the cash box. What is left after paying the costs is our profit!",
+      "box"
+     ]
+    ],
+    "p": {
+     "roof": [
+      "Stall",
+      "A good place matters. On a hot day by the playground you will sell more than on a rainy day in a forest!"
+     ],
+     "seller": [
+      "Seller",
+      "One person squeezes, another pours and another sells. When everybody does one job well, there is more lemonade. Adam Smith called this the division of labour."
+     ],
+     "counter": [
+      "Counter",
+      "This is where buyer and seller meet. Both should be happy: one gets a drink, and the other gets money."
+     ],
+     "lemonade": [
+      "Lemonade",
+      "When lots of people are thirsty and there is little lemonade, the price goes up. When there is plenty of it, the price goes down."
+     ],
+     "price": [
+      "Price",
+      "If the price is too high, nobody will buy. If it is too low, there will not be enough money for new lemons."
+     ],
+     "box": [
+      "Cash box",
+      "You sold lemonade for ten coins, and the lemons cost six. Your profit is four coins!"
+     ]
+    },
+    "q": [
+     "You earned ten coins, and the lemons cost six. What is your profit?",
+     "four coins",
+     "sixteen coins",
+     "one lemon",
+     "Profit is what is left when you take the costs away. Ten take away six is four."
+    ]
+   },
+   "pl": {
+    "n": "Stragan z lemoniadą",
+    "w": "1776 · Szkocja",
+    "who": "Adam Smith",
+    "i": "Otwieramy sklep! Ile powinna kosztować lemoniada? Szkocki myśliciel Adam Smith napisał o tym w 1776 roku słynną książkę. Wyjaśnił, po co ludzie handlują, skąd się biorą ceny i dlaczego warto dzielić się pracą. Ekonomia to nauka o tym, jak dobrze wybierać.",
+    "m": [
+     [
+      "🍋",
+      "koszty",
+      "Cytryny, cukier i kubki kosztują. Najpierw trzeba za nie zapłacić."
+     ],
+     [
+      "⏰",
+      "praca i czas",
+      "Ktoś musi wycisnąć cytryny. Praca też jest coś warta."
+     ]
+    ],
+    "s": [
+     [
+      "Potrzebujemy miejsca do sprzedawania.",
+      "counter roof"
+     ],
+     [
+      "Kupujemy cytryny i robimy lemoniadę. To nasze koszty.",
+      "lemonade"
+     ],
+     [
+      "Teraz wybieramy cenę: nie za niską i nie za wysoką.",
+      "price"
+     ],
+     [
+      "Sprzedawca się uśmiecha i przychodzą klienci.",
+      "seller"
+     ],
+     [
+      "Wieczorem liczymy pieniądze w kasetce. To, co zostanie po odjęciu kosztów, to nasz zysk!",
+      "box"
+     ]
+    ],
+    "p": {
+     "roof": [
+      "Stragan",
+      "Ważne jest dobre miejsce. W upał przy placu zabaw sprzedasz więcej niż w deszcz w środku lasu!"
+     ],
+     "seller": [
+      "Sprzedawca",
+      "Jedna osoba wyciska, druga nalewa, a trzecia sprzedaje. Kiedy każdy robi dobrze jedną rzecz, lemoniady jest więcej. Adam Smith nazwał to podziałem pracy."
+     ],
+     "counter": [
+      "Lada",
+      "Tu spotykają się kupujący i sprzedający. Zadowoleni powinni być oboje: jedno dostaje picie, a drugie pieniądze."
+     ],
+     "lemonade": [
+      "Lemoniada",
+      "Kiedy wielu ludziom chce się pić, a lemoniady jest mało, cena rośnie. Kiedy jest jej dużo, cena spada."
+     ],
+     "price": [
+      "Cena",
+      "Jeśli cena będzie za wysoka, nikt nie kupi. Jeśli za niska, zabraknie pieniędzy na nowe cytryny."
+     ],
+     "box": [
+      "Kasetka",
+      "Za lemoniadę masz dziesięć monet, a cytryny kosztowały sześć. Twój zysk to cztery monety!"
+     ]
+    },
+    "q": [
+     "Masz ze sprzedaży dziesięć monet, a cytryny kosztowały sześć. Jaki jest zysk?",
+     "cztery monety",
+     "szesnaście monet",
+     "jedna cytryna",
+     "Zysk to pieniądze, które zostają po odjęciu kosztów. Dziesięć odjąć sześć to cztery."
+    ]
+   }
+  },
+  {
+   "id": "card",
+   "sub": "econ",
+   "y": 1974,
+   "e": "💳",
+   "bg": "#E6EDFF",
+   "svg": "<g data-p=\"bank\"><path d=\"M196 62 L242 28 L288 62 Z\" fill=\"#FFE9A8\"/><path d=\"M202 62 H282 V74 H202 Z M196 112 H288 V124 H196 Z\" fill=\"#FFF6D6\"/><path d=\"M212 74 H222 V112 H212 Z M237 74 H247 V112 H237 Z M262 74 H272 V112 H262 Z\" fill=\"#FFE9A8\"/></g>\n<g data-p=\"terminal\"><rect x=\"186\" y=\"136\" width=\"86\" height=\"92\" rx=\"12\" fill=\"#6C5B96\"/><rect x=\"198\" y=\"146\" width=\"62\" height=\"28\" rx=\"5\" fill=\"#BFF0CB\"/><path d=\"M216 160 L226 168 L244 152\" stroke=\"#2F9E5B\" stroke-width=\"5\"/><path d=\"M204 188 H254 M204 202 H254 M204 216 H254\" stroke=\"#E9E3F7\" stroke-width=\"7\" stroke-dasharray=\"10 10\"/></g>\n<g data-p=\"plastic\"><rect x=\"14\" y=\"78\" width=\"148\" height=\"96\" rx=\"13\" fill=\"#7CA8FF\"/><path d=\"M14 140 Q80 104 162 134 V161 Q162 174 149 174 H27 Q14 174 14 161 Z\" fill=\"#9DC0FF\"/></g>\n<g data-p=\"chip\"><rect x=\"30\" y=\"100\" width=\"34\" height=\"28\" rx=\"6\" fill=\"#FFD43B\"/><path d=\"M30 114 H40 M54 114 H64 M47 100 V108 M47 120 V128\" /><rect x=\"40\" y=\"108\" width=\"14\" height=\"12\" rx=\"3\" fill=\"#FFE98F\"/></g>\n<g data-p=\"digits\"><path d=\"M30 148 H146 M30 160 H92\" stroke=\"#fff\" stroke-width=\"7\" stroke-dasharray=\"17 12\"/></g>\n<g data-p=\"waves\"><path class=\"a-pulse\" d=\"M128 94 Q136 104 128 114 M138 88 Q150 104 138 120 M148 82 Q164 104 148 126\" stroke=\"#fff\" stroke-width=\"4\"/></g>",
+   "en": {
+    "n": "Payment card",
+    "w": "1974 · France",
+    "who": "Roland Moreno",
+    "i": "Beep! And it is paid. But where is the money? A card has no coins inside. In 1974 the French inventor Roland Moreno had the idea of a tiny chip that keeps information safe. The card only tells the bank: please move the money from my account to the shop.",
+    "m": [
+     [
+      "💳",
+      "plastic",
+      "It is thin, light and it does not mind getting wet."
+     ],
+     [
+      "🏖️",
+      "a silicon chip",
+      "The chip is a tiny computer. It is smaller than your fingernail!"
+     ],
+     [
+      "🥉",
+      "copper wire",
+      "A thin loop of wire is hidden inside the card. It works as an antenna."
+     ]
+    ],
+    "s": [
+     [
+      "First, a card is cut out of plastic.",
+      "plastic"
+     ],
+     [
+      "It gets a chip: a tiny safe for secrets.",
+      "chip"
+     ],
+     [
+      "It gets its own number too, different from every other card.",
+      "digits"
+     ],
+     [
+      "Hold the card close to the terminal, and they talk by radio.",
+      "waves terminal"
+     ],
+     [
+      "The terminal asks the bank. The bank checks: is there enough money? Yes! Beep.",
+      "bank"
+     ]
+    ],
+    "p": {
+     "bank": [
+      "Bank",
+      "The bank looks after people's money and writes down who has how much. When you pay, one number gets smaller and another one gets bigger."
+     ],
+     "terminal": [
+      "Terminal",
+      "The terminal is the shop's little device. It asks the bank for permission, and the answer comes in a second or two."
+     ],
+     "plastic": [
+      "Card",
+      "Paying by card is real spending, even though you cannot see any coins disappear. When the money in the account runs out, the card stops working."
+     ],
+     "chip": [
+      "Chip",
+      "For every payment the chip makes a new secret code, so nobody can copy an old one."
+     ],
+     "digits": [
+      "Number",
+      "The number shows which account the card belongs to. We never show it to strangers, and the PIN code is a secret!"
+     ],
+     "waves": [
+      "Radio waves",
+      "The waves reach only a few centimetres. That is why you have to hold the card really close."
+     ]
+    },
+    "q": [
+     "Where does the money come from when a grown-up pays by card?",
+     "from their bank account",
+     "from inside the card",
+     "from the sky",
+     "The card has no money in it. It tells the bank to move money from the account to the shop."
+    ]
+   },
+   "pl": {
+    "n": "Karta płatnicza",
+    "w": "1974 · Francja",
+    "who": "Roland Moreno",
+    "i": "Pik! I zapłacone. Ale gdzie są pieniądze? W karcie nie ma przecież monet. W 1974 roku francuski wynalazca Roland Moreno wymyślił kartę z malutkim układem, który bezpiecznie przechowuje informacje. Karta mówi tylko bankowi: proszę przekazać pieniądze z mojego konta do sklepu.",
+    "m": [
+     [
+      "💳",
+      "plastik",
+      "Jest cienki, lekki i nie boi się wody."
+     ],
+     [
+      "🏖️",
+      "krzemowy chip",
+      "Chip to malutki komputer. Jest mniejszy niż twój paznokieć!"
+     ],
+     [
+      "🥉",
+      "miedziany drucik",
+      "W karcie ukryta jest cienka pętla z drutu. Działa jak antena."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw z plastiku wycina się kartę.",
+      "plastic"
+     ],
+     [
+      "Dostaje chip, czyli malutki sejf na sekrety.",
+      "chip"
+     ],
+     [
+      "Dostaje też własny numer, inny niż wszystkie pozostałe karty.",
+      "digits"
+     ],
+     [
+      "Zbliżamy kartę do terminala i rozmawiają ze sobą przez radio.",
+      "waves terminal"
+     ],
+     [
+      "Terminal pyta bank. Bank sprawdza: czy wystarczy pieniędzy? Tak! Pik.",
+      "bank"
+     ]
+    ],
+    "p": {
+     "bank": [
+      "Bank",
+      "Bank pilnuje pieniędzy i zapisuje, kto ile ma. Kiedy płacisz, jedna liczba się zmniejsza, a druga rośnie."
+     ],
+     "terminal": [
+      "Terminal",
+      "Terminal to małe urządzenie w sklepie. Pyta bank o zgodę, a odpowiedź przychodzi po sekundzie lub dwóch."
+     ],
+     "plastic": [
+      "Karta",
+      "Płacenie kartą to prawdziwe wydawanie, chociaż nie widać znikających monet. Kiedy na koncie skończą się pieniądze, karta przestaje działać."
+     ],
+     "chip": [
+      "Chip",
+      "Do każdej płatności chip tworzy nowy tajny kod, żeby nikt nie mógł użyć starego."
+     ],
+     "digits": [
+      "Numer",
+      "Numer mówi, do którego konta należy karta. Nie pokazujemy go obcym, a kod PIN to tajemnica!"
+     ],
+     "waves": [
+      "Fale radiowe",
+      "Fale sięgają tylko na kilka centymetrów. Dlatego kartę trzeba przyłożyć naprawdę blisko."
+     ]
+    },
+    "q": [
+     "Skąd się biorą pieniądze, kiedy dorosły płaci kartą?",
+     "z jego konta w banku",
+     "ze środka karty",
+     "z nieba",
+     "W karcie nie ma pieniędzy. Karta prosi bank, żeby przekazał je z konta do sklepu."
+    ]
+   }
   }
  ],
  "figs": {
@@ -4292,6 +5086,20 @@
     "kahlo",
     1940
    ]
+  ],
+  "econ": [
+   [
+    "aristotle",
+    -340
+   ],
+   [
+    "copernicus",
+    1526
+   ],
+   [
+    "newton",
+    1696
+   ]
   ]
  },
  "newIds": [
@@ -4299,6 +5107,7 @@
   "earth",
   "animals",
   "tech",
+  "econ",
   "feelings",
   "lever",
   "magnet",
@@ -4316,6 +5125,11 @@
   "laptop",
   "feelbrain",
   "facefeel",
-  "teddy"
+  "teddy",
+  "coin",
+  "banknote",
+  "piggybank",
+  "market",
+  "card"
  ]
 }
