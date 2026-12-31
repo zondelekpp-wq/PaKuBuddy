@@ -744,15 +744,50 @@ button:active{transform:scale(.93)}
  .brush{width:90px;height:90px}
 }
 
+
+/* ---- painted start page ---- */
+#start{container-type:size;justify-content:flex-start;gap:0;padding:0 !important;background:#FBE3E4;overflow:hidden}
+#start>*{position:relative;z-index:2}
+#start>.bgblobs{display:none}
+#start>.stscene{position:absolute;z-index:1;left:50%;bottom:0;transform:translateX(-50%);width:max(100cqw,56.05cqh);aspect-ratio:750/1338;background:url(start-p.webp) center/100% 100%;pointer-events:none}
+.stcast{position:absolute;inset:0}
+.stc{position:absolute;transform:translate(-50%,-100%);opacity:0;animation:stIn .7s cubic-bezier(.2,1.3,.4,1) forwards;pointer-events:auto;cursor:pointer}
+.stc svg{display:block;width:100%;height:auto;overflow:visible}
+.stc i{display:block;transform-origin:50% 100%}.stc.hop i{animation:stHop .7s ease}
+@keyframes stIn{0%{opacity:0;margin-top:6%}100%{opacity:1;margin-top:0}}
+@keyframes stHop{0%,100%{transform:none}30%{transform:translateY(-14%) scale(.97,1.05)}60%{transform:translateY(0) scale(1.05,.94)}}
+.stc.s-bee i{animation:stFly 5.5s ease-in-out infinite}
+@keyframes stFly{0%,100%{transform:translate(0,0) rotate(-3deg)}30%{transform:translate(9%,-9%) rotate(4deg)}65%{transform:translate(-7%,5%) rotate(-5deg)}}
+.stc.s-fish i{transform-origin:50% 50%;animation:stSwim 6s ease-in-out infinite}
+@keyframes stSwim{0%,58%,100%{transform:translate(0,0) rotate(0)}66%{transform:translate(4%,-30%) rotate(20deg)}76%{transform:translate(-3%,-42%) rotate(0)}88%{transform:translate(-9%,-6%) rotate(-22deg)}94%{transform:translate(-5%,2%) rotate(0)}}
+.stc .shadow{opacity:.2}.stc.s-bee .shadow,.stc.s-fish .shadow{display:none}
+#start h1{margin:max(84px,11.5cqh) 0 clamp(12px,2.6cqh,26px);font-size:clamp(40px,13.2cqw,104px);line-height:1;letter-spacing:-.5px;color:#E8588F;-webkit-text-stroke:.16em #fff;paint-order:stroke fill;filter:drop-shadow(0 4px 0 rgba(196,120,160,.35)) drop-shadow(0 8px 14px rgba(150,90,140,.22));animation:stTitle 4.5s ease-in-out infinite}
+#start h1 span{color:#8B62DC}
+@keyframes stTitle{0%,100%{transform:rotate(-1.200deg)}50%{transform:rotate(1.200deg) translateY(-3px)}}
+#start #go{font-size:clamp(22px,6cqw,34px);padding:.55em 1.25em;border:4px solid #fff}
+#start .langpick{position:absolute;top:16px;left:16px;gap:8px}
+#start .langpick button{font-size:15px;padding:8px 12px;border-radius:16px;display:flex;align-items:center;gap:7px}
+.langpick button{display:inline-flex;align-items:center;gap:7px;justify-content:center}
+.flag{width:24px;height:16px;border-radius:4px;box-shadow:0 0 0 1px rgba(80,60,100,.18);flex:none}
+@container (min-aspect-ratio:1/1){
+ #start>.stscene{width:max(100cqw,178.4cqh);aspect-ratio:1338/750;background-image:url(start-l.webp)}
+ #start h1{margin-top:max(58px,9cqh);font-size:clamp(32px,14cqh,120px)}#start #go{font-size:clamp(18px,5cqh,34px)}
+}
+/* the same meadow, very soft, behind the first choices */
+#choose,#gender,#names,#jobs{background:linear-gradient(rgba(255,246,250,.55),rgba(255,246,250,.74)),url(start-p.webp) center bottom/cover}
+@media (min-aspect-ratio:1/1){#choose,#gender,#names,#jobs{background:linear-gradient(rgba(255,246,250,.55),rgba(255,246,250,.74)),url(start-l.webp) center bottom/cover}}
+.gcards .card{height:auto;max-height:none;padding:18px 8px 16px}.gcards .card svg{width:100%;height:auto;max-height:min(46vh,430px);overflow:visible}
+.gcards .card,.cards .card{align-self:center}
+@media(max-height:480px){.gcards .card svg{max-height:38vh}}
 </style>
 </head>
 <body>
 
 <section class="screen on" id="start">
-  <div class="bgblobs"><i></i><i></i><i></i><i></i></div><div class="float">🐰🐶🐥🐝🐠</div>
+  <div class="bgblobs"><i></i><i></i><i></i><i></i></div><div class="stscene" aria-hidden="true"><div class="stcast" id="stcast"></div></div>
   <h1>MaZuZo<span>Buddy</span></h1>
   <button class="bigbtn" id="go">▶ Let's play!</button>
-  <div class="langpick"><button data-lang="en">🇬🇧 English</button><button data-lang="pl">🇵🇱 Polski</button></div>
+  <div class="langpick"><button data-lang="en"><svg class="flag" viewBox="0 0 60 40"><rect width="60" height="40" fill="#2B4C9B"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#D8384A" stroke-width="3.200"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="13"/><path d="M30 0V40M0 20H60" stroke="#D8384A" stroke-width="7.500"/></svg>English</button><button data-lang="pl"><svg class="flag" viewBox="0 0 60 40"><rect width="60" height="40" fill="#fff"/><rect y="20" width="60" height="20" fill="#DC3C50"/></svg>Polski</button></div>
   <button class="mini gear" style="position:absolute;top:16px;right:18px" aria-label="Settings">⚙️</button>
 </section>
 
@@ -882,7 +917,7 @@ button:active{transform:scale(.93)}
 <div class="confirm" id="settings"><div class="setbox">
   <h3>⚙️ Settings for grown-ups</h3>
   <div class="setl">Language</div>
-  <div class="langpick"><button data-lang="en">🇬🇧 English</button><button data-lang="pl">🇵🇱 Polski</button></div>
+  <div class="langpick"><button data-lang="en"><svg class="flag" viewBox="0 0 60 40"><rect width="60" height="40" fill="#2B4C9B"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#D8384A" stroke-width="3.200"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="13"/><path d="M30 0V40M0 20H60" stroke="#D8384A" stroke-width="7.500"/></svg>English</button><button data-lang="pl"><svg class="flag" viewBox="0 0 60 40"><rect width="60" height="40" fill="#fff"/><rect y="20" width="60" height="20" fill="#DC3C50"/></svg>Polski</button></div>
   <div class="setl" id="renL">Name</div><div class="setrow"><input id="renIn" maxlength="14" autocomplete="off"><button class="bigbtn lil" id="renOk">✏️</button></div>
   <div class="setl">Voice (best first)</div><div id="voiceList" class="vlist"></div>
   <div class="setl">Speaking speed</div><input type="range" id="rateR" min="0.8" max="1.15" step="0.05">
@@ -1294,6 +1329,15 @@ $('go').onclick=()=>{
   if(S.creature&&S.name){openBuild(true);return;}
   openChoose();
 };
+/* the whole gang stands on the start page; your own buddy comes dressed the way you left it */
+function drawStart(){
+  const box=$('stcast');if(!box||!(window.PT&&PT.ok))return;const wide=$('start').clientWidth>=$('start').clientHeight;
+  const P=wide?{human:[37,88,15.5],bunny:[50,91,15],dog:[63.5,88,15.5],chick:[27,93,12],bee:[34.5,57,8.500],fish:[80.5,104,12.5]}:{human:[33,83.500,30],dog:[62,82.500,29],bunny:[47,90,28],chick:[25,93,22],bee:[41,64,15],fish:[80,101,23]};
+  box.innerHTML=Object.entries(P).map(([c,p],i)=>{const me=S.creature===c&&S.name,o=me?OPT():{look:c==='human'?defLook('girl'):{},gender:c==='human'?'girl':''};return `<div class="stc s-${c}" data-c="${c}" style="left:${p[0]}%;top:${p[1]}%;width:${p[2]}%;z-index:${Math.round(p[1])};animation-delay:${i*.12}s"><i>${render(c,ALL,o)}</i></div>`;}).join('');
+  box.querySelectorAll('.stc').forEach(e=>e.onclick=()=>{e.classList.remove('hop');void e.offsetWidth;e.classList.add('hop');});
+}
+if(window.PT&&PT.ready)PT.ready.then(()=>{if($('start').classList.contains('on'))drawStart();});
+{let sw=null;addEventListener('resize',()=>{clearTimeout(sw);sw=setTimeout(()=>{if($('start').classList.contains('on'))drawStart();},250);});}
 let tmpC=null,tmpN=null,tmpG=null;
 function openChoose(){
   show('choose');tmpC=null;$('pick').classList.add('hidden');
@@ -4032,7 +4076,7 @@ function placeFurn(id){
 }
 function drawTray(){
   const t=$('ftray');if(!t)return;const own=FURN.filter(f=>S.home.owned[f.id]);
-  t.innerHTML=own.length?own.map(f=>`<button class="ft" data-f="${f.id}"><span>${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}</span>${LP(f.en,f.pl)}${S.home.placed.some(p=>p.id===f.id)?' <i>✓</i>':''}</button>`).join(''):`<div class="note">${TR('You have no furniture yet. Buy some in the star shop!','Nie masz jeszcze mebli. Kup je w sklepiku za gwiazdki!')}</div>`;
+  t.innerHTML=own.length?own.map(f=>`<button class="ft" data-f="${f.id}"><span>${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}</span>${LP(f.en,f.pl)}${S.home.placed.some(p=>p.id===f.id)?' <i>✓</i>':''}</button>`).join(''):`<div class="note" style="grid-column:1/-1;flex:1 1 100%">${TR('You have no furniture yet. Buy some in the star shop!','Nie masz jeszcze mebli. Kup je w sklepiku za gwiazdki!')}</div>`;
   t.querySelectorAll('.ft').forEach(b=>b.onclick=()=>placeFurn(b.dataset.f));
 }
 function openFurnish(){
@@ -4541,6 +4585,15 @@ $('go').onclick=()=>{
   if(S.creature&&S.name){openBuild(true);return;}
   openChoose();
 };
+/* the whole gang stands on the start page; your own buddy comes dressed the way you left it */
+function drawStart(){
+  const box=$('stcast');if(!box||!(window.PT&&PT.ok))return;const wide=$('start').clientWidth>=$('start').clientHeight;
+  const P=wide?{human:[37,88,15.5],bunny:[50,91,15],dog:[63.5,88,15.5],chick:[27,93,12],bee:[34.5,57,8.500],fish:[80.5,104,12.5]}:{human:[33,83.500,30],dog:[62,82.500,29],bunny:[47,90,28],chick:[25,93,22],bee:[41,64,15],fish:[80,101,23]};
+  box.innerHTML=Object.entries(P).map(([c,p],i)=>{const me=S.creature===c&&S.name,o=me?OPT():{look:c==='human'?defLook('girl'):{},gender:c==='human'?'girl':''};return `<div class="stc s-${c}" data-c="${c}" style="left:${p[0]}%;top:${p[1]}%;width:${p[2]}%;z-index:${Math.round(p[1])};animation-delay:${i*.12}s"><i>${render(c,ALL,o)}</i></div>`;}).join('');
+  box.querySelectorAll('.stc').forEach(e=>e.onclick=()=>{e.classList.remove('hop');void e.offsetWidth;e.classList.add('hop');});
+}
+if(window.PT&&PT.ready)PT.ready.then(()=>{if($('start').classList.contains('on'))drawStart();});
+{let sw=null;addEventListener('resize',()=>{clearTimeout(sw);sw=setTimeout(()=>{if($('start').classList.contains('on'))drawStart();},250);});}
 let tmpC=null,tmpN=null,tmpG=null;
 function openChoose(){
   show('choose');tmpC=null;$('pick').classList.add('hidden');
@@ -7279,7 +7332,7 @@ function placeFurn(id){
 }
 function drawTray(){
   const t=$('ftray');if(!t)return;const own=FURN.filter(f=>S.home.owned[f.id]);
-  t.innerHTML=own.length?own.map(f=>`<button class="ft" data-f="${f.id}"><span>${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}</span>${LP(f.en,f.pl)}${S.home.placed.some(p=>p.id===f.id)?' <i>✓</i>':''}</button>`).join(''):`<div class="note">${TR('You have no furniture yet. Buy some in the star shop!','Nie masz jeszcze mebli. Kup je w sklepiku za gwiazdki!')}</div>`;
+  t.innerHTML=own.length?own.map(f=>`<button class="ft" data-f="${f.id}"><span>${window.PT&&PT.ic?PT.ic('f_'+f.id,f.e):f.e}</span>${LP(f.en,f.pl)}${S.home.placed.some(p=>p.id===f.id)?' <i>✓</i>':''}</button>`).join(''):`<div class="note" style="grid-column:1/-1;flex:1 1 100%">${TR('You have no furniture yet. Buy some in the star shop!','Nie masz jeszcze mebli. Kup je w sklepiku za gwiazdki!')}</div>`;
   t.querySelectorAll('.ft').forEach(b=>b.onclick=()=>placeFurn(b.dataset.f));
 }
 function openFurnish(){
