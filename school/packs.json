@@ -1,6 +1,6 @@
 {
- "v": 4,
- "updated": "2026-12-21",
+ "v": 5,
+ "updated": "2026-12-31",
  "subjects": [
   {
    "id": "lit",
@@ -13,6 +13,76 @@
    "pl": [
     "Literatura",
     "Witaj w sali literatury! Opowieści, książki i wszystkie sprytne sposoby, które ludzie wymyślili, żeby je zapisać."
+   ]
+  },
+  {
+   "id": "forces",
+   "after": "physics",
+   "e": "🧲",
+   "bg": "#E6F1FF",
+   "en": [
+    "Physics",
+    "Welcome to the physics classroom! Why do things fall, stick, swing and shine? Let's find out the secret rules of the world."
+   ],
+   "pl": [
+    "Fizyka",
+    "Witaj w sali fizyki! Dlaczego rzeczy spadają, przyciągają się, bujają i świecą? Poznajmy tajne zasady, według których działa świat."
+   ]
+  },
+  {
+   "id": "earth",
+   "after": "geo",
+   "e": "🌋",
+   "bg": "#FFE6DC",
+   "en": [
+    "Our planet",
+    "Welcome to the classroom of our planet! Volcanoes, water, and what is hiding deep under your feet."
+   ],
+   "pl": [
+    "Nasza planeta",
+    "Witaj w sali naszej planety! Wulkany, woda i to, co kryje się głęboko pod twoimi stopami."
+   ]
+  },
+  {
+   "id": "animals",
+   "after": "nature",
+   "e": "🐾",
+   "bg": "#E8F3E4",
+   "en": [
+    "Animals",
+    "Welcome to the animals classroom! Let's look closely at some amazing bodies, and find out what every part is for."
+   ],
+   "pl": [
+    "Zwierzęta",
+    "Witaj w sali zwierząt! Przyjrzyjmy się z bliska niezwykłym zwierzętom i sprawdźmy, do czego służy im każda część ciała."
+   ]
+  },
+  {
+   "id": "tech",
+   "after": "math",
+   "e": "💻",
+   "bg": "#F1EAFF",
+   "en": [
+    "Computers",
+    "Welcome to the computers classroom! Programs, robots, and what is hiding inside a laptop."
+   ],
+   "pl": [
+    "Informatyka",
+    "Witaj w sali informatyki! Programy, roboty i to, co kryje się w środku laptopa."
+   ]
+  },
+  {
+   "id": "feelings",
+   "after": "body",
+   "e": "💗",
+   "bg": "#FFE9F1",
+   "en": [
+    "Feelings",
+    "Welcome to the feelings classroom! Joy, sadness, anger and fear. Let's find out where they come from, and what helps."
+   ],
+   "pl": [
+    "Emocje",
+    "Witaj w sali emocji! Radość, smutek, złość i strach. Sprawdźmy, skąd się biorą i co pomaga."
    ]
   }
  ],
@@ -1568,6 +1638,2574 @@
      "Każde pole ma sześć miejsc na kropki, w dwóch słupkach po trzy. Różne wzory to różne litery."
     ]
    }
+  },
+  {
+   "id": "lever",
+   "sub": "forces",
+   "y": -260,
+   "e": "⚖️",
+   "bg": "#FFF3DA",
+   "svg": "<g class=\"deco\" stroke=\"none\"><ellipse cx=\"150\" cy=\"214\" rx=\"130\" ry=\"14\" fill=\"#CDEBB0\"/></g>\n<g data-p=\"pivot\"><path d=\"M196 136 L228 208 H164 Z\" fill=\"#FF9F68\"/><circle cx=\"196\" cy=\"160\" r=\"8\" fill=\"#FFE0C2\"/></g>\n<g class=\"a-wig\"><g data-p=\"beam\"><rect x=\"14\" y=\"122\" width=\"262\" height=\"16\" rx=\"8\" fill=\"#D9A066\" transform=\"rotate(3 196 130)\"/><path d=\"M40 124 H120 M150 130 H176\" stroke=\"#B97F45\"/></g>\n<g data-p=\"load\"><path d=\"M214 128 Q206 88 236 80 Q270 76 276 104 Q280 122 270 132 Z\" fill=\"#B8B4C8\"/><path d=\"M226 100 Q234 90 246 92\" stroke=\"#E6E3F0\" stroke-width=\"5\"/><circle cx=\"238\" cy=\"110\" r=\"3\" fill=\"#3A2E4F\" stroke=\"none\"/><circle cx=\"258\" cy=\"110\" r=\"3\" fill=\"#3A2E4F\" stroke=\"none\"/><path d=\"M243 118 Q248 122 253 118\"/></g>\n<g data-p=\"push\"><path d=\"M36 32 H60 V72 H76 L48 106 L20 72 H36 Z\" fill=\"#7CC8FF\"/></g></g>",
+   "en": {
+    "n": "Lever",
+    "w": "about 260 BC · Greece",
+    "who": "Archimedes",
+    "i": "Physics begins with a push! A lever is a long bar that rests on a point, just like a seesaw. With a long enough lever, one child can lift a rock that is much too heavy to pick up. Archimedes worked out the rule more than two thousand years ago.",
+    "m": [
+     [
+      "🪵",
+      "a strong bar",
+      "Wood or metal works well, because the bar must not bend or snap."
+     ],
+     [
+      "🪨",
+      "a firm support",
+      "The support carries both the bar and the rock, so it has to be hard and steady."
+     ]
+    ],
+    "s": [
+     [
+      "First, there is a rock. It is so heavy that nobody can pick it up.",
+      "load"
+     ],
+     [
+      "Put a firm support close to the rock.",
+      "pivot"
+     ],
+     [
+      "Slide a long bar under the rock, over the support.",
+      "beam"
+     ],
+     [
+      "Now push down on the far end. Up goes the rock!",
+      "push"
+     ]
+    ],
+    "p": {
+     "pivot": [
+      "Pivot",
+      "The pivot is the point the bar turns around. The closer it is to the rock, the easier the lifting gets."
+     ],
+     "beam": [
+      "Bar",
+      "The long side of the bar moves a long way with a small push. The short side moves only a little, but with a big push."
+     ],
+     "load": [
+      "Load",
+      "The load is the thing you want to lift. Its weight is the Earth pulling it down."
+     ],
+     "push": [
+      "Push",
+      "A push or a pull is called a force. You push down here, and the lever pushes up over there."
+     ]
+    },
+    "q": [
+     "You want to lift a heavy rock with a lever. Where do you push?",
+     "at the far end of the long side",
+     "right next to the rock",
+     "on your own nose",
+     "The further from the pivot you push, the stronger your push becomes at the other end."
+    ]
+   },
+   "pl": {
+    "n": "Dźwignia",
+    "w": "ok. 260 p.n.e. · Grecja",
+    "who": "Archimedes",
+    "i": "Fizyka zaczyna się od pchnięcia! Dźwignia to długa belka oparta w jednym punkcie, zupełnie jak huśtawka na placu zabaw. Z dostatecznie długą dźwignią nawet dziecko podniesie głaz, którego nie dałoby się unieść rękami. Tę zasadę opisał Archimedes ponad dwa tysiące lat temu.",
+    "m": [
+     [
+      "🪵",
+      "mocna belka",
+      "Dobre jest drewno albo metal, bo belka nie może się wygiąć ani złamać."
+     ],
+     [
+      "🪨",
+      "twarda podpora",
+      "Podpora dźwiga i belkę, i głaz, dlatego musi być twarda i stabilna."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw jest głaz. Taki ciężki, że nikt go nie podniesie.",
+      "load"
+     ],
+     [
+      "Blisko głazu stawiamy twardą podporę.",
+      "pivot"
+     ],
+     [
+      "Pod głaz wsuwamy długą belkę i opieramy ją na podporze.",
+      "beam"
+     ],
+     [
+      "Teraz naciskamy na drugi koniec. I głaz jedzie w górę!",
+      "push"
+     ]
+    ],
+    "p": {
+     "pivot": [
+      "Punkt podparcia",
+      "Wokół tego punktu obraca się belka. Im bliżej głazu go ustawisz, tym łatwiej będzie podnosić."
+     ],
+     "beam": [
+      "Belka",
+      "Długie ramię belki przesuwa się daleko, ale wystarczy lekko nacisnąć. Krótkie ramię przesuwa się tylko trochę, za to z wielką siłą."
+     ],
+     "load": [
+      "Ciężar",
+      "Ciężar to rzecz, którą chcesz podnieść. Jest ciężka, bo przyciąga ją Ziemia."
+     ],
+     "push": [
+      "Siła",
+      "Pchanie i ciągnięcie to w fizyce siła. Ty naciskasz tutaj w dół, a dźwignia po drugiej stronie pcha w górę."
+     ]
+    },
+    "q": [
+     "Chcesz podnieść ciężki głaz dźwignią. Gdzie trzeba nacisnąć?",
+     "na końcu długiego ramienia",
+     "tuż obok głazu",
+     "na własny nos",
+     "Im dalej od punktu podparcia naciskasz, tym większa siła działa po drugiej stronie."
+    ]
+   }
+  },
+  {
+   "id": "magnet",
+   "sub": "forces",
+   "y": -600,
+   "e": "🧲",
+   "bg": "#E6F1FF",
+   "svg": "<g data-p=\"field\"><path d=\"M92 74 C92 10 208 10 208 74 M70 74 C64 -8 236 -8 230 74\" stroke=\"#8FB8F0\" stroke-width=\"4\" stroke-dasharray=\"8 8\" transform=\"translate(0 14)\"/><circle class=\"a-tw\" cx=\"150\" cy=\"40\" r=\"6\" fill=\"#FFE27A\" stroke=\"none\"/></g>\n<g data-p=\"body\"><path d=\"M66 120 V148 A84 78 0 0 0 234 148 V120 H190 V146 A40 36 0 0 1 110 146 V120 Z\" fill=\"#FF6B7F\"/><path d=\"M80 150 Q86 192 124 206\" stroke=\"#FFB3BE\" stroke-width=\"6\"/></g>\n<g data-p=\"north\"><rect x=\"66\" y=\"86\" width=\"44\" height=\"38\" rx=\"5\" fill=\"#7CA8FF\"/><path d=\"M80 114 V96 L96 114 V96\" stroke=\"#fff\" stroke-width=\"4\"/></g>\n<g data-p=\"south\"><rect x=\"190\" y=\"86\" width=\"44\" height=\"38\" rx=\"5\" fill=\"#F4F6FA\"/><path d=\"M221 99 Q212 92 206 98 Q203 104 212 106 Q222 108 218 114 Q211 119 203 112\" stroke=\"#FF6B7F\" stroke-width=\"4\"/></g>\n<g data-p=\"clip\"><g class=\"a-bob\"><path d=\"M262 96 V132 A9 9 0 0 0 280 132 V86 A12 12 0 0 0 256 86 V134\" stroke=\"#8E97A8\" stroke-width=\"5\"/><path d=\"M20 96 V132 A9 9 0 0 0 38 132 V86 A12 12 0 0 0 14 86 V134\" stroke=\"#8E97A8\" stroke-width=\"5\"/></g></g>",
+   "en": {
+    "n": "Magnet",
+    "w": "about 600 BC · Greece",
+    "who": "Thales of Miletus",
+    "i": "A magnet can pull things without even touching them! Long ago, people found strange dark stones that iron stuck to. The Greek thinker Thales was one of the first to wonder why. Today we have magnets in fridges, headphones and trains.",
+    "m": [
+     [
+      "🪨",
+      "magnetite",
+      "This natural stone was the very first magnet that people found."
+     ],
+     [
+      "🔩",
+      "steel",
+      "Steel is mostly iron. It can be turned into a magnet that stays strong for years."
+     ]
+    ],
+    "s": [
+     [
+      "First, a bar of hot steel is bent into a horseshoe shape.",
+      "body"
+     ],
+     [
+      "Then a strong magnet or electricity lines up billions of tiny magnets hidden inside the steel. Now it has two ends.",
+      "north south"
+     ],
+     [
+      "An invisible magnetic field appears around the ends.",
+      "field"
+     ],
+     [
+      "Bring a steel paper clip close. Snap! It jumps to the magnet.",
+      "clip"
+     ]
+    ],
+    "p": {
+     "field": [
+      "Magnetic field",
+      "You cannot see it, but it is there: the space where the magnet can pull. We draw it as curved lines from one end to the other."
+     ],
+     "body": [
+      "Horseshoe shape",
+      "Bending the magnet brings both ends close together, so they can pull at the same time."
+     ],
+     "north": [
+      "North pole",
+      "Two north poles push each other away. A north pole and a south pole love to stick together."
+     ],
+     "south": [
+      "South pole",
+      "Every magnet has two poles. If you cut a magnet in half, you get two smaller magnets, each with a north and a south!"
+     ],
+     "clip": [
+      "Paper clip",
+      "The clip is made of steel, so the magnet pulls it. Wood, paper and plastic do not feel the pull at all."
+     ]
+    },
+    "q": [
+     "Which of these will stick to a magnet?",
+     "a steel paper clip",
+     "a wooden spoon",
+     "a piece of cheese",
+     "Magnets pull iron, and steel is mostly iron. Wood and cheese do not stick."
+    ]
+   },
+   "pl": {
+    "n": "Magnes",
+    "w": "ok. 600 p.n.e. · Grecja",
+    "who": "Tales z Miletu",
+    "i": "Magnes przyciąga rzeczy, nawet ich nie dotykając! Dawno temu ludzie znaleźli dziwne ciemne kamienie, do których lgnęło żelazo. Grecki myśliciel Tales jako jeden z pierwszych zastanawiał się, dlaczego tak jest. Dziś magnesy są w lodówkach, w słuchawkach, a nawet w pociągach.",
+    "m": [
+     [
+      "🪨",
+      "magnetyt",
+      "Ten naturalny kamień był pierwszym magnesem, jaki znaleźli ludzie."
+     ],
+     [
+      "🔩",
+      "stal",
+      "Stal to głównie żelazo. Można z niej zrobić magnes, który działa przez wiele lat."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw rozgrzany pręt ze stali wygina się w kształt podkowy.",
+      "body"
+     ],
+     [
+      "Potem silny magnes albo prąd ustawia równo miliardy malutkich magnesików ukrytych w stali. Teraz podkowa ma dwa bieguny.",
+      "north south"
+     ],
+     [
+      "Wokół biegunów pojawia się niewidzialne pole magnetyczne.",
+      "field"
+     ],
+     [
+      "Zbliżamy stalowy spinacz. Pstryk! Sam przyskakuje do magnesu.",
+      "clip"
+     ]
+    ],
+    "p": {
+     "field": [
+      "Pole magnetyczne",
+      "Nie widać go, ale tam jest: to miejsce, w którym magnes potrafi przyciągać. Rysujemy je jako łuki od jednego bieguna do drugiego."
+     ],
+     "body": [
+      "Podkowa",
+      "Wygięcie zbliża do siebie oba końce magnesu, więc przyciągają jednocześnie."
+     ],
+     "north": [
+      "Biegun północny",
+      "Dwa bieguny północne się odpychają. A północny z południowym od razu się do siebie przyklejają."
+     ],
+     "south": [
+      "Biegun południowy",
+      "Każdy magnes ma dwa bieguny. Jeśli przetniesz magnes na pół, powstaną dwa mniejsze i każdy znowu będzie miał oba bieguny!"
+     ],
+     "clip": [
+      "Spinacz",
+      "Spinacz jest ze stali, dlatego magnes go przyciąga. Drewno, papier i plastik w ogóle tego nie czują."
+     ]
+    },
+    "q": [
+     "Co przyklei się do magnesu?",
+     "stalowy spinacz",
+     "drewniana łyżka",
+     "kawałek sera",
+     "Magnes przyciąga żelazo, a stal to głównie żelazo. Drewno i ser się nie przykleją."
+    ]
+   }
+  },
+  {
+   "id": "prism",
+   "sub": "forces",
+   "y": 1666,
+   "e": "🌈",
+   "bg": "#EDE9FF",
+   "svg": "<g data-p=\"window\"><rect x=\"8\" y=\"16\" width=\"56\" height=\"150\" rx=\"8\" fill=\"#6C5B96\"/><circle cx=\"36\" cy=\"84\" r=\"9\" fill=\"#FFF6C9\"/></g>\n<g data-p=\"ray\"><path class=\"a-glow\" d=\"M40 80 L132 122 L130 132 L36 90 Z\" fill=\"#FFF6C9\" stroke=\"#F2D77A\"/></g>\n<g data-p=\"rainbow\" stroke=\"none\"><path d=\"M172 118 L286 82 V100 L172 122Z\" fill=\"#FF7B7B\"/><path d=\"M172 122 L286 100 V117 L172 126Z\" fill=\"#FFB259\"/><path d=\"M172 126 L286 117 V134 L172 130Z\" fill=\"#FFE66B\"/><path d=\"M172 130 L286 134 V152 L172 134Z\" fill=\"#86DB8B\"/><path d=\"M172 134 L286 152 V170 L172 138Z\" fill=\"#74B8FF\"/><path d=\"M172 138 L286 170 V190 L172 142Z\" fill=\"#A98BFF\"/></g>\n<g data-p=\"glass\"><path d=\"M150 62 L208 178 H92 Z\" fill=\"#DDF4FF\" fill-opacity=\".82\"/><path class=\"a-shine\" d=\"M146 88 L118 146\" stroke=\"#fff\" stroke-width=\"7\"/></g>\n<g data-p=\"stand\"><path d=\"M84 180 H216 L228 212 H72 Z\" fill=\"#D9A066\"/><path d=\"M92 196 H208\" stroke=\"#B97F45\"/></g>",
+   "en": {
+    "n": "Prism",
+    "w": "1666 · England",
+    "who": "Isaac Newton",
+    "i": "Sunlight looks white, but it is hiding a secret. Isaac Newton let a thin beam of sun into a dark room and sent it through a triangle of glass. A whole rainbow appeared on the wall!",
+    "m": [
+     [
+      "🔺",
+      "clear glass",
+      "Glass slows light down, and that makes the light bend."
+     ],
+     [
+      "☀️",
+      "sunlight",
+      "Sunlight is a mix of every colour of the rainbow."
+     ]
+    ],
+    "s": [
+     [
+      "Newton closed the shutters to make the room dark, and left one tiny hole.",
+      "window"
+     ],
+     [
+      "He set a glass prism on a stand.",
+      "stand glass"
+     ],
+     [
+      "A thin ray of sunlight came in through the hole.",
+      "ray"
+     ],
+     [
+      "The glass bent each colour by a different amount, and out came a rainbow!",
+      "rainbow"
+     ]
+    ],
+    "p": {
+     "window": [
+      "Dark shutter",
+      "In a dark room, one small beam of light is easy to see. The tiny hole makes the beam thin."
+     ],
+     "ray": [
+      "White ray",
+      "White light is really many colours travelling together."
+     ],
+     "rainbow": [
+      "Rainbow",
+      "Red bends the least and violet bends the most, so the colours spread out like a fan. Raindrops do the same thing in the sky!"
+     ],
+     "glass": [
+      "Glass prism",
+      "Light bends when it goes into the glass, and bends again when it comes out."
+     ],
+     "stand": [
+      "Stand",
+      "The stand keeps the glass still, so the rainbow stays in one place on the wall."
+     ]
+    },
+    "q": [
+     "What is hiding inside white sunlight?",
+     "all the colours of the rainbow",
+     "only yellow",
+     "lemonade",
+     "A prism, or a raindrop, spreads white light out, and then we can see its colours."
+    ]
+   },
+   "pl": {
+    "n": "Pryzmat",
+    "w": "1666 · Anglia",
+    "who": "Isaac Newton",
+    "i": "Światło słońca wydaje się białe, ale kryje pewną tajemnicę. Isaac Newton wpuścił do ciemnego pokoju cieniutki promień i skierował go na szklany trójkąt. Na ścianie pojawiła się cała tęcza!",
+    "m": [
+     [
+      "🔺",
+      "przezroczyste szkło",
+      "W szkle światło zwalnia i dlatego się załamuje, czyli skręca."
+     ],
+     [
+      "☀️",
+      "światło słońca",
+      "Światło słoneczne to mieszanka wszystkich kolorów tęczy."
+     ]
+    ],
+    "s": [
+     [
+      "Newton zamknął okiennice, żeby w pokoju było ciemno, i zostawił jedną małą dziurkę.",
+      "window"
+     ],
+     [
+      "Na podstawce ustawił szklany pryzmat.",
+      "stand glass"
+     ],
+     [
+      "Przez dziurkę wpadł cienki promień słońca.",
+      "ray"
+     ],
+     [
+      "Szkło skręciło każdy kolor trochę inaczej i powstała tęcza!",
+      "rainbow"
+     ]
+    ],
+    "p": {
+     "window": [
+      "Ciemna okiennica",
+      "W ciemnym pokoju dobrze widać nawet mały promień. A malutka dziurka sprawia, że jest on cienki."
+     ],
+     "ray": [
+      "Biały promień",
+      "Białe światło to tak naprawdę wiele kolorów, które podróżują razem."
+     ],
+     "rainbow": [
+      "Tęcza",
+      "Czerwony skręca najmniej, a fioletowy najbardziej, więc kolory rozkładają się jak wachlarz. Na niebie to samo robią krople deszczu!"
+     ],
+     "glass": [
+      "Szklany pryzmat",
+      "Światło skręca, kiedy wpada do szkła, i jeszcze raz, kiedy z niego wychodzi."
+     ],
+     "stand": [
+      "Podstawka",
+      "Podstawka trzyma szkło nieruchomo, żeby tęcza nie uciekała po ścianie."
+     ]
+    },
+    "q": [
+     "Co się kryje w białym świetle słońca?",
+     "wszystkie kolory tęczy",
+     "tylko żółty",
+     "lemoniada",
+     "Pryzmat albo kropla deszczu rozdziela białe światło i wtedy widzimy jego kolory."
+    ]
+   }
+  },
+  {
+   "id": "pendulum",
+   "sub": "forces",
+   "y": 1656,
+   "e": "🕰️",
+   "bg": "#FFEDE6",
+   "svg": "<g data-p=\"case\"><path d=\"M96 34 Q150 -8 204 34 V226 H96 Z\" fill=\"#B9774A\"/><rect x=\"112\" y=\"116\" width=\"76\" height=\"98\" rx=\"8\" fill=\"#FFE9CC\"/><path d=\"M88 226 H212\" stroke-width=\"8\"/></g>\n<g data-p=\"dial\"><circle cx=\"150\" cy=\"68\" r=\"38\" fill=\"#FFFBEF\"/><path d=\"M150 36 V43 M150 93 V100 M118 68 H125 M175 68 H182\" stroke-width=\"4\"/></g>\n<g data-p=\"hands\"><path d=\"M150 68 L150 46 M150 68 L166 76\" stroke=\"#7C5CDB\" stroke-width=\"5\"/><circle cx=\"150\" cy=\"68\" r=\"4\" fill=\"#7C5CDB\"/></g>\n<g data-p=\"weight\"><path d=\"M124 116 V150\" stroke=\"#8E97A8\"/><rect x=\"116\" y=\"150\" width=\"17\" height=\"34\" rx=\"6\" fill=\"#FFD43B\"/></g>\n<g data-p=\"bob\"><path d=\"M160 116 V176\" stroke=\"#8E97A8\" stroke-width=\"4\"/><circle cx=\"160\" cy=\"188\" r=\"15\" fill=\"#FFC44D\"/><path d=\"M153 183 Q157 178 163 179\" stroke=\"#FFF3C9\"/></g>",
+   "en": {
+    "n": "Pendulum clock",
+    "w": "1656 · Netherlands",
+    "who": "Christiaan Huygens",
+    "i": "Tick, tock! A weight on a string swings to and fro, and every swing takes almost exactly the same time. Galileo noticed this first. Then Christiaan Huygens used it to build a clock that was far more accurate than any clock before.",
+    "m": [
+     [
+      "🪵",
+      "wood",
+      "The tall wooden case keeps out dust and wind, so nothing disturbs the swing."
+     ],
+     [
+      "🔔",
+      "brass",
+      "Brass is heavy and does not rust, so it is perfect for weights and wheels."
+     ]
+    ],
+    "s": [
+     [
+      "First, a tall case is made from wood.",
+      "case"
+     ],
+     [
+      "A heavy weight hangs on a cord. As it slowly sinks, it turns the wheels.",
+      "weight"
+     ],
+     [
+      "The pendulum swings, and lets the wheels turn just one little step each time. Tick, tock!",
+      "bob"
+     ],
+     [
+      "The wheels move the hands around the dial, and we can read the time.",
+      "dial hands"
+     ]
+    ],
+    "p": {
+     "case": [
+      "Case",
+      "Inside, the pendulum can swing in peace, away from draughts and curious cats."
+     ],
+     "dial": [
+      "Dial",
+      "The round dial shows the hours. The first clocks had numbers written in the Roman way."
+     ],
+     "hands": [
+      "Hands",
+      "The short hand shows the hours and the long hand shows the minutes."
+     ],
+     "weight": [
+      "Weight",
+      "The Earth pulls the weight down very slowly, and that gives the clock its energy. When it reaches the bottom, somebody has to wind it up again."
+     ],
+     "bob": [
+      "Pendulum",
+      "A longer pendulum swings more slowly, and a shorter one swings faster. You can test it with a string and a button!"
+     ]
+    },
+    "q": [
+     "What makes a pendulum swing more slowly?",
+     "a longer string",
+     "a prettier colour",
+     "a loud song",
+     "The longer the pendulum, the more time each swing takes."
+    ]
+   },
+   "pl": {
+    "n": "Zegar z wahadłem",
+    "w": "1656 · Holandia",
+    "who": "Christiaan Huygens",
+    "i": "Tik-tak! Ciężarek na sznurku buja się tam i z powrotem, a każde wahnięcie trwa prawie dokładnie tyle samo. Pierwszy zauważył to Galileusz. Potem Christiaan Huygens zbudował dzięki temu zegar dużo dokładniejszy niż wszystkie wcześniejsze.",
+    "m": [
+     [
+      "🪵",
+      "drewno",
+      "Wysoka drewniana skrzynia chroni przed kurzem i wiatrem, żeby nic nie przeszkadzało wahadłu."
+     ],
+     [
+      "🔔",
+      "mosiądz",
+      "Mosiądz jest ciężki i nie rdzewieje, więc świetnie nadaje się na ciężarki i kółka."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw z drewna powstaje wysoka skrzynia.",
+      "case"
+     ],
+     [
+      "Na lince wisi ciężarek. Powoli opada i obraca kółka w środku.",
+      "weight"
+     ],
+     [
+      "Wahadło się buja i za każdym razem pozwala kółkom obrócić się tylko o jeden mały krok. Tik-tak!",
+      "bob"
+     ],
+     [
+      "Kółka przesuwają wskazówki po tarczy i już wiadomo, która godzina.",
+      "dial hands"
+     ]
+    ],
+    "p": {
+     "case": [
+      "Skrzynia",
+      "W środku wahadło buja się w spokoju, z dala od przeciągów i ciekawskich kotów."
+     ],
+     "dial": [
+      "Tarcza",
+      "Okrągła tarcza pokazuje godziny. Na dawnych zegarach pisano je cyframi rzymskimi."
+     ],
+     "hands": [
+      "Wskazówki",
+      "Krótka wskazówka pokazuje godziny, a długa minuty."
+     ],
+     "weight": [
+      "Ciężarek",
+      "Ziemia powolutku ściąga ciężarek w dół i to daje zegarowi energię. Kiedy opadnie na sam dół, trzeba zegar nakręcić."
+     ],
+     "bob": [
+      "Wahadło",
+      "Długie wahadło buja się wolniej, a krótkie szybciej. Sprawdź to sznurkiem i guzikiem!"
+     ]
+    },
+    "q": [
+     "Co sprawi, że wahadło będzie bujać się wolniej?",
+     "dłuższy sznurek",
+     "ładniejszy kolor",
+     "głośna piosenka",
+     "Im dłuższe wahadło, tym więcej czasu trwa każde wahnięcie."
+    ]
+   }
+  },
+  {
+   "id": "watercycle",
+   "sub": "earth",
+   "y": 1580,
+   "e": "💧",
+   "bg": "#E3F6FF",
+   "svg": "<g data-p=\"mountain\"><path d=\"M168 168 L226 72 L292 168 V228 H168 Z\" fill=\"#9ED59B\"/><path d=\"M206 105 L226 72 L248 104 L236 98 L226 110 L216 98 Z\" fill=\"#fff\"/></g>\n<g data-p=\"sea\"><path d=\"M8 172 Q32 160 56 172 T104 172 T152 172 T196 184 L214 228 H8 Z\" fill=\"#6DB9F5\"/><path class=\"a-slide\" d=\"M26 196 Q40 188 54 196 M90 206 Q104 198 118 206\" stroke=\"#D3EDFF\"/></g>\n<g data-p=\"river\"><path d=\"M232 122 Q216 146 228 160 Q232 178 196 184 L204 200 Q250 190 246 160 Q238 146 240 124 Z\" fill=\"#8CCBFA\"/></g>\n<g data-p=\"sun\"><circle cx=\"50\" cy=\"46\" r=\"24\" fill=\"#FFD43B\"/><path class=\"a-spinS\" d=\"M50 10 V16 M50 76 V82 M14 46 H20 M80 46 H86 M25 21 L29 25 M71 67 L75 71 M75 21 L71 25 M29 67 L25 71\" stroke=\"#FFB800\" stroke-width=\"4\"/></g>\n<g data-p=\"vapour\"><path class=\"a-float\" d=\"M52 154 Q42 142 52 132 Q62 122 52 110 M88 154 Q78 142 88 132 Q98 122 88 110 M124 154 Q114 142 124 132 Q134 122 124 110\" stroke=\"#A9DBFA\" stroke-width=\"5\"/></g>\n<g data-p=\"cloud\"><path d=\"M150 66 Q136 66 138 50 Q142 36 158 40 Q168 18 190 26 Q210 20 216 40 Q234 42 230 58 Q226 68 212 66 Z\" fill=\"#F4F7FC\"/></g>\n<g data-p=\"rain\"><path class=\"a-slide\" d=\"M160 78 L156 90 M178 78 L174 90 M196 78 L192 90 M166 98 L162 110 M184 98 L180 110\" stroke=\"#5AA9EE\" stroke-width=\"5\"/></g>",
+   "en": {
+    "n": "Water cycle",
+    "w": "1580 · France",
+    "who": "Bernard Palissy",
+    "i": "The water in your cup is older than the dinosaurs! It never runs out, because it goes round and round: from the sea to the clouds, and back down as rain. A French potter called Bernard Palissy wrote that rivers and springs are filled by rain. Hardly anyone believed him!",
+    "m": [
+     [
+      "💧",
+      "water",
+      "Sometimes it is a liquid, sometimes a gas in the air, and sometimes ice or snow. It is always the same water."
+     ],
+     [
+      "☀️",
+      "warmth from the sun",
+      "The sun gives the energy that keeps the water moving."
+     ]
+    ],
+    "s": [
+     [
+      "Most of the water on Earth is in the sea.",
+      "sea"
+     ],
+     [
+      "The sun warms it, and some of the water rises into the air as invisible vapour.",
+      "sun vapour"
+     ],
+     [
+      "High up it is cold. The vapour turns into tiny drops, and they make a cloud.",
+      "cloud"
+     ],
+     [
+      "When the drops get heavy, it rains.",
+      "rain"
+     ],
+     [
+      "Rain runs down the mountain into a river, and the river takes it back to the sea.",
+      "mountain river"
+     ]
+    ],
+    "p": {
+     "mountain": [
+      "Mountain",
+      "On high mountains the water falls as snow. It melts in spring and fills the streams."
+     ],
+     "sea": [
+      "Sea",
+      "Sea water is salty, but the salt stays behind when the water rises. That is why rain is not salty!"
+     ],
+     "river": [
+      "River",
+      "Rivers carry the rain back to the sea. Some of it soaks into the ground, and plants drink it."
+     ],
+     "sun": [
+      "Sun",
+      "The sun is the engine of the whole trip. Without its warmth the water would not rise."
+     ],
+     "vapour": [
+      "Water vapour",
+      "Vapour is water in the air, so light that it floats up. Puddles disappear in the same way."
+     ],
+     "cloud": [
+      "Cloud",
+      "A cloud is made of millions of tiny drops. They are so small that they float."
+     ],
+     "rain": [
+      "Rain",
+      "Little drops bump into each other and join up. When they are too heavy to float, down they come!"
+     ]
+    },
+    "q": [
+     "What are clouds made of?",
+     "tiny drops of water",
+     "cotton wool",
+     "smoke from the sun",
+     "Water vapour cools high in the sky and turns into millions of tiny drops, or tiny bits of ice."
+    ]
+   },
+   "pl": {
+    "n": "Obieg wody",
+    "w": "1580 · Francja",
+    "who": "Bernard Palissy",
+    "i": "Woda w twoim kubku jest starsza niż dinozaury! Nigdy się nie kończy, bo ciągle krąży: z morza do chmur, a potem z deszczem z powrotem na ziemię. Francuski garncarz Bernard Palissy napisał, że rzeki i źródła biorą się z deszczu. Prawie nikt mu nie uwierzył!",
+    "m": [
+     [
+      "💧",
+      "woda",
+      "Czasem jest płynna, czasem unosi się w powietrzu jako para, a czasem jest lodem albo śniegiem. Ale to ciągle ta sama woda."
+     ],
+     [
+      "☀️",
+      "ciepło słońca",
+      "Słońce daje energię, dzięki której woda wędruje."
+     ]
+    ],
+    "s": [
+     [
+      "Najwięcej wody na Ziemi jest w morzach.",
+      "sea"
+     ],
+     [
+      "Słońce ją ogrzewa i część wody unosi się w powietrze jako niewidzialna para.",
+      "sun vapour"
+     ],
+     [
+      "Wysoko jest zimno. Para zamienia się w malutkie kropelki i powstaje chmura.",
+      "cloud"
+     ],
+     [
+      "Kiedy krople robią się ciężkie, pada deszcz.",
+      "rain"
+     ],
+     [
+      "Deszcz spływa z gór do rzeki, a rzeka niesie wodę z powrotem do morza.",
+      "mountain river"
+     ]
+    ],
+    "p": {
+     "mountain": [
+      "Góra",
+      "Wysoko w górach zamiast deszczu pada śnieg. Wiosną topnieje i napełnia strumienie."
+     ],
+     "sea": [
+      "Morze",
+      "Woda w morzu jest słona, ale kiedy paruje, sól zostaje na dole. Dlatego deszcz nie jest słony!"
+     ],
+     "river": [
+      "Rzeka",
+      "Rzeki niosą deszczówkę do morza. Część wody wsiąka w ziemię i piją ją rośliny."
+     ],
+     "sun": [
+      "Słońce",
+      "Słońce napędza całą tę podróż. Bez jego ciepła woda by nie parowała."
+     ],
+     "vapour": [
+      "Para wodna",
+      "Para to woda w powietrzu, tak lekka, że unosi się do góry. Tak samo znikają kałuże."
+     ],
+     "cloud": [
+      "Chmura",
+      "Chmura składa się z milionów malutkich kropelek. Są tak drobne, że się unoszą."
+     ],
+     "rain": [
+      "Deszcz",
+      "Kropelki zderzają się i łączą. Kiedy są już za ciężkie, żeby się unosić, spadają na ziemię!"
+     ]
+    },
+    "q": [
+     "Z czego są chmury?",
+     "z malutkich kropelek wody",
+     "z waty",
+     "z dymu ze słońca",
+     "Para wodna ochładza się wysoko na niebie i zamienia w miliony kropelek albo drobinek lodu."
+    ]
+   }
+  },
+  {
+   "id": "earthlayers",
+   "sub": "earth",
+   "y": 1936,
+   "e": "🌍",
+   "bg": "#FFEFE0",
+   "svg": "<g data-p=\"crust\"><circle cx=\"150\" cy=\"120\" r=\"108\" fill=\"#6DB9F5\"/><path d=\"M60 72 Q84 40 116 44 Q124 62 104 74 Q96 96 72 96 Z M52 150 Q76 140 88 158 Q92 186 80 196 Q58 180 52 150 Z\" fill=\"#8ED48A\"/></g>\n<g data-p=\"mantle\"><path d=\"M150 120 L150 22 A98 98 0 0 1 198 206 Z\" fill=\"#FF8A5B\"/><path d=\"M186 44 Q200 60 192 76 M220 92 Q210 112 224 128 M216 164 Q202 168 200 184\" stroke=\"#FFC09E\" stroke-width=\"5\"/></g>\n<g data-p=\"outer\"><path d=\"M150 120 L150 62 A58 58 0 0 1 178 171 Z\" fill=\"#FFC04D\"/><path class=\"a-glow\" d=\"M172 80 Q186 92 184 108 M188 122 Q188 138 178 148\" stroke=\"#FFF0B8\" stroke-width=\"5\"/></g>\n<g data-p=\"inner\"><circle cx=\"150\" cy=\"120\" r=\"25\" fill=\"#FFF3A6\"/><circle class=\"a-pulse\" cx=\"150\" cy=\"120\" r=\"13\" fill=\"#FFFBE0\" stroke=\"none\"/></g>",
+   "en": {
+    "n": "Inside the Earth",
+    "w": "1936 · Denmark",
+    "who": "Inge Lehmann",
+    "i": "What is under your feet? If you could cut the Earth like a peach, you would see layers! Nobody can dig that deep, so scientists listen to waves from earthquakes instead. In 1936 the Danish scientist Inge Lehmann heard something new in them: a hidden ball right in the middle.",
+    "m": [
+     [
+      "🪨",
+      "rock",
+      "The two outer layers are made of rock. Deep down it is so hot that it can flow, very, very slowly."
+     ],
+     [
+      "⚙️",
+      "iron and nickel",
+      "The core in the middle is made of metal, and it is almost as hot as the surface of the sun."
+     ]
+    ],
+    "s": [
+     [
+      "At the very centre there is a solid ball of metal.",
+      "inner"
+     ],
+     [
+      "Around it there is metal so hot that it is liquid.",
+      "outer"
+     ],
+     [
+      "Then comes the thickest layer, made of hot rock.",
+      "mantle"
+     ],
+     [
+      "And on top there is a thin crust. That is where we live!",
+      "crust"
+     ]
+    ],
+    "p": {
+     "crust": [
+      "Crust",
+      "The crust is as thin as the skin on an apple. All the mountains, seas and cities are on it."
+     ],
+     "mantle": [
+      "Mantle",
+      "The rock here moves about as slowly as your fingernails grow. It carries the pieces of the crust along with it."
+     ],
+     "outer": [
+      "Outer core",
+      "This is liquid metal. When it swirls, it turns the whole Earth into a giant magnet, and that is why compasses work!"
+     ],
+     "inner": [
+      "Inner core",
+      "It is terribly hot here, but the metal stays solid, because everything above presses on it so hard."
+     ]
+    },
+    "q": [
+     "Where do we live?",
+     "on the thin crust",
+     "in the inner core",
+     "inside a peach",
+     "The crust is the thin, cool layer on the outside of the Earth."
+    ]
+   },
+   "pl": {
+    "n": "Wnętrze Ziemi",
+    "w": "1936 · Dania",
+    "who": "Inge Lehmann",
+    "i": "Co jest pod twoimi stopami? Gdyby przekroić Ziemię jak brzoskwinię, zobaczylibyśmy warstwy! Nikt nie dokopie się tak głęboko, dlatego naukowcy badają fale, które wysyłają trzęsienia ziemi. W 1936 roku duńska badaczka Inge Lehmann odkryła w nich coś nowego: kulę ukrytą w samym środku.",
+    "m": [
+     [
+      "🪨",
+      "skały",
+      "Dwie zewnętrzne warstwy są ze skał. Głęboko jest tak gorąco, że skały powolutku płyną."
+     ],
+     [
+      "⚙️",
+      "żelazo i nikiel",
+      "Jądro w środku jest z metalu i jest prawie tak gorące jak powierzchnia Słońca."
+     ]
+    ],
+    "s": [
+     [
+      "W samym środku jest twarda kula z metalu.",
+      "inner"
+     ],
+     [
+      "Wokół niej jest metal tak gorący, że aż płynny.",
+      "outer"
+     ],
+     [
+      "Dalej jest najgrubsza warstwa, z gorących skał.",
+      "mantle"
+     ],
+     [
+      "A na wierzchu cienka skorupa. To na niej mieszkamy!",
+      "crust"
+     ]
+    ],
+    "p": {
+     "crust": [
+      "Skorupa",
+      "Skorupa jest cienka jak skórka na jabłku. To na niej są wszystkie góry, morza i miasta."
+     ],
+     "mantle": [
+      "Płaszcz",
+      "Skały poruszają się tu mniej więcej tak wolno, jak rosną paznokcie. I niosą ze sobą kawałki skorupy."
+     ],
+     "outer": [
+      "Jądro zewnętrzne",
+      "To płynny metal. Kiedy wiruje, cała Ziemia staje się wielkim magnesem i dlatego działają kompasy!"
+     ],
+     "inner": [
+      "Jądro wewnętrzne",
+      "Jest tu potwornie gorąco, ale metal pozostaje twardy, bo bardzo mocno ściska go wszystko, co jest wyżej."
+     ]
+    },
+    "q": [
+     "Gdzie mieszkamy?",
+     "na cienkiej skorupie",
+     "w jądrze wewnętrznym",
+     "w brzoskwini",
+     "Skorupa to cienka, chłodna warstwa na zewnątrz Ziemi."
+    ]
+   }
+  },
+  {
+   "id": "volcano",
+   "sub": "earth",
+   "y": 1943,
+   "e": "🌋",
+   "bg": "#FFE6DC",
+   "svg": "<g data-p=\"ash\"><g class=\"a-bob\"><path d=\"M112 66 Q88 64 94 44 Q100 28 118 32 Q128 8 152 14 Q176 4 186 26 Q208 26 206 46 Q204 64 184 64 Z\" fill=\"#B9B3C9\"/><path d=\"M116 46 Q124 36 134 42 M160 32 Q172 28 178 38\" stroke=\"#DCD8E6\" stroke-width=\"5\"/></g></g>\n<g data-p=\"cone\"><path d=\"M124 84 H176 L262 206 H38 Z\" fill=\"#A9755A\"/><path d=\"M84 160 L100 138 M206 150 L220 172\" stroke=\"#C99A80\" stroke-width=\"5\"/></g>\n<g data-p=\"chamber\"><path d=\"M98 206 Q150 190 202 206 Q214 232 150 234 Q86 232 98 206 Z\" fill=\"#FF6B4A\"/></g>\n<g data-p=\"vent\"><path d=\"M143 94 H157 L162 204 H138 Z\" fill=\"#FF8A4D\"/></g>\n<g data-p=\"crater\"><ellipse cx=\"150\" cy=\"86\" rx=\"28\" ry=\"9\" fill=\"#FFB545\"/></g>\n<g data-p=\"lava\"><path class=\"a-glow\" d=\"M168 88 Q182 104 184 122 Q200 136 206 160 Q222 176 226 200 Q212 206 206 194 Q196 176 186 160 Q174 142 172 124 Q168 104 160 94 Z\" fill=\"#FF5C39\"/></g>",
+   "en": {
+    "n": "Volcano",
+    "w": "1943 · Mexico",
+    "who": "Dionisio Pulido, a farmer",
+    "i": "Imagine a volcano growing in your garden! In 1943 a Mexican farmer, Dionisio Pulido, saw a crack open in his cornfield. Smoke came out, and then hot stones. After one year the new mountain was taller than the Eiffel Tower. It is called Parícutin.",
+    "m": [
+     [
+      "🔥",
+      "magma",
+      "Magma is melted rock from deep inside the Earth."
+     ],
+     [
+      "🌫️",
+      "ash",
+      "Volcanic ash is not like ash from a bonfire. It is made of tiny bits of rock and glass."
+     ]
+    ],
+    "s": [
+     [
+      "Deep underground, hot melted rock collects in one place.",
+      "chamber"
+     ],
+     [
+      "It pushes up through a crack, like fizzy drink in a shaken bottle.",
+      "vent crater"
+     ],
+     [
+      "Ash and stones fly out into the sky.",
+      "ash"
+     ],
+     [
+      "Melted rock flows down the side. Now we call it lava.",
+      "lava"
+     ],
+     [
+      "The stones fall back and pile up, layer after layer, until there is a mountain.",
+      "cone"
+     ]
+    ],
+    "p": {
+     "ash": [
+      "Ash cloud",
+      "The wind can carry ash very far away. Later it makes the soil rich, and plants love it."
+     ],
+     "cone": [
+      "Cone",
+      "The mountain is built by the volcano itself, out of the stones and lava it throws out."
+     ],
+     "chamber": [
+      "Magma chamber",
+      "This is an underground store of melted rock. Volcanologists listen to its rumbling, so they can warn people in time."
+     ],
+     "vent": [
+      "Vent",
+      "The vent is the volcano's chimney. Magma climbs up it, because it is lighter than the rock around it."
+     ],
+     "crater": [
+      "Crater",
+      "The crater is the bowl at the top. In old, sleepy volcanoes it sometimes fills with rain and becomes a lake."
+     ],
+     "lava": [
+      "Lava",
+      "Lava glows orange because it is about a thousand degrees hot. When it cools, it turns into hard black rock."
+     ]
+    },
+    "q": [
+     "Where did the volcano Parícutin grow?",
+     "in a farmer's cornfield",
+     "on the Moon",
+     "in a bathtub",
+     "It appeared in 1943 in a cornfield in Mexico, and scientists could watch a volcano from its very first day."
+    ]
+   },
+   "pl": {
+    "n": "Wulkan",
+    "w": "1943 · Meksyk",
+    "who": "rolnik Dionisio Pulido",
+    "i": "Wyobraź sobie, że w twoim ogródku rośnie wulkan! W 1943 roku meksykański rolnik Dionisio Pulido zobaczył, jak na jego polu kukurydzy pęka ziemia. Poleciał dym, a potem gorące kamienie. Po roku nowa góra była wyższa niż wieża Eiffla. Nazywa się Parícutin.",
+    "m": [
+     [
+      "🔥",
+      "magma",
+      "Magma to stopione skały z głębi Ziemi."
+     ],
+     [
+      "🌫️",
+      "popiół",
+      "Popiół wulkaniczny nie jest taki jak z ogniska. To drobinki skał i szkła."
+     ]
+    ],
+    "s": [
+     [
+      "Głęboko pod ziemią zbierają się gorące, stopione skały.",
+      "chamber"
+     ],
+     [
+      "Pchają się w górę przez szczelinę, jak napój gazowany w potrząśniętej butelce.",
+      "vent crater"
+     ],
+     [
+      "W niebo lecą popiół i kamienie.",
+      "ash"
+     ],
+     [
+      "Po zboczu płyną stopione skały. Teraz nazywamy je lawą.",
+      "lava"
+     ],
+     [
+      "Kamienie spadają i układają się warstwa po warstwie, aż powstaje góra.",
+      "cone"
+     ]
+    ],
+    "p": {
+     "ash": [
+      "Chmura popiołu",
+      "Wiatr potrafi zanieść popiół bardzo daleko. Potem ziemia jest po nim żyzna i rośliny to uwielbiają."
+     ],
+     "cone": [
+      "Stożek",
+      "Tę górę wulkan buduje sobie sam, z kamieni i lawy, które wyrzuca."
+     ],
+     "chamber": [
+      "Komora magmowa",
+      "To podziemny zbiornik stopionych skał. Wulkanolodzy nasłuchują, jak w nim bulgocze, żeby w porę ostrzec ludzi."
+     ],
+     "vent": [
+      "Komin",
+      "Kominem magma wspina się do góry, bo jest lżejsza niż skały dookoła."
+     ],
+     "crater": [
+      "Krater",
+      "Krater to misa na szczycie. W starych, uśpionych wulkanach czasem zbiera się w nim deszcz i powstaje jezioro."
+     ],
+     "lava": [
+      "Lawa",
+      "Lawa świeci na pomarańczowo, bo ma około tysiąca stopni. Kiedy stygnie, zmienia się w twardą czarną skałę."
+     ]
+    },
+    "q": [
+     "Gdzie wyrósł wulkan Parícutin?",
+     "na polu kukurydzy",
+     "na Księżycu",
+     "w wannie",
+     "Pojawił się w 1943 roku na polu w Meksyku i naukowcy mogli oglądać wulkan od pierwszego dnia."
+    ]
+   }
+  },
+  {
+   "id": "elephant",
+   "sub": "animals",
+   "y": -335,
+   "e": "🐘",
+   "bg": "#E8F3E4",
+   "svg": "<g class=\"deco\" stroke=\"none\"><ellipse cx=\"158\" cy=\"222\" rx=\"120\" ry=\"12\" fill=\"#CDE6B8\"/></g>\n<g data-p=\"feet\"><path d=\"M124 158 H154 V212 H124 Z M204 160 H234 V212 H204 Z\" fill=\"#8793AC\"/><path d=\"M152 160 H188 V220 H152 Z M232 156 H266 V220 H232 Z\" fill=\"#9FAABF\"/><path d=\"M156 214 H184 M236 214 H262\" stroke=\"#E9EDF5\" stroke-width=\"5\"/></g>\n<g data-p=\"skin\"><path d=\"M118 86 Q160 44 228 60 Q276 74 278 130 Q276 176 240 176 H150 Q112 160 118 86 Z\" fill=\"#B4BFD2\"/><path d=\"M276 118 Q292 134 284 158\" stroke-width=\"4\"/><path d=\"M196 78 Q210 74 222 80 M206 92 Q220 90 230 96\" stroke=\"#97A3BA\"/></g>\n<g data-p=\"trunk\"><path d=\"M84 104 Q96 60 134 62 Q160 78 150 118 Q136 142 112 138 Q92 138 86 162 Q80 190 58 190 Q30 190 28 162 Q30 150 42 154 Q46 172 56 170 Q64 166 64 146 Q66 122 84 104 Z\" fill=\"#B4BFD2\"/><path d=\"M72 132 L86 138 M66 150 L80 154 M62 166 L74 172\" stroke=\"#97A3BA\"/><circle cx=\"104\" cy=\"96\" r=\"4.500\" fill=\"#3A2E4F\" stroke=\"none\"/></g>\n<g data-p=\"tusk\"><path d=\"M100 130 Q96 156 74 156 Q92 150 90 128 Z\" fill=\"#FFFBEB\"/></g>\n<g data-p=\"ear\"><path class=\"a-wig\" d=\"M134 66 Q178 50 186 92 Q188 134 158 146 Q134 134 132 104 Z\" fill=\"#D3B4C6\"/></g>",
+   "en": {
+    "n": "Elephant",
+    "w": "about 335 BC · Greece",
+    "who": "described by Aristotle",
+    "i": "The elephant is the biggest animal that walks on land. The Greek thinker Aristotle wrote about elephants more than two thousand years ago. He was amazed by the trunk, which is a nose, a hand, a straw and a trumpet, all in one!",
+    "m": [
+     [
+      "💪",
+      "muscles",
+      "There is not a single bone in the trunk. It is made of tens of thousands of little bundles of muscle."
+     ],
+     [
+      "🦷",
+      "ivory",
+      "Tusks are really very long teeth."
+     ],
+     [
+      "🦵",
+      "strong bones",
+      "Thick, straight legs carry the elephant like the pillars of a building."
+     ]
+    ],
+    "s": [
+     [
+      "An elephant needs four strong legs to stand on.",
+      "feet"
+     ],
+     [
+      "Its big body is covered in thick, wrinkly skin.",
+      "skin"
+     ],
+     [
+      "Large ears help it to cool down.",
+      "ear"
+     ],
+     [
+      "A pair of tusks helps it to dig.",
+      "tusk"
+     ],
+     [
+      "And the best tool of all: the trunk!",
+      "trunk"
+     ]
+    ],
+    "p": {
+     "feet": [
+      "Feet",
+      "Under each foot there is a soft cushion, so even a giant can walk very quietly. Elephants can also feel the ground tremble with their feet!"
+     ],
+     "skin": [
+      "Skin",
+      "The wrinkles hold water and mud, and that keeps the elephant cool for a long time."
+     ],
+     "trunk": [
+      "Trunk",
+      "With its trunk an elephant can pick up a tree trunk, or one tiny peanut. It sucks up water and pours it into its mouth."
+     ],
+     "tusk": [
+      "Tusks",
+      "Elephants dig for water with their tusks and peel bark off trees. Many people work hard to protect elephants, so nobody takes their tusks."
+     ],
+     "ear": [
+      "Ears",
+      "Elephants flap their ears like fans. Warm blood flows through them and cools down."
+     ]
+    },
+    "q": [
+     "How many bones are there in an elephant's trunk?",
+     "none at all",
+     "one hundred",
+     "two",
+     "The trunk is all muscle, and that is why it can bend in every direction."
+    ]
+   },
+   "pl": {
+    "n": "Słoń",
+    "w": "ok. 335 p.n.e. · Grecja",
+    "who": "opisał go Arystoteles",
+    "i": "Słoń to największe zwierzę, które chodzi po lądzie. Grecki myśliciel Arystoteles pisał o słoniach ponad dwa tysiące lat temu. Zachwyciła go trąba, bo to nos, ręka, słomka i trąbka w jednym!",
+    "m": [
+     [
+      "💪",
+      "mięśnie",
+      "W trąbie nie ma ani jednej kości. Tworzą ją dziesiątki tysięcy małych pęczków mięśni."
+     ],
+     [
+      "🦷",
+      "kość słoniowa",
+      "Ciosy to tak naprawdę bardzo długie zęby."
+     ],
+     [
+      "🦵",
+      "mocne kości",
+      "Grube, proste nogi dźwigają słonia jak filary budynku."
+     ]
+    ],
+    "s": [
+     [
+      "Słoń potrzebuje czterech mocnych nóg.",
+      "feet"
+     ],
+     [
+      "Jego wielkie ciało okrywa gruba, pomarszczona skóra.",
+      "skin"
+     ],
+     [
+      "Duże uszy pomagają mu się ochłodzić.",
+      "ear"
+     ],
+     [
+      "Ciosami potrafi kopać.",
+      "tusk"
+     ],
+     [
+      "A najlepsze narzędzie to trąba!",
+      "trunk"
+     ]
+    ],
+    "p": {
+     "feet": [
+      "Stopy",
+      "Pod każdą stopą jest miękka poduszka, więc nawet taki olbrzym chodzi bardzo cicho. Słonie czują też stopami, jak drży ziemia!"
+     ],
+     "skin": [
+      "Skóra",
+      "W zmarszczkach zostają woda i błoto, i dzięki temu słoniowi długo jest chłodno."
+     ],
+     "trunk": [
+      "Trąba",
+      "Trąbą słoń podniesie i pień drzewa, i jeden malutki orzeszek. Wciąga nią też wodę i wlewa ją sobie do pyska."
+     ],
+     "tusk": [
+      "Ciosy",
+      "Ciosami słonie kopią w poszukiwaniu wody i zdzierają korę z drzew. Wielu ludzi chroni słonie, żeby nikt im ciosów nie zabierał."
+     ],
+     "ear": [
+      "Uszy",
+      "Słoń wachluje się uszami. Płynie w nich ciepła krew i tam się ochładza."
+     ]
+    },
+    "q": [
+     "Ile kości jest w trąbie słonia?",
+     "ani jednej",
+     "sto",
+     "dwie",
+     "Trąba to same mięśnie i dlatego wygina się w każdą stronę."
+    ]
+   }
+  },
+  {
+   "id": "bat",
+   "sub": "animals",
+   "y": 1793,
+   "e": "🦇",
+   "bg": "#E4E2FA",
+   "svg": "<g class=\"deco a-tw\" stroke=\"none\"><circle cx=\"30\" cy=\"30\" r=\"3\" fill=\"#FFE27A\"/><circle cx=\"270\" cy=\"24\" r=\"4\" fill=\"#FFE27A\"/><circle cx=\"286\" cy=\"200\" r=\"3\" fill=\"#FFE27A\"/></g>\n<g data-p=\"wings\"><path d=\"M122 92 Q90 40 18 62 Q34 82 30 112 Q52 104 62 128 Q82 118 96 142 Q108 130 124 138 Z M178 92 Q210 40 282 62 Q266 82 270 112 Q248 104 238 128 Q218 118 204 142 Q192 130 176 138 Z\" fill=\"#8E7CC3\"/></g>\n<g data-p=\"fingers\"><path d=\"M120 94 Q90 66 34 66 M112 98 Q76 88 40 104 M112 104 Q88 100 68 122 M180 94 Q210 66 266 66 M188 98 Q224 88 260 104 M188 104 Q212 100 232 122\" stroke=\"#D9CFF5\" stroke-width=\"4\"/></g>\n<g data-p=\"fur\"><path d=\"M150 58 Q186 60 184 104 Q182 150 150 156 Q118 150 116 104 Q114 60 150 58 Z\" fill=\"#7A5C8E\"/><path d=\"M138 118 Q150 128 162 118\" stroke=\"#A98BBE\"/><circle cx=\"138\" cy=\"88\" r=\"5\" fill=\"#fff\"/><circle cx=\"162\" cy=\"88\" r=\"5\" fill=\"#fff\"/><circle cx=\"138\" cy=\"89\" r=\"2\" fill=\"#3A2E4F\"/><circle cx=\"162\" cy=\"89\" r=\"2\" fill=\"#3A2E4F\"/><path d=\"M142 104 Q150 110 158 104 Z\" fill=\"#FFB3C7\"/></g>\n<g data-p=\"ears\"><path d=\"M124 72 Q108 34 122 18 Q142 34 146 60 Z M176 72 Q192 34 178 18 Q158 34 154 60 Z\" fill=\"#C79BC8\"/></g>\n<g data-p=\"call\"><path class=\"a-pulse\" d=\"M134 166 Q150 176 166 166 M126 178 Q150 192 174 178 M118 190 Q150 208 182 190\" stroke=\"#5AA9EE\" stroke-width=\"4\"/></g>\n<g data-p=\"moth\"><g class=\"a-bob\"><path d=\"M196 214 Q178 196 176 214 Q178 230 196 222 Q214 230 216 214 Q214 196 196 214 Z\" fill=\"#FFE0A8\"/><path d=\"M196 208 V226\" stroke-width=\"5\"/></g></g>",
+   "en": {
+    "n": "Bat",
+    "w": "1793 · Italy",
+    "who": "Lazzaro Spallanzani",
+    "i": "How can a bat fly in the dark and never bump into anything? The Italian scientist Lazzaro Spallanzani tried to find out in 1793. He discovered that bats do not need their eyes for it. They need their ears! Bats see with sound.",
+    "m": [
+     [
+      "🧤",
+      "thin skin",
+      "The wings are two thin layers of skin, stretched like the cloth of an umbrella."
+     ],
+     [
+      "🦴",
+      "light bones",
+      "Long, thin finger bones hold the wing open."
+     ],
+     [
+      "🧥",
+      "soft fur",
+      "Bats are not birds. They are mammals, just like us, and they have warm fur."
+     ]
+    ],
+    "s": [
+     [
+      "A bat has a small, furry body, about as light as a few coins.",
+      "fur"
+     ],
+     [
+      "Its very long fingers hold up the wings.",
+      "fingers wings"
+     ],
+     [
+      "In the dark it calls out, too high for us to hear.",
+      "call"
+     ],
+     [
+      "The sound bounces off a moth and comes back as an echo.",
+      "moth"
+     ],
+     [
+      "Big ears catch the echo, and the bat knows exactly where its dinner is!",
+      "ears"
+     ]
+    ],
+    "p": {
+     "wings": [
+      "Wings",
+      "Bats are the only mammals that can really fly. They change the shape of the wing with every flap."
+     ],
+     "fingers": [
+      "Fingers",
+      "Look, a wing is a hand! There are four long fingers inside it, and a little thumb at the top for climbing."
+     ],
+     "fur": [
+      "Fur",
+      "Fur keeps the bat warm. In winter many bats sleep for months, hanging upside down."
+     ],
+     "ears": [
+      "Ears",
+      "The ears catch the faintest echo. The bat can tell how far away something is, and even which way it is moving."
+     ],
+     "call": [
+      "Call",
+      "A bat can call up to two hundred times in one second when it is close to its dinner!"
+     ],
+     "moth": [
+      "Moth",
+      "One little bat can eat hundreds of insects in a night. Thank you, bats, for fewer mosquitoes!"
+     ]
+    },
+    "q": [
+     "How do bats find their way in the dark?",
+     "they listen to echoes",
+     "they carry a torch",
+     "they ask an owl",
+     "A bat calls out and listens to the sound bouncing back. This is called echolocation."
+    ]
+   },
+   "pl": {
+    "n": "Nietoperz",
+    "w": "1793 · Włochy",
+    "who": "Lazzaro Spallanzani",
+    "i": "Jak to możliwe, że nietoperz lata w ciemności i na nic nie wpada? Włoski uczony Lazzaro Spallanzani postanowił to sprawdzić w 1793 roku. Odkrył, że nietoperze nie potrzebują do tego oczu, tylko uszu! Nietoperz widzi dźwiękiem.",
+    "m": [
+     [
+      "🧤",
+      "cienka skóra",
+      "Skrzydła to dwie cienkie warstwy skóry, napięte jak materiał parasola."
+     ],
+     [
+      "🦴",
+      "lekkie kości",
+      "Długie, cienkie kości palców trzymają skrzydło otwarte."
+     ],
+     [
+      "🧥",
+      "miękkie futerko",
+      "Nietoperz to nie ptak. To ssak, tak jak my, i ma ciepłe futerko."
+     ]
+    ],
+    "s": [
+     [
+      "Nietoperz ma małe, futrzane ciało, lekkie jak kilka monet.",
+      "fur"
+     ],
+     [
+      "Bardzo długie palce trzymają jego skrzydła.",
+      "fingers wings"
+     ],
+     [
+      "W ciemności wydaje okrzyki tak wysokie, że my ich nie słyszymy.",
+      "call"
+     ],
+     [
+      "Dźwięk odbija się od ćmy i wraca jako echo.",
+      "moth"
+     ],
+     [
+      "Wielkie uszy łapią echo i nietoperz dokładnie wie, gdzie jest kolacja!",
+      "ears"
+     ]
+    ],
+    "p": {
+     "wings": [
+      "Skrzydła",
+      "Nietoperze to jedyne ssaki, które naprawdę latają. Przy każdym machnięciu zmieniają kształt skrzydła."
+     ],
+     "fingers": [
+      "Palce",
+      "Popatrz, skrzydło to dłoń! W środku są cztery długie palce, a na górze mały kciuk do wspinania się."
+     ],
+     "fur": [
+      "Futerko",
+      "Futerko grzeje. Zimą wiele nietoperzy śpi całymi miesiącami, wisząc głową w dół."
+     ],
+     "ears": [
+      "Uszy",
+      "Uszy łapią nawet najcichsze echo. Nietoperz wie, jak daleko coś jest, a nawet w którą stronę się rusza."
+     ],
+     "call": [
+      "Okrzyki",
+      "Tuż przed kolacją nietoperz potrafi krzyknąć nawet dwieście razy w ciągu jednej sekundy!"
+     ],
+     "moth": [
+      "Ćma",
+      "Jeden mały nietoperz zjada w nocy setki owadów. Dziękujemy wam, nietoperze, że jest mniej komarów!"
+     ]
+    },
+    "q": [
+     "Jak nietoperze odnajdują drogę w ciemności?",
+     "słuchają echa",
+     "świecą latarką",
+     "pytają sowę",
+     "Nietoperz woła i słucha, jak dźwięk do niego wraca. To się nazywa echolokacja."
+    ]
+   }
+  },
+  {
+   "id": "whale",
+   "sub": "animals",
+   "y": 1967,
+   "e": "🐋",
+   "bg": "#DDF2FB",
+   "svg": "<g data-p=\"song\"><g class=\"a-float\"><path d=\"M36 60 V34 L54 30 V54\" stroke=\"#7C5CDB\" stroke-width=\"4\"/><circle cx=\"31\" cy=\"61\" r=\"6\" fill=\"#B197FC\"/><circle cx=\"49\" cy=\"55\" r=\"6\" fill=\"#B197FC\"/></g><path d=\"M22 92 Q12 108 22 124\" stroke=\"#7C5CDB\" stroke-width=\"4\"/></g>\n<g data-p=\"tail\"><path d=\"M224 140 Q252 128 256 96 Q236 84 226 66 Q252 60 266 82 Q276 58 294 62 Q292 86 276 98 Q276 146 236 172 Z\" fill=\"#5C82B8\"/></g>\n<g data-p=\"blowhole\"><path class=\"a-wig\" d=\"M104 70 Q100 40 82 34 M106 70 Q106 36 108 22 M108 70 Q114 40 130 34\" stroke=\"#7CC8FF\" stroke-width=\"6\"/><path d=\"M92 82 Q106 68 122 82 Z\" fill=\"#42639A\"/></g>\n<g data-p=\"skin\"><path d=\"M30 134 Q34 84 104 78 Q180 72 238 134 Q240 158 232 172 Q180 204 110 200 Q36 190 30 134 Z\" fill=\"#5C82B8\"/><circle cx=\"74\" cy=\"132\" r=\"5\" fill=\"#fff\"/><circle cx=\"74\" cy=\"133\" r=\"2.500\" fill=\"#3A2E4F\" stroke=\"none\"/><circle cx=\"56\" cy=\"106\" r=\"3\" fill=\"#9DB9DD\" stroke=\"none\"/><circle cx=\"72\" cy=\"98\" r=\"3\" fill=\"#9DB9DD\" stroke=\"none\"/><circle cx=\"88\" cy=\"94\" r=\"3\" fill=\"#9DB9DD\" stroke=\"none\"/></g>\n<g data-p=\"throat\"><path d=\"M32 146 Q66 156 104 150 Q150 164 186 188 Q150 202 110 200 Q42 192 32 146 Z\" fill=\"#EAF2FA\"/><path d=\"M52 162 Q96 168 146 186 M62 176 Q96 182 128 194\" stroke=\"#A9BFD9\"/></g>\n<g data-p=\"flipper\"><path class=\"a-sway\" d=\"M118 146 Q150 154 172 206 Q176 226 160 224 Q124 204 106 164 Q106 148 118 146 Z\" fill=\"#7FA3D3\"/></g>",
+   "en": {
+    "n": "Humpback whale",
+    "w": "1967 · Bermuda",
+    "who": "Katy and Roger Payne",
+    "i": "The sea is full of songs! In the 1960s Katy and Roger Payne listened to strange sounds recorded under the water. They noticed that the sounds repeat, just like verses. Humpback whales sing! And every year their song changes a little.",
+    "m": [
+     [
+      "🫧",
+      "air",
+      "A whale is not a fish. It breathes air like you, so it has to swim up to the surface."
+     ],
+     [
+      "🧈",
+      "a thick layer of fat",
+      "It is called blubber, and it keeps the whale warm in icy water."
+     ],
+     [
+      "🪮",
+      "baleen",
+      "Instead of teeth it has a kind of giant comb, made of the same stuff as your fingernails."
+     ]
+    ],
+    "s": [
+     [
+      "A humpback whale is as long as a bus.",
+      "skin"
+     ],
+     [
+      "It pushes itself forward with a mighty tail.",
+      "tail"
+     ],
+     [
+      "It steers with its very long flippers.",
+      "flipper"
+     ],
+     [
+      "It comes up to breathe through a hole on the top of its head.",
+      "blowhole"
+     ],
+     [
+      "It takes a huge gulp of water full of tiny animals.",
+      "throat"
+     ],
+     [
+      "And when it dives, it sings!",
+      "song"
+     ]
+    ],
+    "p": {
+     "song": [
+      "Song",
+      "Males sing for many minutes, and then start again from the beginning. The song travels through the water for many kilometres."
+     ],
+     "tail": [
+      "Tail",
+      "Every humpback has a different pattern under its tail. Scientists recognise whales by it, just like by a fingerprint."
+     ],
+     "blowhole": [
+      "Blowhole",
+      "This is the whale's nose. It shuts tightly when the whale dives. The fountain is warm breath and a little water."
+     ],
+     "skin": [
+      "Bumpy head",
+      "Each bump on the head has one hair in it. The whale probably uses them to feel what is happening in the water."
+     ],
+     "throat": [
+      "Throat grooves",
+      "The folds stretch out like an accordion, so an enormous amount of water fits into the mouth. The baleen lets the water out and keeps the food in."
+     ],
+     "flipper": [
+      "Flippers",
+      "The flippers are the longest arms in the world, up to five metres! Inside there are bones like the ones in your hand."
+     ]
+    },
+    "q": [
+     "What does a whale breathe with?",
+     "lungs, just like you",
+     "gills, like a fish",
+     "its tail",
+     "A whale is a mammal. It has lungs and comes up to the surface to breathe air."
+    ]
+   },
+   "pl": {
+    "n": "Humbak",
+    "w": "1967 · Bermudy",
+    "who": "Katy i Roger Payne",
+    "i": "Morze jest pełne piosenek! W latach sześćdziesiątych XX wieku Katy i Roger Payne słuchali dziwnych dźwięków nagranych pod wodą. Zauważyli, że dźwięki się powtarzają, zupełnie jak zwrotki. Humbaki śpiewają! I co roku trochę zmieniają swoją pieśń.",
+    "m": [
+     [
+      "🫧",
+      "powietrze",
+      "Wieloryb to nie ryba. Oddycha powietrzem, tak jak ty, więc musi wypływać na powierzchnię."
+     ],
+     [
+      "🧈",
+      "gruba warstwa tłuszczu",
+      "Dzięki niej wielorybowi jest ciepło nawet w lodowatej wodzie."
+     ],
+     [
+      "🪮",
+      "fiszbiny",
+      "Zamiast zębów ma coś w rodzaju olbrzymiego grzebienia, z tego samego materiału co twoje paznokcie."
+     ]
+    ],
+    "s": [
+     [
+      "Humbak jest długi jak autobus.",
+      "skin"
+     ],
+     [
+      "Do przodu pcha go potężny ogon.",
+      "tail"
+     ],
+     [
+      "Steruje bardzo długimi płetwami.",
+      "flipper"
+     ],
+     [
+      "Wypływa, żeby odetchnąć przez otwór na czubku głowy.",
+      "blowhole"
+     ],
+     [
+      "Nabiera ogromny łyk wody pełnej malutkich zwierzątek.",
+      "throat"
+     ],
+     [
+      "A kiedy nurkuje, śpiewa!",
+      "song"
+     ]
+    ],
+    "p": {
+     "song": [
+      "Pieśń",
+      "Samce śpiewają przez wiele minut, a potem zaczynają od początku. Ich pieśń niesie się pod wodą na wiele kilometrów."
+     ],
+     "tail": [
+      "Ogon",
+      "Każdy humbak ma pod ogonem inny wzór. Naukowcy rozpoznają po nim wieloryby jak po odcisku palca."
+     ],
+     "blowhole": [
+      "Nozdrza",
+      "To nos wieloryba. Kiedy nurkuje, szczelnie się zamyka. A fontanna to ciepły oddech i trochę wody."
+     ],
+     "skin": [
+      "Guzki na głowie",
+      "W każdym guzku na głowie rośnie jeden włosek. Wieloryb prawdopodobnie czuje nimi, co się dzieje w wodzie."
+     ],
+     "throat": [
+      "Fałdy na gardle",
+      "Fałdy rozciągają się jak harmonijka, więc do pyska mieści się mnóstwo wody. Potem fiszbiny wypuszczają wodę, a zatrzymują jedzenie."
+     ],
+     "flipper": [
+      "Płetwy",
+      "To najdłuższe ręce na świecie, mają nawet pięć metrów! W środku są kości podobne do tych w twojej dłoni."
+     ]
+    },
+    "q": [
+     "Czym oddycha wieloryb?",
+     "płucami, tak jak ty",
+     "skrzelami, jak ryba",
+     "ogonem",
+     "Wieloryb to ssak. Ma płuca i wypływa na powierzchnię, żeby zaczerpnąć powietrza."
+    ]
+   }
+  },
+  {
+   "id": "loom",
+   "sub": "tech",
+   "y": 1804,
+   "e": "🧵",
+   "bg": "#FFF0E8",
+   "svg": "<g data-p=\"frame\"><path d=\"M40 230 V74 H54 V230 Z M246 230 V74 H260 V230 Z M34 66 H266 V82 H34 Z\" fill=\"#C98F5E\"/></g>\n<g data-p=\"cards\"><g class=\"a-bob\"><rect x=\"98\" y=\"8\" width=\"104\" height=\"30\" rx=\"5\" fill=\"#FFE9B8\"/><rect x=\"98\" y=\"38\" width=\"104\" height=\"30\" rx=\"5\" fill=\"#FFF3D3\"/></g></g>\n<g data-p=\"holes\"><g class=\"a-bob\" fill=\"#6C5B96\" stroke=\"none\"><circle cx=\"114\" cy=\"23\" r=\"5\"/><circle cx=\"150\" cy=\"23\" r=\"5\"/><circle cx=\"168\" cy=\"23\" r=\"5\"/><circle cx=\"132\" cy=\"53\" r=\"5\"/><circle cx=\"150\" cy=\"53\" r=\"5\"/><circle cx=\"186\" cy=\"53\" r=\"5\"/></g></g>\n<g data-p=\"threads\"><path class=\"a-vib\" d=\"M72 84 V160 M90 84 V160 M108 84 V160 M126 84 V160 M144 84 V160 M162 84 V160 M180 84 V160 M198 84 V160 M216 84 V160 M230 84 V160\" stroke=\"#E68AA8\"/></g>\n<g data-p=\"shuttle\"><path class=\"a-slide\" d=\"M112 146 Q150 128 188 146 Q150 164 112 146 Z\" fill=\"#7CC8FF\"/></g>\n<g data-p=\"cloth\"><rect x=\"60\" y=\"160\" width=\"180\" height=\"60\" rx=\"6\" fill=\"#FF9EC4\"/><path d=\"M96 176 L106 190 L96 204 L86 190 Z M150 176 L160 190 L150 204 L140 190 Z M204 176 L214 190 L204 204 L194 190 Z\" fill=\"#FFE27A\"/></g>",
+   "en": {
+    "n": "Jacquard loom",
+    "w": "1804 · France",
+    "who": "Joseph Marie Jacquard",
+    "i": "The grandmother of the computer was a machine for weaving cloth! Joseph Marie Jacquard gave it a stack of cards with holes. The holes told the machine which threads to lift, so it could weave flowers all by itself. That was a program!",
+    "m": [
+     [
+      "🗂️",
+      "cardboard",
+      "Stiff cards with holes carried the instructions. One card made one row of the pattern."
+     ],
+     [
+      "🧵",
+      "silk",
+      "Fine, shiny silk was used for the most beautiful patterns."
+     ],
+     [
+      "🪵",
+      "wood",
+      "The strong wooden frame held hundreds of tight threads."
+     ]
+    ],
+    "s": [
+     [
+      "First, a strong frame is built.",
+      "frame"
+     ],
+     [
+      "Hundreds of threads are stretched on it.",
+      "threads"
+     ],
+     [
+      "The pattern is written down on cards: a hole, or no hole.",
+      "cards holes"
+     ],
+     [
+      "The machine reads the card and lifts the right threads. The shuttle runs underneath.",
+      "shuttle"
+     ],
+     [
+      "Row after row, a picture grows on the cloth!",
+      "cloth"
+     ]
+    ],
+    "p": {
+     "frame": [
+      "Frame",
+      "The frame keeps all the threads tight. A loose thread would spoil the pattern."
+     ],
+     "cards": [
+      "Cards",
+      "The cards are tied together in a long chain. Change the chain, and the same machine weaves a new pattern!"
+     ],
+     "holes": [
+      "Holes",
+      "A hole means yes, and no hole means no. Computers still work this way, only we write it as one and zero."
+     ],
+     "threads": [
+      "Threads",
+      "These threads go up and down. Each of them waits for its own signal from the card."
+     ],
+     "shuttle": [
+      "Shuttle",
+      "The shuttle is a little boat with thread inside. It runs from side to side, between the threads."
+     ],
+     "cloth": [
+      "Cloth",
+      "A complicated pattern needed thousands of cards. One famous silk picture used more than twenty thousand!"
+     ]
+    },
+    "q": [
+     "What told the loom which pattern to weave?",
+     "cards with holes",
+     "a parrot",
+     "a mobile phone",
+     "A hole or no hole: this was a simple program, more than a hundred years before computers."
+    ]
+   },
+   "pl": {
+    "n": "Krosno Jacquarda",
+    "w": "1804 · Francja",
+    "who": "Joseph Marie Jacquard",
+    "i": "Babcią komputera była maszyna do tkania materiałów! Joseph Marie Jacquard dał jej karty z dziurkami. Dziurki mówiły maszynie, które nitki podnieść, więc sama tkała kwiaty. To był program!",
+    "m": [
+     [
+      "🗂️",
+      "tektura",
+      "Na sztywnych kartach z dziurkami zapisywano polecenia. Jedna karta to jeden rządek wzoru."
+     ],
+     [
+      "🧵",
+      "jedwab",
+      "Najpiękniejsze wzory tkano z cienkiego, błyszczącego jedwabiu."
+     ],
+     [
+      "🪵",
+      "drewno",
+      "Mocna drewniana rama trzymała setki napiętych nitek."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw powstaje mocna rama.",
+      "frame"
+     ],
+     [
+      "Napina się na niej setki nitek.",
+      "threads"
+     ],
+     [
+      "Wzór zapisuje się na kartach: jest dziurka albo jej nie ma.",
+      "cards holes"
+     ],
+     [
+      "Maszyna odczytuje kartę i podnosi właściwe nitki. Pod nimi przebiega czółenko.",
+      "shuttle"
+     ],
+     [
+      "Rządek po rządku na materiale rośnie obrazek!",
+      "cloth"
+     ]
+    ],
+    "p": {
+     "frame": [
+      "Rama",
+      "Rama trzyma wszystkie nitki mocno napięte. Luźna nitka zepsułaby wzór."
+     ],
+     "cards": [
+      "Karty",
+      "Karty są związane w długi łańcuch. Wystarczy zmienić łańcuch i ta sama maszyna tka nowy wzór!"
+     ],
+     "holes": [
+      "Dziurki",
+      "Dziurka znaczy tak, a brak dziurki znaczy nie. Komputery do dziś tak działają, tylko zapisujemy to jako jeden i zero."
+     ],
+     "threads": [
+      "Nitki",
+      "Te nitki podnoszą się i opadają. Każda czeka na swój sygnał z karty."
+     ],
+     "shuttle": [
+      "Czółenko",
+      "Czółenko wygląda jak mała łódka z nitką w środku. Przebiega między nitkami z jednej strony na drugą."
+     ],
+     "cloth": [
+      "Materiał",
+      "Trudny wzór wymagał tysięcy kart. Do jednego słynnego obrazka z jedwabiu zużyto ich ponad dwadzieścia tysięcy!"
+     ]
+    },
+    "q": [
+     "Co mówiło krosnu, jaki wzór ma utkać?",
+     "karty z dziurkami",
+     "papuga",
+     "telefon komórkowy",
+     "Dziurka albo brak dziurki to był prosty program, ponad sto lat przed komputerami."
+    ]
+   }
+  },
+  {
+   "id": "mouse",
+   "sub": "tech",
+   "y": 1964,
+   "e": "🖱️",
+   "bg": "#E9F7F0",
+   "svg": "<g data-p=\"cord\"><path d=\"M88 128 Q50 118 52 84 Q56 50 28 44\" stroke=\"#8E97A8\" stroke-width=\"9\"/><path d=\"M88 128 Q50 118 52 84 Q56 50 28 44\" stroke=\"#C9CED6\" stroke-width=\"4\"/></g>\n<g data-p=\"wheels\"><ellipse cx=\"136\" cy=\"190\" rx=\"24\" ry=\"13\" fill=\"#8E97A8\"/><ellipse cx=\"212\" cy=\"180\" rx=\"13\" ry=\"24\" fill=\"#8E97A8\"/><path d=\"M124 190 H148 M212 168 V192\" stroke=\"#E3E7ED\"/></g>\n<g data-p=\"box\"><path d=\"M84 116 L176 84 L252 118 V162 L160 198 L84 158 Z\" fill=\"#D9A066\"/><path d=\"M84 116 L160 152 L252 118 M160 152 V198\" /><path d=\"M98 134 L148 158 M176 164 L236 142\" stroke=\"#B97F45\"/></g>\n<g data-p=\"button\"><g class=\"a-key\"><ellipse cx=\"132\" cy=\"114\" rx=\"16\" ry=\"8\" fill=\"#FF6B7F\"/><path d=\"M116 114 V120 A16 8 0 0 0 148 120 V114\" fill=\"#E04E64\"/></g></g>\n<g data-p=\"pointer\"><path class=\"a-look\" d=\"M212 22 L212 64 L222 55 L229 70 L237 66 L230 52 L243 51 Z\" fill=\"#fff\"/></g>",
+   "en": {
+    "n": "Computer mouse",
+    "w": "1964 · USA",
+    "who": "Douglas Engelbart and Bill English",
+    "i": "The first computer mouse was a wooden box with one red button! Douglas Engelbart wanted people to be able to simply point at things on a screen. The cord looked like a tail, so everybody started calling it a mouse.",
+    "m": [
+     [
+      "🪵",
+      "wood",
+      "The very first mouse was carved from a block of wood. Today mice are made of plastic."
+     ],
+     [
+      "⚙️",
+      "metal",
+      "Two little metal wheels measured how far the mouse had moved."
+     ]
+    ],
+    "s": [
+     [
+      "First, a box was made that fits under your hand.",
+      "box"
+     ],
+     [
+      "Two wheels went underneath: one for left and right, one for up and down.",
+      "wheels"
+     ],
+     [
+      "A button was put on top. Click!",
+      "button"
+     ],
+     [
+      "A cord sends the news to the computer.",
+      "cord"
+     ],
+     [
+      "And the arrow on the screen moves together with your hand!",
+      "pointer"
+     ]
+    ],
+    "p": {
+     "cord": [
+      "Cord",
+      "The cord carried signals to the computer. Many mice today have no tail at all, they use radio waves."
+     ],
+     "wheels": [
+      "Wheels",
+      "When the box moved, the wheels turned, and the computer counted the turns. Modern mice look at the table with a tiny light and camera instead."
+     ],
+     "box": [
+      "Box",
+      "The shape fits your hand, so you can move it without looking."
+     ],
+     "button": [
+      "Button",
+      "One press means: I choose this! Engelbart's mouse began with one button and later got three."
+     ],
+     "pointer": [
+      "Arrow",
+      "The arrow shows where you are pointing. On a tablet you do not need it, because your finger is the mouse!"
+     ]
+    },
+    "q": [
+     "What was the first computer mouse made of?",
+     "wood",
+     "cheese",
+     "glass",
+     "It was a little wooden box with two metal wheels and one button."
+    ]
+   },
+   "pl": {
+    "n": "Myszka komputerowa",
+    "w": "1964 · USA",
+    "who": "Douglas Engelbart i Bill English",
+    "i": "Pierwsza myszka komputerowa była drewnianym pudełkiem z jednym czerwonym guzikiem! Douglas Engelbart chciał, żeby na ekranie można było po prostu coś wskazać. Kabel wyglądał jak ogonek, więc wszyscy zaczęli mówić na nią myszka.",
+    "m": [
+     [
+      "🪵",
+      "drewno",
+      "Pierwszą myszkę wyrzeźbiono z klocka drewna. Dziś myszki są z plastiku."
+     ],
+     [
+      "⚙️",
+      "metal",
+      "Dwa metalowe kółka mierzyły, jak daleko przesunęła się myszka."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw powstało pudełko, które mieści się pod dłonią.",
+      "box"
+     ],
+     [
+      "Pod spodem zamontowano dwa kółka: jedno liczyło ruch w prawo i w lewo, a drugie w górę i w dół.",
+      "wheels"
+     ],
+     [
+      "Na wierzchu znalazł się guzik. Klik!",
+      "button"
+     ],
+     [
+      "Kabel przekazuje wszystko komputerowi.",
+      "cord"
+     ],
+     [
+      "I strzałka na ekranie porusza się razem z twoją dłonią!",
+      "pointer"
+     ]
+    ],
+    "p": {
+     "cord": [
+      "Kabel",
+      "Kablem płynęły sygnały do komputera. Wiele dzisiejszych myszek nie ma ogonka, bo korzysta z fal radiowych."
+     ],
+     "wheels": [
+      "Kółka",
+      "Kiedy pudełko się przesuwało, kółka się kręciły, a komputer liczył obroty. Dzisiejsze myszki mają zamiast nich światełko i malutką kamerę."
+     ],
+     "box": [
+      "Pudełko",
+      "Kształt pasuje do dłoni, więc można przesuwać myszkę bez patrzenia."
+     ],
+     "button": [
+      "Guzik",
+      "Naciśnięcie znaczy: wybieram to! Myszka Engelbarta miała najpierw jeden guzik, a później trzy."
+     ],
+     "pointer": [
+      "Strzałka",
+      "Strzałka pokazuje, co wskazujesz. Na tablecie jej nie potrzebujesz, bo myszką jest twój palec!"
+     ]
+    },
+    "q": [
+     "Z czego była zrobiona pierwsza myszka komputerowa?",
+     "z drewna",
+     "z sera",
+     "ze szkła",
+     "Było to drewniane pudełko z dwoma metalowymi kółkami i jednym guzikiem."
+    ]
+   }
+  },
+  {
+   "id": "robot",
+   "sub": "tech",
+   "y": 1966,
+   "e": "🤖",
+   "bg": "#E7EEFF",
+   "svg": "<g data-p=\"antenna\"><path d=\"M196 52 V20\" stroke-width=\"4\"/><circle cx=\"196\" cy=\"14\" r=\"7\" fill=\"#FF6B7F\"/><path class=\"a-pulse\" d=\"M210 6 Q216 14 210 22 M182 6 Q176 14 182 22\" stroke=\"#7C5CDB\"/></g>\n<g data-p=\"camera\"><g class=\"a-look\"><rect x=\"112\" y=\"34\" width=\"62\" height=\"40\" rx=\"9\" fill=\"#8FA4C8\"/><circle cx=\"128\" cy=\"54\" r=\"14\" fill=\"#DDF3FF\"/><circle cx=\"128\" cy=\"54\" r=\"6\" fill=\"#3A2E4F\"/></g></g>\n<g data-p=\"body\"><rect x=\"96\" y=\"76\" width=\"112\" height=\"98\" rx=\"12\" fill=\"#BCD0F2\"/><rect x=\"108\" y=\"88\" width=\"88\" height=\"34\" rx=\"6\" fill=\"#EAF2FF\"/><circle class=\"a-tw\" cx=\"122\" cy=\"105\" r=\"6\" fill=\"#FF8A8A\"/><circle class=\"a-tw d1\" cx=\"144\" cy=\"105\" r=\"6\" fill=\"#FFE27A\"/><circle class=\"a-tw d2\" cx=\"166\" cy=\"105\" r=\"6\" fill=\"#8EE0A0\"/><path d=\"M110 138 H194 M110 152 H194\" stroke=\"#8FA4C8\"/></g>\n<g data-p=\"feelers\"><path class=\"a-wig\" d=\"M92 190 Q58 186 40 160 M212 190 Q246 186 264 160\" stroke=\"#FFB545\" stroke-width=\"5\"/></g>\n<g data-p=\"wheels\"><rect x=\"84\" y=\"174\" width=\"136\" height=\"22\" rx=\"8\" fill=\"#7F93B8\"/><circle cx=\"112\" cy=\"206\" r=\"20\" fill=\"#6C5B96\"/><circle cx=\"112\" cy=\"206\" r=\"8\" fill=\"#E9E3F7\"/><circle cx=\"192\" cy=\"206\" r=\"20\" fill=\"#6C5B96\"/><circle cx=\"192\" cy=\"206\" r=\"8\" fill=\"#E9E3F7\"/></g>",
+   "en": {
+    "n": "Shakey the robot",
+    "w": "1966 · USA",
+    "who": "Charles Rosen and his team",
+    "i": "This robot shook so much when it moved that its makers called it Shakey! It was the first robot on wheels that could think about what to do. When somebody asked it to push a block, it made a plan all by itself: which way to go, and how to get around the furniture.",
+    "m": [
+     [
+      "🔩",
+      "metal",
+      "A metal frame carried all the heavy electronics."
+     ],
+     [
+      "📺",
+      "a television camera",
+      "The camera worked as the robot's eye."
+     ],
+     [
+      "📻",
+      "a radio",
+      "Its brain was a big computer in another room, so it talked to it by radio."
+     ]
+    ],
+    "s": [
+     [
+      "First, the engineers built a platform on wheels.",
+      "wheels"
+     ],
+     [
+      "They put a tall box of electronics on it.",
+      "body"
+     ],
+     [
+      "The robot got an eye: a camera.",
+      "camera"
+     ],
+     [
+      "Then feelers, so it would notice when it touched something.",
+      "feelers"
+     ],
+     [
+      "And an antenna, to talk to its big computer brain!",
+      "antenna"
+     ]
+    ],
+    "p": {
+     "antenna": [
+      "Antenna",
+      "The robot sent pictures by radio, and got its orders back the same way."
+     ],
+     "camera": [
+      "Camera",
+      "The camera turned to look around. The computer looked for the edges of walls and blocks in the picture."
+     ],
+     "body": [
+      "Electronics",
+      "A robot needs three things: sensors to notice, a computer to think, and motors to move."
+     ],
+     "feelers": [
+      "Feelers",
+      "These wires worked like a cat's whiskers. If they touched something, the robot stopped."
+     ],
+     "wheels": [
+      "Wheels",
+      "Motors turned the wheels. When one wheel turned and the other did not, the robot went round."
+     ]
+    },
+    "q": [
+     "Why was the robot called Shakey?",
+     "because it shook when it moved",
+     "because it loved milkshakes",
+     "because it was cold",
+     "It was tall and wobbled when it drove, and its makers gave it a funny name."
+    ]
+   },
+   "pl": {
+    "n": "Robot Shakey",
+    "w": "1966 · USA",
+    "who": "Charles Rosen i jego zespół",
+    "i": "Ten robot tak się trząsł podczas jazdy, że twórcy nazwali go Shakey, czyli Trzęsiawka! Był pierwszym robotem na kółkach, który potrafił zastanowić się, co zrobić. Gdy ktoś poprosił go o przesunięcie klocka, sam układał plan: którędy pojechać i jak ominąć meble.",
+    "m": [
+     [
+      "🔩",
+      "metal",
+      "Metalowa rama dźwigała całą ciężką elektronikę."
+     ],
+     [
+      "📺",
+      "kamera telewizyjna",
+      "Kamera była okiem robota."
+     ],
+     [
+      "📻",
+      "radio",
+      "Mózgiem był wielki komputer w innym pokoju, więc robot rozmawiał z nim przez radio."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw inżynierowie zbudowali platformę na kółkach.",
+      "wheels"
+     ],
+     [
+      "Postawili na niej wysokie pudło z elektroniką.",
+      "body"
+     ],
+     [
+      "Robot dostał oko, czyli kamerę.",
+      "camera"
+     ],
+     [
+      "Potem czujniki dotyku, żeby zauważył, że na coś wpadł.",
+      "feelers"
+     ],
+     [
+      "I antenę, żeby rozmawiać ze swoim wielkim komputerowym mózgiem!",
+      "antenna"
+     ]
+    ],
+    "p": {
+     "antenna": [
+      "Antena",
+      "Robot wysyłał przez radio obrazy i tak samo odbierał polecenia."
+     ],
+     "camera": [
+      "Kamera",
+      "Kamera obracała się i rozglądała. Komputer szukał na obrazie krawędzi ścian i klocków."
+     ],
+     "body": [
+      "Elektronika",
+      "Robot potrzebuje trzech rzeczy: czujników, żeby zauważać, komputera, żeby myśleć, i silników, żeby się ruszać."
+     ],
+     "feelers": [
+      "Czujniki dotyku",
+      "Te druciki działały jak wąsy kota. Kiedy czegoś dotknęły, robot się zatrzymywał."
+     ],
+     "wheels": [
+      "Koła",
+      "Koła napędzały silniki. Kiedy jedno się kręciło, a drugie nie, robot skręcał."
+     ]
+    },
+    "q": [
+     "Dlaczego robot nazywał się Shakey, czyli Trzęsiawka?",
+     "bo trząsł się podczas jazdy",
+     "bo lubił koktajle",
+     "bo było mu zimno",
+     "Był wysoki i chwiał się, kiedy jechał, więc twórcy dali mu zabawne imię."
+    ]
+   }
+  },
+  {
+   "id": "laptop",
+   "sub": "tech",
+   "y": 1982,
+   "e": "💻",
+   "bg": "#F1EAFF",
+   "svg": "<g data-p=\"screen\"><rect x=\"66\" y=\"22\" width=\"168\" height=\"112\" rx=\"12\" fill=\"#6C5B96\"/><rect x=\"78\" y=\"34\" width=\"144\" height=\"88\" rx=\"6\" fill=\"#BFE8FF\"/><circle cx=\"112\" cy=\"66\" r=\"13\" fill=\"#FFD43B\"/><path d=\"M78 122 V102 Q104 84 132 100 Q166 80 222 104 V122 Z\" fill=\"#9ED59B\"/></g>\n<g data-p=\"keyboard\"><path d=\"M58 138 H242 L262 178 H38 Z\" fill=\"#C9B8F2\"/><path class=\"a-key\" d=\"M74 148 H226 M68 158 H232 M62 168 H238\" stroke=\"#fff\" stroke-width=\"6\" stroke-dasharray=\"11 6\"/></g>\n<g data-p=\"case\"><path d=\"M38 178 H262 V222 Q262 230 254 230 H46 Q38 230 38 222 Z\" fill=\"#EDE6FC\"/></g>\n<g data-p=\"processor\"><rect x=\"56\" y=\"188\" width=\"34\" height=\"32\" rx=\"5\" fill=\"#5FC79B\"/><rect x=\"64\" y=\"196\" width=\"18\" height=\"16\" rx=\"3\" fill=\"#E1FBEF\"/><path d=\"M50 196 H56 M50 212 H56 M90 196 H96 M90 212 H96\"/></g>\n<g data-p=\"memory\"><rect x=\"112\" y=\"192\" width=\"62\" height=\"24\" rx=\"4\" fill=\"#7CC8FF\"/><path d=\"M122 198 V210 M134 198 V210 M146 198 V210 M158 198 V210\" stroke=\"#fff\" stroke-width=\"5\"/></g>\n<g data-p=\"battery\"><rect x=\"192\" y=\"190\" width=\"50\" height=\"28\" rx=\"6\" fill=\"#FFE9A8\"/><rect class=\"a-glow\" x=\"197\" y=\"195\" width=\"28\" height=\"18\" rx=\"3\" fill=\"#8EE0A0\" stroke=\"none\"/><path d=\"M246 200 V208\" stroke-width=\"5\"/></g>",
+   "en": {
+    "n": "Laptop",
+    "w": "1982 · USA",
+    "who": "Bill Moggridge",
+    "i": "The first computers filled a whole room. In 1982 Bill Moggridge designed one that you could close like a book and carry in a briefcase! That idea was so good that laptops still fold the same way. The first one even flew into space.",
+    "m": [
+     [
+      "🏖️",
+      "silicon from sand",
+      "Computer chips are made of silicon, and silicon comes from sand!"
+     ],
+     [
+      "🥉",
+      "copper",
+      "Thin copper paths carry electricity between the parts."
+     ],
+     [
+      "🪟",
+      "glass",
+      "The screen is made of glass with millions of tiny coloured lights or shutters."
+     ]
+    ],
+    "s": [
+     [
+      "We start with a flat, strong case.",
+      "case"
+     ],
+     [
+      "Inside goes the processor. It does all the thinking.",
+      "processor"
+     ],
+     [
+      "Next to it goes the memory.",
+      "memory"
+     ],
+     [
+      "A battery gives it energy, even without a plug.",
+      "battery"
+     ],
+     [
+      "Now a keyboard for writing, and a screen that folds. Ready!",
+      "keyboard screen"
+     ]
+    ],
+    "p": {
+     "screen": [
+      "Screen",
+      "The picture is made of millions of tiny dots called pixels. Each of them glows red, green and blue, and the mix makes every colour."
+     ],
+     "keyboard": [
+      "Keyboard",
+      "When you press a key, the computer gets a number. Every letter has its own number!"
+     ],
+     "case": [
+      "Case",
+      "The case protects the parts and lets the warm air out."
+     ],
+     "processor": [
+      "Processor",
+      "The processor is the computer's brain. It only knows simple sums, but it does billions of them every second."
+     ],
+     "memory": [
+      "Memory",
+      "Memory holds everything the computer is working on right now. It writes it all down with just ones and zeros."
+     ],
+     "battery": [
+      "Battery",
+      "The battery stores energy when you charge it, and gives it back when you work under a tree."
+     ]
+    },
+    "q": [
+     "What does the processor do?",
+     "it does the thinking and the sums",
+     "it warms up your tea",
+     "it cleans the screen",
+     "The processor does billions of simple sums every second, and that is how games, films and drawings work."
+    ]
+   },
+   "pl": {
+    "n": "Laptop",
+    "w": "1982 · USA",
+    "who": "Bill Moggridge",
+    "i": "Pierwsze komputery zajmowały cały pokój. W 1982 roku Bill Moggridge zaprojektował taki, który zamykał się jak książka i mieścił w teczce! Pomysł był tak dobry, że laptopy do dziś składają się tak samo. Ten pierwszy poleciał nawet w kosmos.",
+    "m": [
+     [
+      "🏖️",
+      "krzem z piasku",
+      "Układy komputerowe robi się z krzemu, a krzem bierze się z piasku!"
+     ],
+     [
+      "🥉",
+      "miedź",
+      "Cieniutkimi miedzianymi ścieżkami płynie prąd od części do części."
+     ],
+     [
+      "🪟",
+      "szkło",
+      "Ekran jest ze szkła, a w nim są miliony malutkich kolorowych punktów."
+     ]
+    ],
+    "s": [
+     [
+      "Zaczynamy od płaskiej, mocnej obudowy.",
+      "case"
+     ],
+     [
+      "Do środka trafia procesor. To on myśli.",
+      "processor"
+     ],
+     [
+      "Obok niego jest pamięć.",
+      "memory"
+     ],
+     [
+      "Bateria daje energię, nawet bez gniazdka.",
+      "battery"
+     ],
+     [
+      "Jeszcze klawiatura do pisania i składany ekran. Gotowe!",
+      "keyboard screen"
+     ]
+    ],
+    "p": {
+     "screen": [
+      "Ekran",
+      "Obraz składa się z milionów kropeczek, czyli pikseli. Każda świeci na czerwono, zielono i niebiesko, a z tej mieszanki powstają wszystkie kolory."
+     ],
+     "keyboard": [
+      "Klawiatura",
+      "Kiedy naciskasz klawisz, komputer dostaje liczbę. Każda litera ma swoją własną!"
+     ],
+     "case": [
+      "Obudowa",
+      "Obudowa chroni części i wypuszcza ciepłe powietrze."
+     ],
+     "processor": [
+      "Procesor",
+      "Procesor to mózg komputera. Umie tylko proste działania, ale robi ich miliardy w każdej sekundzie."
+     ],
+     "memory": [
+      "Pamięć",
+      "W pamięci jest wszystko, nad czym komputer właśnie pracuje. Zapisuje to samymi jedynkami i zerami."
+     ],
+     "battery": [
+      "Bateria",
+      "Bateria zbiera energię, kiedy ją ładujesz, i oddaje ją, kiedy pracujesz na przykład pod drzewem."
+     ]
+    },
+    "q": [
+     "Co robi procesor?",
+     "myśli i liczy",
+     "podgrzewa herbatę",
+     "czyści ekran",
+     "Procesor robi miliardy prostych działań na sekundę i dzięki temu działają gry, filmy i rysunki."
+    ]
+   }
+  },
+  {
+   "id": "feelbrain",
+   "sub": "feelings",
+   "y": 1822,
+   "e": "🧠",
+   "bg": "#FFE9F1",
+   "svg": "<g data-p=\"head\"><path d=\"M66 226 V196 Q34 170 38 112 Q44 24 146 18 Q250 20 256 112 Q258 134 276 158 Q280 166 262 170 Q264 202 240 206 H206 V226 Z\" fill=\"#FFDCC8\"/></g>\n<g data-p=\"brain\"><path d=\"M66 116 Q58 82 88 70 Q96 44 126 48 Q148 32 172 46 Q204 42 212 70 Q236 84 224 112 Q220 134 192 134 H166 Q160 152 134 146 Q104 156 94 138 Q70 138 66 116 Z\" fill=\"#FFA9C2\"/><path d=\"M92 84 Q106 78 112 92 M126 62 Q138 58 142 74 M96 114 Q108 106 116 118 M158 60 Q168 60 168 74\" stroke=\"#E57FA0\" stroke-width=\"4\"/></g>\n<g data-p=\"planner\"><path d=\"M182 62 Q208 58 208 78 Q222 90 212 108 Q206 118 190 114 Q178 90 182 62 Z\" fill=\"#8FD0FF\"/></g>\n<g data-p=\"diary\"><path d=\"M112 124 Q132 104 156 116 Q160 128 146 128 Q132 122 122 136 Q110 136 112 124 Z\" fill=\"#FFE27A\"/></g>\n<g data-p=\"alarm\"><ellipse class=\"a-pulse\" cx=\"172\" cy=\"112\" rx=\"13\" ry=\"9\" fill=\"#FF6B5E\"/></g>",
+   "en": {
+    "n": "Feelings in the brain",
+    "w": "1822 · Germany",
+    "who": "Karl Friedrich Burdach",
+    "i": "Where do feelings live? Mostly in your brain! In 1822 the scientist Karl Friedrich Burdach found a tiny part shaped like an almond, and he named it the amygdala, which means almond. Today we know that it works like an alarm bell. Every feeling is allowed, and every feeling passes.",
+    "m": [
+     [
+      "⚡",
+      "tiny signals",
+      "Billions of cells send each other signals. That is how thoughts and feelings are made."
+     ],
+     [
+      "💓",
+      "your whole body",
+      "Feelings also live in your body: a fast heart, warm cheeks, butterflies in your tummy."
+     ]
+    ],
+    "s": [
+     [
+      "Inside your head, safe and sound...",
+      "head"
+     ],
+     [
+      "...there is a brain.",
+      "brain"
+     ],
+     [
+      "When something surprising happens, the little alarm rings first. Boom, boom goes your heart!",
+      "alarm"
+     ],
+     [
+      "Then your diary part remembers: have I seen this before?",
+      "diary"
+     ],
+     [
+      "And your clever planner helps you to calm down and choose what to do.",
+      "planner"
+     ]
+    ],
+    "p": {
+     "head": [
+      "Head",
+      "You can help your head from the outside too: drink some water, breathe slowly, or ask for a hug."
+     ],
+     "brain": [
+      "Brain",
+      "Joy, sadness, anger, fear: the brain makes them all, and none of them is bad. Each one wants to tell you something."
+     ],
+     "planner": [
+      "Planner",
+      "This part, behind your forehead, thinks before you act. It keeps growing until you are about twenty-five, so it is normal that calming down is hard sometimes!"
+     ],
+     "diary": [
+      "Diary",
+      "It is called the hippocampus, and it stores memories. A smell of cake can bring back a happy day at once!"
+     ],
+     "alarm": [
+      "Alarm bell",
+      "The amygdala is small and very fast. It wants to protect you, but sometimes it rings when there is no danger at all."
+     ]
+    },
+    "q": [
+     "You feel very angry. What helps your brain to calm down?",
+     "a few slow breaths",
+     "shouting even louder",
+     "hiding the feeling forever",
+     "Slow breathing tells the alarm that you are safe. Then you can talk about what happened."
+    ]
+   },
+   "pl": {
+    "n": "Emocje w mózgu",
+    "w": "1822 · Niemcy",
+    "who": "Karl Friedrich Burdach",
+    "i": "Gdzie mieszkają emocje? Przede wszystkim w mózgu! W 1822 roku uczony Karl Friedrich Burdach opisał jego malutką część w kształcie migdała. Nazywamy ją ciałem migdałowatym. Dziś wiemy, że działa jak dzwonek alarmowy. Każda emocja jest w porządku i każda mija.",
+    "m": [
+     [
+      "⚡",
+      "malutkie sygnały",
+      "Miliardy komórek wysyłają sobie sygnały. Tak powstają myśli i uczucia."
+     ],
+     [
+      "💓",
+      "całe ciało",
+      "Emocje czuć też w ciele: serce bije szybciej, policzki robią się ciepłe, a w brzuchu latają motyle."
+     ]
+    ],
+    "s": [
+     [
+      "W głowie, bezpieczny i schowany...",
+      "head"
+     ],
+     [
+      "...jest mózg.",
+      "brain"
+     ],
+     [
+      "Kiedy dzieje się coś nagłego, najpierw dzwoni mały alarm. Bum, bum, bije serce!",
+      "alarm"
+     ],
+     [
+      "Potem pamiętnik sprawdza: czy ja już to znam?",
+      "diary"
+     ],
+     [
+      "A mądry planista pomaga się uspokoić i wybrać, co zrobić.",
+      "planner"
+     ]
+    ],
+    "p": {
+     "head": [
+      "Głowa",
+      "Głowie można pomóc też z zewnątrz: napić się wody, powoli oddychać albo poprosić o przytulenie."
+     ],
+     "brain": [
+      "Mózg",
+      "Radość, smutek, złość, strach: wszystkie robi mózg i żadna z tych emocji nie jest zła. Każda chce ci coś powiedzieć."
+     ],
+     "planner": [
+      "Planista",
+      "Ta część, tuż za czołem, myśli, zanim coś zrobisz. Rośnie mniej więcej do dwudziestego piątego roku życia, więc to normalne, że czasem trudno się uspokoić!"
+     ],
+     "diary": [
+      "Pamiętnik",
+      "Ta część nazywa się hipokamp i przechowuje wspomnienia. Zapach ciasta potrafi od razu przypomnieć szczęśliwy dzień!"
+     ],
+     "alarm": [
+      "Dzwonek alarmowy",
+      "Ciało migdałowate jest małe i bardzo szybkie. Chce cię chronić, ale czasem dzwoni, chociaż nic złego się nie dzieje."
+     ]
+    },
+    "q": [
+     "Czujesz wielką złość. Co pomoże mózgowi się uspokoić?",
+     "kilka powolnych oddechów",
+     "jeszcze głośniejszy krzyk",
+     "ukrywanie złości na zawsze",
+     "Powolny oddech mówi alarmowi, że nic ci nie grozi. Potem można porozmawiać o tym, co się stało."
+    ]
+   }
+  },
+  {
+   "id": "facefeel",
+   "sub": "feelings",
+   "y": 1872,
+   "e": "😊",
+   "bg": "#FFF6D6",
+   "svg": "<g data-p=\"face\"><circle cx=\"150\" cy=\"122\" r=\"98\" fill=\"#FFE0C7\"/><path d=\"M58 92 Q66 20 150 20 Q234 20 242 92 Q206 54 150 60 Q94 54 58 92 Z\" fill=\"#8A5A3C\"/></g>\n<g data-p=\"cheeks\"><g class=\"a-glow\" stroke=\"none\"><circle cx=\"88\" cy=\"146\" r=\"17\" fill=\"#FF9EAE\"/><circle cx=\"212\" cy=\"146\" r=\"17\" fill=\"#FF9EAE\"/></g></g>\n<g data-p=\"brows\"><g class=\"a-bob\"><path d=\"M92 86 Q110 72 128 84 M172 84 Q190 72 208 86\" stroke=\"#8A5A3C\" stroke-width=\"8\"/></g></g>\n<g data-p=\"eyes\"><ellipse cx=\"112\" cy=\"114\" rx=\"15\" ry=\"18\" fill=\"#fff\"/><ellipse cx=\"188\" cy=\"114\" rx=\"15\" ry=\"18\" fill=\"#fff\"/><circle cx=\"113\" cy=\"116\" r=\"9\" fill=\"#5A8F6B\"/><circle cx=\"187\" cy=\"116\" r=\"9\" fill=\"#5A8F6B\"/><circle cx=\"116\" cy=\"112\" r=\"3\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"190\" cy=\"112\" r=\"3\" fill=\"#fff\" stroke=\"none\"/></g>\n<g data-p=\"tear\"><path class=\"a-slide\" d=\"M224 118 Q236 136 232 146 Q224 154 216 146 Q214 136 224 118 Z\" fill=\"#8FD0FF\"/></g>\n<g data-p=\"mouth\"><path d=\"M112 160 Q150 176 188 160 Q180 200 150 200 Q120 200 112 160 Z\" fill=\"#C2476A\"/><path d=\"M120 164 Q150 176 180 164 L176 174 Q150 182 124 174 Z\" fill=\"#fff\" stroke=\"none\"/></g>",
+   "en": {
+    "n": "Reading faces",
+    "w": "1872 · England",
+    "who": "Charles Darwin",
+    "i": "Can you read without letters? Yes, you can read faces! Charles Darwin wrote a whole book about it in 1872. He asked people from many countries how a happy or a frightened face looks, and he found that their answers were very alike.",
+    "m": [
+     [
+      "💪",
+      "muscles",
+      "There are about forty little muscles in your face. They pull the skin and make expressions."
+     ],
+     [
+      "💧",
+      "tears",
+      "Tears are salty water. They clean your eyes, and crying can help us feel better."
+     ]
+    ],
+    "s": [
+     [
+      "Every person has a different face...",
+      "face"
+     ],
+     [
+      "...but look at the eyes first.",
+      "eyes brows"
+     ],
+     [
+      "Then look at the mouth. Is it smiling?",
+      "mouth"
+     ],
+     [
+      "Sometimes the cheeks go red.",
+      "cheeks"
+     ],
+     [
+      "And sometimes a tear appears. People cry when they are sad, but also when they laugh a lot!",
+      "tear"
+     ]
+    ],
+    "p": {
+     "face": [
+      "Face",
+      "If you are not sure how someone feels, the best way is simply to ask: how are you feeling?"
+     ],
+     "cheeks": [
+      "Cheeks",
+      "Cheeks go pink when we are shy, angry or excited, because more blood flows into them."
+     ],
+     "brows": [
+      "Eyebrows",
+      "Eyebrows go up when we are surprised, and come together when we are angry or thinking hard. Try it in a mirror!"
+     ],
+     "eyes": [
+      "Eyes",
+      "In a real smile the eyes smile too, and little wrinkles appear beside them. Some people do not like looking into eyes, and that is fine."
+     ],
+     "tear": [
+      "Tear",
+      "Crying is not silly or babyish. It is a way of saying: I need some help, or some rest."
+     ],
+     "mouth": [
+      "Mouth",
+      "A smile is catching! When you see one, your own muscles want to smile back."
+     ]
+    },
+    "q": [
+     "Your friend is crying. What is a good thing to do?",
+     "ask if they need something",
+     "laugh at them",
+     "pretend they are a cactus",
+     "When we ask gently, the other person does not feel alone, and can choose what helps."
+    ]
+   },
+   "pl": {
+    "n": "Czytanie z twarzy",
+    "w": "1872 · Anglia",
+    "who": "Karol Darwin",
+    "i": "Czy da się czytać bez liter? Tak, można czytać z twarzy! Karol Darwin napisał o tym w 1872 roku całą książkę. Pytał ludzi z wielu krajów, jak wygląda ktoś szczęśliwy albo przestraszony, i okazało się, że odpowiadali bardzo podobnie.",
+    "m": [
+     [
+      "💪",
+      "mięśnie",
+      "W twarzy jest około czterdziestu małych mięśni. Poruszają skórą i tak powstają miny."
+     ],
+     [
+      "💧",
+      "łzy",
+      "Łzy to słona woda. Oczyszczają oczy, a płacz potrafi przynieść ulgę."
+     ]
+    ],
+    "s": [
+     [
+      "Każdy człowiek ma inną twarz...",
+      "face"
+     ],
+     [
+      "...ale najpierw popatrz na oczy.",
+      "eyes brows"
+     ],
+     [
+      "Potem na usta. Czy się uśmiechają?",
+      "mouth"
+     ],
+     [
+      "Czasem czerwienią się policzki.",
+      "cheeks"
+     ],
+     [
+      "A czasem pojawia się łza. Płaczemy ze smutku, ale też kiedy bardzo się śmiejemy!",
+      "tear"
+     ]
+    ],
+    "p": {
+     "face": [
+      "Twarz",
+      "Jeśli nie wiesz, co ktoś czuje, najlepiej po prostu zapytać: jak się czujesz?"
+     ],
+     "cheeks": [
+      "Policzki",
+      "Policzki różowieją ze wstydu, ze złości albo z emocji, bo płynie do nich więcej krwi."
+     ],
+     "brows": [
+      "Brwi",
+      "Brwi unoszą się, kiedy coś nas zaskoczy, a marszczą, kiedy się złościmy albo mocno myślimy. Sprawdź to w lustrze!"
+     ],
+     "eyes": [
+      "Oczy",
+      "Przy prawdziwym uśmiechu śmieją się też oczy i robią się przy nich małe zmarszczki. Niektórzy nie lubią patrzeć w oczy i to też jest w porządku."
+     ],
+     "tear": [
+      "Łza",
+      "Płacz nie jest głupi ani dziecinny. W ten sposób mówimy: potrzebuję pomocy albo odpoczynku."
+     ],
+     "mouth": [
+      "Usta",
+      "Uśmiech jest zaraźliwy! Kiedy go widzisz, twoje mięśnie też chcą się uśmiechnąć."
+     ]
+    },
+    "q": [
+     "Ktoś obok ciebie płacze. Co warto zrobić?",
+     "zapytać, czy czegoś potrzebuje",
+     "śmiać się z niego",
+     "udawać, że to kaktus",
+     "Kiedy pytamy łagodnie, ta osoba nie czuje się sama i może powiedzieć, co jej pomoże."
+    ]
+   }
+  },
+  {
+   "id": "teddy",
+   "sub": "feelings",
+   "y": 1902,
+   "e": "🧸",
+   "bg": "#F6EAD9",
+   "svg": "<g data-p=\"joints\"><ellipse cx=\"86\" cy=\"150\" rx=\"22\" ry=\"38\" transform=\"rotate(32 86 150)\" fill=\"#C98F5E\"/><ellipse cx=\"214\" cy=\"150\" rx=\"22\" ry=\"38\" transform=\"rotate(-32 214 150)\" fill=\"#C98F5E\"/><ellipse cx=\"108\" cy=\"210\" rx=\"34\" ry=\"21\" fill=\"#C98F5E\"/><ellipse cx=\"192\" cy=\"210\" rx=\"34\" ry=\"21\" fill=\"#C98F5E\"/><circle cx=\"96\" cy=\"210\" r=\"11\" fill=\"#F3D3AE\"/><circle cx=\"204\" cy=\"210\" r=\"11\" fill=\"#F3D3AE\"/></g>\n<g data-p=\"stuffing\"><ellipse cx=\"150\" cy=\"166\" rx=\"54\" ry=\"50\" fill=\"#D9A066\"/><ellipse cx=\"150\" cy=\"172\" rx=\"32\" ry=\"32\" fill=\"#F3D3AE\"/></g>\n<g data-p=\"fur\"><circle cx=\"102\" cy=\"38\" r=\"21\" fill=\"#C98F5E\"/><circle cx=\"198\" cy=\"38\" r=\"21\" fill=\"#C98F5E\"/><circle cx=\"102\" cy=\"38\" r=\"10\" fill=\"#F3D3AE\"/><circle cx=\"198\" cy=\"38\" r=\"10\" fill=\"#F3D3AE\"/><circle cx=\"150\" cy=\"74\" r=\"56\" fill=\"#D9A066\"/></g>\n<g data-p=\"face\"><ellipse cx=\"150\" cy=\"92\" rx=\"26\" ry=\"20\" fill=\"#F3D3AE\"/><circle cx=\"126\" cy=\"66\" r=\"6\" fill=\"#3A2E4F\"/><circle cx=\"174\" cy=\"66\" r=\"6\" fill=\"#3A2E4F\"/><path d=\"M142 84 H158 L150 92 Z\" fill=\"#3A2E4F\"/><path d=\"M150 92 V98 Q142 106 136 99 M150 98 Q158 106 164 99\"/></g>\n<g data-p=\"heart\"><path class=\"a-pulse\" d=\"M150 184 C136 172 130 158 142 154 Q148 153 150 160 Q152 153 158 154 C170 158 164 172 150 184 Z\" fill=\"#FF6B8B\"/></g>",
+   "en": {
+    "n": "Teddy bear",
+    "w": "1902 · USA and Germany",
+    "who": "Morris Michtom and Richard Steiff",
+    "i": "Who listens to all your secrets and never tells anyone? A teddy bear! Soft bears with moving arms were invented in 1902, almost at the same time in America and in Germany. The name comes from an American president, Theodore Roosevelt, who was called Teddy.",
+    "m": [
+     [
+      "🐐",
+      "mohair",
+      "The first bears had fur made from the soft wool of goats."
+     ],
+     [
+      "🪵",
+      "wood wool",
+      "They were filled with very thin wood shavings. Today the filling is soft and fluffy, and you can wash it."
+     ],
+     [
+      "👞",
+      "shoe buttons",
+      "The eyes of the first bears were black buttons from boots!"
+     ]
+    ],
+    "s": [
+     [
+      "First, the pieces are cut out of soft fabric and sewn together.",
+      "fur"
+     ],
+     [
+      "Then the tummy is filled.",
+      "stuffing"
+     ],
+     [
+      "The arms and legs are fixed so that they can move.",
+      "joints"
+     ],
+     [
+      "The bear gets eyes, a nose and a smile.",
+      "face"
+     ],
+     [
+      "And then somebody hugs it for the first time. Now it is a friend.",
+      "heart"
+     ]
+    ],
+    "p": {
+     "fur": [
+      "Soft fur",
+      "Touching something soft calms the body down: your heart slows and your breathing gets quieter."
+     ],
+     "stuffing": [
+      "Tummy",
+      "You can use a teddy to practise calm breathing. Lie down, put it on your tummy, and watch it go up... and down..."
+     ],
+     "joints": [
+      "Arms and legs",
+      "Because it can sit and wave, it is easy to play out what happened to you today. That helps to understand feelings."
+     ],
+     "face": [
+      "Face",
+      "A teddy has a quiet, gentle face. When you are sad it looks as if it understands, and when you are happy it looks happy too."
+     ],
+     "heart": [
+      "Heart",
+      "Many grown-ups still keep their old teddy. Needing comfort is never babyish. And people can give the best hugs, so just ask for one!"
+     ]
+    },
+    "q": [
+     "Why does hugging a teddy help when we are sad?",
+     "soft touch calms the body",
+     "teddies know magic",
+     "teddies eat sadness for breakfast",
+     "A soft hug slows down the heart and the breath, and we feel safer."
+    ]
+   },
+   "pl": {
+    "n": "Pluszowy miś",
+    "w": "1902 · USA i Niemcy",
+    "who": "Morris Michtom i Richard Steiff",
+    "i": "Kto wysłucha wszystkich twoich sekretów i nikomu ich nie zdradzi? Pluszowy miś! Miękkie misie z ruchomymi łapkami powstały w 1902 roku, prawie jednocześnie w Ameryce i w Niemczech. Po angielsku miś to teddy, od przezwiska prezydenta Theodore'a Roosevelta.",
+    "m": [
+     [
+      "🐐",
+      "moher",
+      "Pierwsze misie miały futerko z miękkiej wełny kóz."
+     ],
+     [
+      "🪵",
+      "wiórki drzewne",
+      "Wypychano je cieniutkimi wiórkami. Dziś wypełnienie jest puszyste i można je prać."
+     ],
+     [
+      "👞",
+      "guziki od butów",
+      "Oczami pierwszych misiów były czarne guziki od butów!"
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw z miękkiego materiału wycina się kawałki i zszywa.",
+      "fur"
+     ],
+     [
+      "Potem wypełnia się brzuszek.",
+      "stuffing"
+     ],
+     [
+      "Łapki mocuje się tak, żeby się ruszały.",
+      "joints"
+     ],
+     [
+      "Miś dostaje oczy, nos i uśmiech.",
+      "face"
+     ],
+     [
+      "A potem ktoś przytula go po raz pierwszy. I już jest przyjacielem.",
+      "heart"
+     ]
+    ],
+    "p": {
+     "fur": [
+      "Miękkie futerko",
+      "Dotykanie czegoś miękkiego uspokaja: serce zwalnia, a oddech robi się cichszy."
+     ],
+     "stuffing": [
+      "Brzuszek",
+      "Z misiem można ćwiczyć spokojny oddech. Połóż się, posadź go sobie na brzuchu i patrz, jak jedzie w górę... i w dół..."
+     ],
+     "joints": [
+      "Łapki",
+      "Miś umie siedzieć i machać, więc łatwo odegrać z nim to, co się dziś wydarzyło. A to pomaga zrozumieć emocje."
+     ],
+     "face": [
+      "Pyszczek",
+      "Miś ma spokojny, łagodny pyszczek. Kiedy ci smutno, wygląda, jakby rozumiał, a kiedy się cieszysz, cieszy się razem z tobą."
+     ],
+     "heart": [
+      "Serce",
+      "Wielu dorosłych wciąż trzyma swojego starego misia. Szukanie pocieszenia nie jest dziecinne. A najlepiej przytulają ludzie, więc po prostu o to poproś!"
+     ]
+    },
+    "q": [
+     "Dlaczego przytulanie misia pomaga, kiedy nam smutno?",
+     "miękki dotyk uspokaja ciało",
+     "misie znają czary",
+     "misie jedzą smutek na śniadanie",
+     "Dzięki przytulaniu serce i oddech zwalniają, i czujemy się bezpieczniej."
+    ]
+   }
   }
  ],
  "figs": {
@@ -1584,12 +4222,100 @@
     "lindgren",
     1945
    ]
+  ],
+  "forces": [
+   [
+    "archimedes",
+    -250
+   ],
+   [
+    "galileo",
+    1610
+   ],
+   [
+    "newton",
+    1687
+   ],
+   [
+    "curie",
+    1898
+   ],
+   [
+    "einstein",
+    1905
+   ]
+  ],
+  "earth": [
+   [
+    "zhang",
+    132
+   ]
+  ],
+  "animals": [
+   [
+    "aristotle",
+    -340
+   ],
+   [
+    "darwin",
+    1859
+   ],
+   [
+    "pavlov",
+    1904
+   ],
+   [
+    "goodall",
+    1960
+   ]
+  ],
+  "tech": [
+   [
+    "khwarizmi",
+    820
+   ],
+   [
+    "lovelace",
+    1843
+   ],
+   [
+    "johnson",
+    1962
+   ]
+  ],
+  "feelings": [
+   [
+    "shakespeare",
+    1600
+   ],
+   [
+    "kahlo",
+    1940
+   ]
   ]
  },
  "newIds": [
-  "lit",
-  "papyrus",
-  "quill",
-  "braille"
+  "forces",
+  "earth",
+  "animals",
+  "tech",
+  "feelings",
+  "lever",
+  "magnet",
+  "prism",
+  "pendulum",
+  "watercycle",
+  "earthlayers",
+  "volcano",
+  "elephant",
+  "bat",
+  "whale",
+  "loom",
+  "mouse",
+  "robot",
+  "laptop",
+  "feelbrain",
+  "facefeel",
+  "teddy"
  ]
 }

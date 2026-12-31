@@ -3477,7 +3477,7 @@ function SCH(){S.school=S.school||{xp:{},done:{},parts:{},built:{},seenNew:{}};[
 let PACK={v:0,subjects:[],exhibits:[],figs:{}};
 function loadPack(){try{const p=JSON.parse(localStorage.getItem('buddySchoolPack')||'null');if(p&&p.v)PACK=p;}catch(e){}}
 loadPack();
-function allSubj(){const ids=new Set(SUBJ.map(s=>s.id));return SUBJ.concat((PACK.subjects||[]).filter(s=>!ids.has(s.id)));}
+function allSubj(){const ids=new Set(SUBJ.map(s=>s.id));const out=SUBJ.slice();(PACK.subjects||[]).filter(s=>!ids.has(s.id)).forEach(s=>{const i=s.after?out.findIndex(x=>x.id===s.after):-1;if(i<0)out.push(s);else out.splice(i+1,0,s);});return out;}
 function allExh(){const ids=new Set(EXH.map(x=>x.id));return EXH.concat((PACK.exhibits||[]).filter(x=>!ids.has(x.id)));}
 function figsFor(sub){const a=(SUBJ_FIG[sub]||[]).slice(),extra=(PACK.figs||{})[sub]||[];extra.forEach(f=>{if(!a.find(x=>x[0]===f[0]))a.push(f);});return a.filter(([id])=>FIG.find(f=>f.id===id));}
 function yearTxt(y){if(y<0)return TR(`${Math.abs(y).toLocaleString('en-GB')} BC`,`${Math.abs(y).toLocaleString('pl-PL')} p.n.e.`);return String(y);}
@@ -6751,7 +6751,7 @@ function SCH(){S.school=S.school||{xp:{},done:{},parts:{},built:{},seenNew:{}};[
 let PACK={v:0,subjects:[],exhibits:[],figs:{}};
 function loadPack(){try{const p=JSON.parse(localStorage.getItem('buddySchoolPack')||'null');if(p&&p.v)PACK=p;}catch(e){}}
 loadPack();
-function allSubj(){const ids=new Set(SUBJ.map(s=>s.id));return SUBJ.concat((PACK.subjects||[]).filter(s=>!ids.has(s.id)));}
+function allSubj(){const ids=new Set(SUBJ.map(s=>s.id));const out=SUBJ.slice();(PACK.subjects||[]).filter(s=>!ids.has(s.id)).forEach(s=>{const i=s.after?out.findIndex(x=>x.id===s.after):-1;if(i<0)out.push(s);else out.splice(i+1,0,s);});return out;}
 function allExh(){const ids=new Set(EXH.map(x=>x.id));return EXH.concat((PACK.exhibits||[]).filter(x=>!ids.has(x.id)));}
 function figsFor(sub){const a=(SUBJ_FIG[sub]||[]).slice(),extra=(PACK.figs||{})[sub]||[];extra.forEach(f=>{if(!a.find(x=>x[0]===f[0]))a.push(f);});return a.filter(([id])=>FIG.find(f=>f.id===id));}
 function yearTxt(y){if(y<0)return TR(`${Math.abs(y).toLocaleString('en-GB')} BC`,`${Math.abs(y).toLocaleString('pl-PL')} p.n.e.`);return String(y);}

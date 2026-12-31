@@ -56,13 +56,17 @@ If anything cannot be fixed, do not push a broken pack: leave `school/packs.json
 | id | emoji | en | pl | ideas |
 |---|---|---|---|---|
 | lit | 📚 | Literature | Literatura | papyrus scroll, quill pen, illuminated manuscript, typewriter, Braille book |
-| tech | 💻 | Technology | Technologia | telephone, radio, camera, computer, robot, smartphone parts |
-| earth | 🌋 | Our planet | Nasza planeta | volcano, layers of the Earth, water cycle, rainbow, glacier |
-| animals | 🐾 | Animals | Zwierzęta | how a bird flies, an elephant's trunk, a spider's web, a whale's body |
 | sport | ⚽ | Sport & movement | Sport i ruch | Olympic torch, bicycle, skis, ball, swimming |
 | build | 🏗️ | Buildings | Budowle | pyramid, arch bridge, lighthouse, windmill, igloo |
 | food | 🍞 | Food | Jedzenie | bread, chocolate from cacao, honey, cheese, rice |
+| lang | 💬 | Languages | Języki świata | hieroglyphs (Rosetta Stone), sign language, Morse code, alphabet |
+| money | 🪙 | Money | Pieniądze | first coins, piggy bank, paper money, shop scales |
+| safety | 🚦 | Safety | Bezpieczeństwo | traffic lights, bicycle helmet, reflector, lifebuoy |
 | ocean | 🐳 | Ocean | Ocean | coral reef, submarine, diving suit, lighthouse, tides |
+
+Subjects may have `after`: the id of the subject they stand next to in the school.
+
+Added 2026-12-31 and open for more exhibits: `forces` (Physics; note that `physics` is the id of Inventions), `earth`, `animals`, `tech` (Computers), `feelings`. Ideas – forces: floating boat, echo, pulley, electric circuit, mirror; earth: rainbow, glacier, earthquake, fossil; animals: bird's wing, spider's web, octopus, ant hill; tech: telephone, radio, smartphone, internet cable; feelings: worry and the breathing balloon, friendship, a feelings diary.
 
 Figure ids that exist in the app (for `figs`): imhotep, hatshepsut, ahmes, hippocrates, aristotle, archimedes, zhang, galen, hypatia, khwarizmi, ibnsina, hildegard, leonardo, copernicus, vesalius, shakespeare, galileo, harvey, leeuwenhoek, newton, mozart, galvani, lavoisier, jenner, lovelace, chopin, darwin, pasteur, vangogh, curie, pavlov, cajal, einstein, fleming, kahlo, lindgren, franklin, gagarin, johnson, goodall.
 
@@ -84,3 +88,4 @@ Figure ids that exist in the app (for `figs`): imhotep, hatshepsut, ahmes, hippo
 - 2026-11-23: pack v2 – thermometer (body), butterfly life cycle (nature), Moon lander Eagle (space).
 - 2026-12-07: pack v3 – soap (chem), hourglass (math), harp (music).
 - 2026-12-21: pack v4 – new subject Literature (lit) with papyrus scroll, quill pen, Braille book; figs: hildegard, shakespeare, lindgren.
+- 2026-12-31: pack v5 – extra big update asked for by the author: five new subjects with 17 exhibits. Physics (forces): lever, magnet, prism, pendulum; Our planet (earth): watercycle, earthlayers, volcano; Animals (animals): elephant, bat, whale; Computers (tech): loom, mouse, robot, laptop; Feelings (feelings): feelbrain, facefeel, teddy.
