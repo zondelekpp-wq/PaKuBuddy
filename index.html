@@ -1948,7 +1948,7 @@ function wireTokens(){
     bt.onpointercancel=()=>{st=null;if(ghost){ghost.remove();ghost=null;}tgt.classList.remove('hot','over');};
   });
 }
-function mkGhost(bt){const g=document.createElement('div');g.className='wghost';g.textContent=bt.querySelector('.ce').textContent;const r=bt.getBoundingClientRect();g.style.left=(r.left+40)+'px';g.style.top=(r.top+r.height/2)+'px';document.body.appendChild(g);return g;}
+function mkGhost(bt){const g=document.createElement('div');g.className='wghost';g.innerHTML=bt.querySelector('.ce').innerHTML;const r=bt.getBoundingClientRect();g.style.left=(r.left+40)+'px';g.style.top=(r.top+r.height/2)+'px';document.body.appendChild(g);return g;}
 function flyTo(bt,ghost,k){
   if(wBusy)return;wBusy=true;const tgt=$('wTarget'),g=ghost||mkGhost(bt),r=tgt.getBoundingClientRect(),ex=r.left+r.width/2,ey=r.top+r.height/2,sx=parseFloat(g.style.left),sy=parseFloat(g.style.top);
   const ok=!!W.opts[k][2];
@@ -2744,6 +2744,7 @@ const FIG=[
 const SYS_FIG={bones:'vesalius',blood:'harvey',breath:'lavoisier',muscles:'galvani',nerves:'cajal',tummy:'pavlov',coat:'darwin'};
 /* ---- cute generic portrait (not a likeness): era costume + iconic object ---- */
 function portrait(f){
+  {const u=window.PT&&PT.url&&PT.url('h_'+f.id);if(u)return `<img class="pt-por" src="${u}" alt="" draggable="false">`;}
   const [g,skin,hair,st,out,hat,ex]=f.p,d=darken(skin,0.82),hd=darken(hair,0.8);
   let s=`<svg viewBox="0 0 120 130" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="ps${f.id}" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></radialGradient></defs>`;
   if(st==='long'||st==='pony')s+=`<path d="M28 58 Q26 20 60 18 Q94 20 92 58 L94 98 Q60 108 26 98Z" fill="${hair}" stroke="${hd}" stroke-width="2"/>`;
@@ -5184,7 +5185,7 @@ function wireTokens(){
     bt.onpointercancel=()=>{st=null;if(ghost){ghost.remove();ghost=null;}tgt.classList.remove('hot','over');};
   });
 }
-function mkGhost(bt){const g=document.createElement('div');g.className='wghost';g.textContent=bt.querySelector('.ce').textContent;const r=bt.getBoundingClientRect();g.style.left=(r.left+40)+'px';g.style.top=(r.top+r.height/2)+'px';document.body.appendChild(g);return g;}
+function mkGhost(bt){const g=document.createElement('div');g.className='wghost';g.innerHTML=bt.querySelector('.ce').innerHTML;const r=bt.getBoundingClientRect();g.style.left=(r.left+40)+'px';g.style.top=(r.top+r.height/2)+'px';document.body.appendChild(g);return g;}
 function flyTo(bt,ghost,k){
   if(wBusy)return;wBusy=true;const tgt=$('wTarget'),g=ghost||mkGhost(bt),r=tgt.getBoundingClientRect(),ex=r.left+r.width/2,ey=r.top+r.height/2,sx=parseFloat(g.style.left),sy=parseFloat(g.style.top);
   const ok=!!W.opts[k][2];
@@ -5980,6 +5981,7 @@ const FIG=[
 const SYS_FIG={bones:'vesalius',blood:'harvey',breath:'lavoisier',muscles:'galvani',nerves:'cajal',tummy:'pavlov',coat:'darwin'};
 /* ---- cute generic portrait (not a likeness): era costume + iconic object ---- */
 function portrait(f){
+  {const u=window.PT&&PT.url&&PT.url('h_'+f.id);if(u)return `<img class="pt-por" src="${u}" alt="" draggable="false">`;}
   const [g,skin,hair,st,out,hat,ex]=f.p,d=darken(skin,0.82),hd=darken(hair,0.8);
   let s=`<svg viewBox="0 0 120 130" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="ps${f.id}" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></radialGradient></defs>`;
   if(st==='long'||st==='pony')s+=`<path d="M28 58 Q26 20 60 18 Q94 20 92 58 L94 98 Q60 108 26 98Z" fill="${hair}" stroke="${hd}" stroke-width="2"/>`;
