@@ -7726,7 +7726,7 @@ function A_(id){
  return A;
 }
 function tabsFor(){
-  const t=[['awards','🏅','Nagrody'],['hat','🎩','Czapki'],['glasses','👓','Okulary'],['neck','🎀','Szyja'],['top','👚','Bluzeczki'],['bottom',BOTTOMS.skirt.e,'Spódniczki'],['shoes','👟','Buty'],['hand','🎈','W łapce'],['back','🦸','Skrzydła'],['hair','💇','Włosy'],['body','🎨','Kolor']];
+  const t=[['awards','🏅','Nagrody'],['hat','🎩','Czapki'],['glasses','👓','Okulary'],['neck','🎀','Szyja'],['top','👚','Bluzeczki'],['bottom',BOTTOMS.skirt.e,'Spódniczki'],['shoes','👟','Buty'],['hand','🎈',S.creature==='fish'?'W płetwie':'W łapce'],['back','🦸','Skrzydła'],['hair','💇','Włosy'],['body','🎨','Kolor']];
   return t.filter(([k])=>!(k==='hair'&&S.creature!=='human')&&!((k==='top'||k==='bottom'||k==='shoes')&&S.creature==='fish'));
 }
 function tabSay(){
