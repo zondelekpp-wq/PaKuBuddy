@@ -35,3 +35,7 @@ To publish new content, add it to `school/packs.json` and **raise `v` by one**:
 ```
 
 Pictures are 300×240 SVG; every `<g data-p="…">` is a part children can zoom into. Animation classes: `a-spin a-bob a-wig a-float a-tw a-flick a-pulse a-glow a-sway a-swing a-vib a-key a-slide a-wave a-swirl a-draw`.
+
+
+## Music
+The songs (`m-*.mp3`) are our own orchestral arrangements of traditional and public-domain melodies, rendered with the MuseScore General SoundFont (MIT licence, S. Christian Collins and contributors).

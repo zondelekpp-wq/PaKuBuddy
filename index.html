@@ -1324,6 +1324,7 @@ document.querySelectorAll('[data-act="slow"]').forEach(x=>x.classList.add('off')
 
 let ptWait=0;
 $('go').onclick=()=>{
+  stopSong();
   if(window.PT&&!PT.ok&&!ptWait){ptWait=1;const go=()=>$('go').onclick();Promise.race([PT.ready,new Promise(r=>setTimeout(r,4000))]).then(go);return;}
   if(S.creature&&S.name&&!S.gender){tmpC=S.creature;openGender(true);return;}
   if(S.creature&&S.name){openBuild(true);return;}
@@ -1334,7 +1335,7 @@ function drawStart(){
   const box=$('stcast');if(!box||!(window.PT&&PT.ok))return;const wide=$('start').clientWidth>=$('start').clientHeight;
   const P=wide?{human:[37,88,15.5],bunny:[50,91,15],dog:[63.5,88,15.5],chick:[27,93,12],bee:[34.5,57,8.500],fish:[80.5,104,12.5]}:{human:[33,83.500,30],dog:[62,82.500,29],bunny:[47,90,28],chick:[25,93,22],bee:[41,64,15],fish:[80,101,23]};
   box.innerHTML=Object.entries(P).map(([c,p],i)=>{const me=S.creature===c&&S.name,o=me?OPT():{look:c==='human'?defLook('girl'):{},gender:c==='human'?'girl':''};return `<div class="stc s-${c}" data-c="${c}" style="left:${p[0]}%;top:${p[1]}%;width:${p[2]}%;z-index:${Math.round(p[1])};animation-delay:${i*.12}s"><i>${render(c,ALL,o)}</i></div>`;}).join('');
-  box.querySelectorAll('.stc').forEach(e=>e.onclick=()=>{e.classList.remove('hop');void e.offsetWidth;e.classList.add('hop');});
+  box.querySelectorAll('.stc').forEach(e=>e.onclick=()=>{e.classList.remove('hop');void e.offsetWidth;e.classList.add('hop');if(!muted&&!playing){const me=playing={id:0,s:null};const h=playM('fan_start',.8,false,()=>{if(playing===me)playing=null;});if(h)h.p.catch(()=>{if(playing===me)playing=null;});else playing=null;}});
 }
 if(window.PT&&PT.ready)PT.ready.then(()=>{if($('start').classList.contains('on'))drawStart();});
 {let sw=null;addEventListener('resize',()=>{clearTimeout(sw);sw=setTimeout(()=>{if($('start').classList.contains('on'))drawStart();},250);});}
@@ -2036,7 +2037,7 @@ function choose(k){
 }
 $('nextQ').onclick=nextScene;
 function endDay(){
-  S.day=(S.day||0)+1;if(W.pend)S.jobSeen[W.pend[0]]=W.pend[1];jobDayDone();save();
+  fanfare();S.day=(S.day||0)+1;if(W.pend)S.jobSeen[W.pend[0]]=W.pend[1];jobDayDone();save();
   $('qcard').innerHTML=`<span class="qn">All done!</span>🎉 Work is finished!`;$('choices').innerHTML='';
   $('goHome').classList.remove('hidden');sparkle3();setTimeout(sparkle3,500);
   const P_=P();
@@ -2230,7 +2231,24 @@ function harmonise(notes,key,win,total){
   }
   return res;
 }
+/* the songs are recorded by a whole orchestra (m-*.mp3); without the file the little music box plays instead */
+const MFILE=['twinkle','lullaby','ode','jacques','mary','row','macdonald'],MBUF={};
+function loadM(k){return MBUF[k]||(MBUF[k]=fetch('m-'+k+'.mp3').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer();}).catch(e=>{delete MBUF[k];throw e;}));}
+function playM(k,vol,loop,done){
+  if(!ensureAC())return null;const ac=AC,h={src:null};
+  h.p=loadM(k).then(b=>new Promise((ok,no)=>{const q=ac.decodeAudioData(b.slice(0),ok,no);if(q&&q.catch)q.catch(no);})).then(buf=>{
+    if(AC!==ac||h.off)return;const sr=ac.createBufferSource(),g=ac.createGain();sr.buffer=buf;sr.loop=!!loop;g.gain.value=vol;sr.connect(g);g.connect(ac.destination);sr.onended=()=>{if(!h.off&&AC===ac&&done)done();};sr.start();h.src=sr;h.g=g;});
+  h.stop=()=>{h.off=true;try{h.src&&h.src.stop();}catch(e){}};return h;}
+/* a short orchestral fanfare for big moments, softly under the voice */
+let FAN=null;
+function fanfare(vol=.3){if(muted||playing)return;if(FAN)FAN.stop();FAN=playM('fan_win',vol);if(FAN)FAN.p.catch(()=>{});}
 function playSong(s,opts={}){
+  const k=s.id||MFILE[SONGS.indexOf(s)];if(!k||opts.synth||typeof fetch!=='function'||location.protocol==='file:'&&!window.__mtest)return playSynth(s,opts);
+  stopSong();if(!ensureAC())return;const me=playing={id:0,s};if(!opts.quiet)danceOn();
+  const h=playM(k,opts.quiet?.5:.95,opts.loop,()=>{if(playing!==me)return;playing=null;danceOff();if(opts.then)opts.then();});
+  h.p.catch(()=>{if(playing===me)playSynth(s,opts);});
+}
+function playSynth(s,opts={}){
   stopSong();if(!ensureAC())return;
   const beat=60/s.bpm,t0=AC.currentTime+0.2,key=s.key||0,win=s.win||2;let b=0;const notes=[];
   for(const tk of s.n.split(/\s+/)){const [nm,d]=tk.split(':');const dd=d?+d:1;notes.push({nm,s:b,d:dd,pc:PC[nm[0]]+(nm[1]==='#'?1:0)});b+=dd;}
@@ -3683,7 +3701,7 @@ function praise(word,host){
   try{d.animate([{transform:'translate(-50%,-50%) scale(.3) rotate(-12deg)',opacity:0},{transform:'translate(-50%,-50%) scale(1.15) rotate(4deg)',opacity:1,offset:.25},{transform:'translate(-50%,-50%) scale(1)',opacity:1,offset:.7},{transform:'translate(-50%,-80%) scale(.9)',opacity:0}],{duration:1500,easing:'ease-out',fill:'forwards'});}catch(e){}
   setTimeout(()=>d.remove(),1600);return w;
 }
-function gEnd(kind,score,stars,msg){
+function gEnd(kind,score,stars,msg){if(stars>=2)fanfare(.35);
   gStop();S.games=S.games||{};const best=S.games[kind]||0;const isBest=score>best;if(isBest)S.games[kind]=score;
   bump('fun',kind==='teeth'?10:35);if(kind!=='teeth'){bump('energy',-8);bump('food',-4);}
   careDone();gain(5+stars*3);stat('games');save();
@@ -4580,6 +4598,7 @@ document.querySelectorAll('[data-act="slow"]').forEach(x=>x.classList.add('off')
 
 let ptWait=0;
 $('go').onclick=()=>{
+  stopSong();
   if(window.PT&&!PT.ok&&!ptWait){ptWait=1;const go=()=>$('go').onclick();Promise.race([PT.ready,new Promise(r=>setTimeout(r,4000))]).then(go);return;}
   if(S.creature&&S.name&&!S.gender){tmpC=S.creature;openGender(true);return;}
   if(S.creature&&S.name){openBuild(true);return;}
@@ -4590,7 +4609,7 @@ function drawStart(){
   const box=$('stcast');if(!box||!(window.PT&&PT.ok))return;const wide=$('start').clientWidth>=$('start').clientHeight;
   const P=wide?{human:[37,88,15.5],bunny:[50,91,15],dog:[63.5,88,15.5],chick:[27,93,12],bee:[34.5,57,8.500],fish:[80.5,104,12.5]}:{human:[33,83.500,30],dog:[62,82.500,29],bunny:[47,90,28],chick:[25,93,22],bee:[41,64,15],fish:[80,101,23]};
   box.innerHTML=Object.entries(P).map(([c,p],i)=>{const me=S.creature===c&&S.name,o=me?OPT():{look:c==='human'?defLook('girl'):{},gender:c==='human'?'girl':''};return `<div class="stc s-${c}" data-c="${c}" style="left:${p[0]}%;top:${p[1]}%;width:${p[2]}%;z-index:${Math.round(p[1])};animation-delay:${i*.12}s"><i>${render(c,ALL,o)}</i></div>`;}).join('');
-  box.querySelectorAll('.stc').forEach(e=>e.onclick=()=>{e.classList.remove('hop');void e.offsetWidth;e.classList.add('hop');});
+  box.querySelectorAll('.stc').forEach(e=>e.onclick=()=>{e.classList.remove('hop');void e.offsetWidth;e.classList.add('hop');if(!muted&&!playing){const me=playing={id:0,s:null};const h=playM('fan_start',.8,false,()=>{if(playing===me)playing=null;});if(h)h.p.catch(()=>{if(playing===me)playing=null;});else playing=null;}});
 }
 if(window.PT&&PT.ready)PT.ready.then(()=>{if($('start').classList.contains('on'))drawStart();});
 {let sw=null;addEventListener('resize',()=>{clearTimeout(sw);sw=setTimeout(()=>{if($('start').classList.contains('on'))drawStart();},250);});}
@@ -5292,7 +5311,7 @@ function choose(k){
 }
 $('nextQ').onclick=nextScene;
 function endDay(){
-  S.day=(S.day||0)+1;if(W.pend)S.jobSeen[W.pend[0]]=W.pend[1];jobDayDone();save();
+  fanfare();S.day=(S.day||0)+1;if(W.pend)S.jobSeen[W.pend[0]]=W.pend[1];jobDayDone();save();
   $('qcard').innerHTML=`<span class="qn">Gotowe!</span>🎉 Koniec pracy!`;$('choices').innerHTML='';
   $('goHome').classList.remove('hidden');sparkle3();setTimeout(sparkle3,500);
   const P_=P();
@@ -5486,7 +5505,24 @@ function harmonise(notes,key,win,total){
   }
   return res;
 }
+/* the songs are recorded by a whole orchestra (m-*.mp3); without the file the little music box plays instead */
+const MFILE=['twinkle','lullaby','ode','jacques','mary','row','macdonald'],MBUF={};
+function loadM(k){return MBUF[k]||(MBUF[k]=fetch('m-'+k+'.mp3').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer();}).catch(e=>{delete MBUF[k];throw e;}));}
+function playM(k,vol,loop,done){
+  if(!ensureAC())return null;const ac=AC,h={src:null};
+  h.p=loadM(k).then(b=>new Promise((ok,no)=>{const q=ac.decodeAudioData(b.slice(0),ok,no);if(q&&q.catch)q.catch(no);})).then(buf=>{
+    if(AC!==ac||h.off)return;const sr=ac.createBufferSource(),g=ac.createGain();sr.buffer=buf;sr.loop=!!loop;g.gain.value=vol;sr.connect(g);g.connect(ac.destination);sr.onended=()=>{if(!h.off&&AC===ac&&done)done();};sr.start();h.src=sr;h.g=g;});
+  h.stop=()=>{h.off=true;try{h.src&&h.src.stop();}catch(e){}};return h;}
+/* a short orchestral fanfare for big moments, softly under the voice */
+let FAN=null;
+function fanfare(vol=.3){if(muted||playing)return;if(FAN)FAN.stop();FAN=playM('fan_win',vol);if(FAN)FAN.p.catch(()=>{});}
 function playSong(s,opts={}){
+  const k=s.id||MFILE[SONGS.indexOf(s)];if(!k||opts.synth||typeof fetch!=='function'||location.protocol==='file:'&&!window.__mtest)return playSynth(s,opts);
+  stopSong();if(!ensureAC())return;const me=playing={id:0,s};if(!opts.quiet)danceOn();
+  const h=playM(k,opts.quiet?.5:.95,opts.loop,()=>{if(playing!==me)return;playing=null;danceOff();if(opts.then)opts.then();});
+  h.p.catch(()=>{if(playing===me)playSynth(s,opts);});
+}
+function playSynth(s,opts={}){
   stopSong();if(!ensureAC())return;
   const beat=60/s.bpm,t0=AC.currentTime+0.2,key=s.key||0,win=s.win||2;let b=0;const notes=[];
   for(const tk of s.n.split(/\s+/)){const [nm,d]=tk.split(':');const dd=d?+d:1;notes.push({nm,s:b,d:dd,pc:PC[nm[0]]+(nm[1]==='#'?1:0)});b+=dd;}
@@ -6939,7 +6975,7 @@ function praise(word,host){
   try{d.animate([{transform:'translate(-50%,-50%) scale(.3) rotate(-12deg)',opacity:0},{transform:'translate(-50%,-50%) scale(1.15) rotate(4deg)',opacity:1,offset:.25},{transform:'translate(-50%,-50%) scale(1)',opacity:1,offset:.7},{transform:'translate(-50%,-80%) scale(.9)',opacity:0}],{duration:1500,easing:'ease-out',fill:'forwards'});}catch(e){}
   setTimeout(()=>d.remove(),1600);return w;
 }
-function gEnd(kind,score,stars,msg){
+function gEnd(kind,score,stars,msg){if(stars>=2)fanfare(.35);
   gStop();S.games=S.games||{};const best=S.games[kind]||0;const isBest=score>best;if(isBest)S.games[kind]=score;
   bump('fun',kind==='teeth'?10:35);if(kind!=='teeth'){bump('energy',-8);bump('food',-4);}
   careDone();gain(5+stars*3);stat('games');save();
