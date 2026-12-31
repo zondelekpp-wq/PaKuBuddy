@@ -3636,7 +3636,7 @@ function openTeeth(){
   if(dog&&GP&&PT.url('bg_bathroom'))st.style.background=`url('${PT.url('bg_bathroom')}') center/cover`;
   let svg=`<svg viewBox="${dog?(innerWidth<700?'2 -78 396 398':'-46 -88 492 406'):innerWidth<700?'14 10 372 290':'0 -6 400 312'}" preserveAspectRatio="xMidYMid meet" style="overflow:visible"><defs>
    <radialGradient id="mouthG" cx="50%" cy="52%" r="62%"><stop offset="0" stop-color="#3B0D18"/><stop offset=".55" stop-color="#6E1F30"/><stop offset="1" stop-color="#A23C50"/></radialGradient>
-   <linearGradient id="gumU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9566A"/><stop offset="1" stop-color="#F29AA4"/></linearGradient><linearGradient id="gumL" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C9566A"/><stop offset="1" stop-color="#F29AA4"/></linearGradient>
+   <linearGradient id="gumU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9566A"/><stop offset="1" stop-color="#F29AA4"/></linearGradient><linearGradient id="gumL" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${dog?'#A34C61':'#C9566A'}"/><stop offset="1" stop-color="${dog?'#DB7F8E':'#F29AA4'}"/></linearGradient>
    <linearGradient id="tthU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0E0C4"/><stop offset=".3" stop-color="#FFFBF2"/><stop offset=".8" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3EAF2"/></linearGradient>
    <linearGradient id="tthS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A5A55" stop-opacity=".34"/><stop offset=".22" stop-color="#8A5A55" stop-opacity="0"/><stop offset=".78" stop-color="#8A5A55" stop-opacity="0"/><stop offset="1" stop-color="#8A5A55" stop-opacity=".34"/></linearGradient>
    <linearGradient id="lipU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${dog?'#5B3A30':'#EE9C9F'}"/><stop offset=".12" stop-color="${dog?'#4A2E27':'#DF7F88'}"/><stop offset=".5" stop-color="${dog?'#4A2E27':'#E48A92'}"/><stop offset=".9" stop-color="${dog?'#6B463A':'#F2A6AA'}"/><stop offset="1" stop-color="${dog?'#4A2E27':'#DD808A'}"/></linearGradient>
@@ -3656,8 +3656,8 @@ function openTeeth(){
   svg+=`<path d="${HOLE}" fill="url(#mouthG)"/><g clip-path="url(#mHole)"><path d="M192 118Q190 138 196 146Q200 152 204 146Q210 138 208 118Z" fill="#C9566A"/><path d="M110 150Q130 104 200 116Q270 104 290 150" fill="none" stroke="#8C2F42" stroke-width="10" opacity=".55"/>`;
   svg+=`<g id="tongue"><path d="${dog?'M96 276C84 206 124 172 166 172Q188 172 200 180Q212 172 234 172C276 172 316 206 304 276Z':'M92 262C78 196 118 156 166 158Q190 159 200 166Q210 159 234 158C282 156 322 196 308 262Z'}" fill="url(#tngG)" stroke="#B84A60" stroke-width="2"/><path d="M200 ${dog?188:172}Q196 206 200 256" stroke="#B84A60" stroke-width="3.5" stroke-linecap="round" fill="none" opacity=".7"/><g fill="#FFD0D4" opacity=".7">${[[150,182],[168,176],[134,198],[232,177],[250,184],[266,199],[180,190],[222,192]].map(q=>`<circle cx="${q[0]}" cy="${q[1]}" r="1.8"/>`).join('')}</g>${dog?'':`<g class="pl"><path d="M140 190q14 -16 32 -8q8 10 -6 16q-20 6 -26 -8ZM222 182q18 -10 34 4q4 12 -12 12q-18 0 -22 -16Z" fill="#EDE3A6" opacity=".85"/><g class="germ">${germ(200,184,12,0)}</g></g>`}</g>`;
   // zabki rosna z dziasel, po luku
-  const UP=dog?[[31,31],[29,30],[30,40],[31,28]]:[[40,50],[34,44],[34,45],[31,37]],LO=dog?[[25,25],[25,25],[28,35],[30,26]]:[[29,37],[31,37],[33,39],[31,33]];
-  const gumY=(d,top)=>dog?(top?123+24*Math.min(1,Math.pow(d/42,.8))-Math.max(0,d-60)*.13:259-Math.pow(d/112,2)*52):top?88+Math.pow(d/134,2)*40:230-Math.pow(d/126,2)*42;
+  const UP=dog?[[31,31],[29,30],[30,40],[31,28]]:[[40,50],[34,44],[34,45],[31,37]],LO=dog?[[26,33],[26,33],[29,42],[31,32]]:[[29,37],[31,37],[33,39],[31,33]];
+  const gumY=(d,top)=>dog?(top?123+24*Math.min(1,Math.pow(d/42,.8))-Math.max(0,d-60)*.13:269-Math.pow(d/112,2)*54):top?88+Math.pow(d/134,2)*40:230-Math.pow(d/126,2)*42;
   const rowT={true:'',false:''},gum={true:[],false:[]};
   [true,false].forEach(top=>{const Z=top?UP:LO,list=[];
     [-1,1].forEach(sd=>{let c=0;Z.forEach(([w,h],k)=>{const d=c+w/2;c+=w-.5;list.push({sd,k,d,w,h});});});
@@ -3680,10 +3680,11 @@ function openTeeth(){
   svg=svg.replace('</defs>','<linearGradient id="tthD" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F0E0C4"/><stop offset=".3" stop-color="#FFFBF2"/><stop offset=".8" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3EAF2"/></linearGradient></defs>');
   // dziasla z zabkowanym brzegiem: brodawki wchodza miedzy zeby
   const gumPath=top=>{const g=gum[top],f=top?1:-1,a=g[0],z=g[g.length-1];let d=`M${top?28:30} ${top?152:140}L${a[0]-a[2]/2-10} ${a[1]+f*13}`;
-    g.forEach((t,i)=>{const l=t[0]-t[2]/2,r=t[0]+t[2]/2,n=g[i+1],yl=i?(g[i-1][1]+t[1])/2:t[1]+f*4,yr=n?(n[1]+t[1])/2:t[1]+f*4;d+=`L${l.toFixed(1)} ${(yl+f*9).toFixed(1)}Q${t[0].toFixed(1)} ${(t[1]-f*15).toFixed(1)} ${r.toFixed(1)} ${(yr+f*9).toFixed(1)}`;});
+    g.forEach((t,i)=>{const l=t[0]-t[2]/2,r=t[0]+t[2]/2,n=g[i+1],yl=i?(g[i-1][1]+t[1])/2:t[1]+f*4,yr=n?(n[1]+t[1])/2:t[1]+f*4;d+=`L${l.toFixed(1)} ${(yl+f*(top?9:12)).toFixed(1)}Q${t[0].toFixed(1)} ${(t[1]-f*(top?13:1)).toFixed(1)} ${r.toFixed(1)} ${(yr+f*(top?9:12)).toFixed(1)}`;});
     return d+`L${z[0]+z[2]/2+10} ${z[1]+f*13}L${top?372:370} ${top?152:140}V${top?20:290}H${top?28:30}Z`;};
-  const gums=top=>`<path d="${gumPath(top)}" fill="url(#gum${top?'U':'L'})" stroke="#C25468" stroke-width="1.4" stroke-linejoin="round" pointer-events="none"/><g stroke="#FFD9DC" stroke-width="3" stroke-linecap="round" opacity=".6" fill="none">${gum[top].map(t=>`<path d="M${t[0]-t[2]*.2} ${t[1]+(top?-17:17)}q${t[2]*.2} ${top?-4:4} ${t[2]*.4} 0"/>`).join('')}</g>`;
-  svg+=rowT[true]+gums(true)+rowT[false]+gums(false);
+  const gums=top=>`<path d="${gumPath(top)}" fill="url(#gum${top?'U':'L'})" stroke="${dog&&!top?'#7A2C40':'#C25468'}" stroke-width="${dog&&!top?2:1.4}" stroke-linejoin="round" pointer-events="none"/><g pointer-events="none" stroke="${dog&&!top?'#F0A9B4':'#FFD9DC'}" stroke-width="3" stroke-linecap="round" opacity=".6" fill="none">${gum[top].map(t=>`<path d="M${t[0]-t[2]*.2} ${t[1]+(top?-17:17)}q${t[2]*.2} ${top?-4:4} ${t[2]*.4} 0"/>`).join('')}</g>`;
+  const under=`<path d="M${gum[false].map(t=>`${t[0].toFixed(1)} ${(t[1]-6).toFixed(1)}`).join('L')}" fill="none" stroke="#5A1526" stroke-opacity=".3" stroke-width="46" stroke-linejoin="round" stroke-linecap="round" pointer-events="none" style="filter:blur(5px)"/>`;
+  svg+=rowT[true]+gums(true)+under+rowT[false]+gums(false);
   svg+=`<rect x="40" y="${dog?96:48}" width="320" height="${dog?62:42}" fill="url(#shU)" pointer-events="none"/><rect x="44" y="40" width="312" height="230" fill="url(#shS)" pointer-events="none"/></g>`;
   // usta
   const lipOut='M29 142C62 76 134 34 174 36Q191 37 200 44Q209 37 226 36C266 34 338 76 371 142C350 234 282 283 200 283C118 283 50 234 29 142Z';
@@ -6833,7 +6834,7 @@ function openTeeth(){
   if(dog&&GP&&PT.url('bg_bathroom'))st.style.background=`url('${PT.url('bg_bathroom')}') center/cover`;
   let svg=`<svg viewBox="${dog?(innerWidth<700?'2 -78 396 398':'-46 -88 492 406'):innerWidth<700?'14 10 372 290':'0 -6 400 312'}" preserveAspectRatio="xMidYMid meet" style="overflow:visible"><defs>
    <radialGradient id="mouthG" cx="50%" cy="52%" r="62%"><stop offset="0" stop-color="#3B0D18"/><stop offset=".55" stop-color="#6E1F30"/><stop offset="1" stop-color="#A23C50"/></radialGradient>
-   <linearGradient id="gumU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9566A"/><stop offset="1" stop-color="#F29AA4"/></linearGradient><linearGradient id="gumL" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C9566A"/><stop offset="1" stop-color="#F29AA4"/></linearGradient>
+   <linearGradient id="gumU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9566A"/><stop offset="1" stop-color="#F29AA4"/></linearGradient><linearGradient id="gumL" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${dog?'#A34C61':'#C9566A'}"/><stop offset="1" stop-color="${dog?'#DB7F8E':'#F29AA4'}"/></linearGradient>
    <linearGradient id="tthU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0E0C4"/><stop offset=".3" stop-color="#FFFBF2"/><stop offset=".8" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3EAF2"/></linearGradient>
    <linearGradient id="tthS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A5A55" stop-opacity=".34"/><stop offset=".22" stop-color="#8A5A55" stop-opacity="0"/><stop offset=".78" stop-color="#8A5A55" stop-opacity="0"/><stop offset="1" stop-color="#8A5A55" stop-opacity=".34"/></linearGradient>
    <linearGradient id="lipU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${dog?'#5B3A30':'#EE9C9F'}"/><stop offset=".12" stop-color="${dog?'#4A2E27':'#DF7F88'}"/><stop offset=".5" stop-color="${dog?'#4A2E27':'#E48A92'}"/><stop offset=".9" stop-color="${dog?'#6B463A':'#F2A6AA'}"/><stop offset="1" stop-color="${dog?'#4A2E27':'#DD808A'}"/></linearGradient>
@@ -6853,8 +6854,8 @@ function openTeeth(){
   svg+=`<path d="${HOLE}" fill="url(#mouthG)"/><g clip-path="url(#mHole)"><path d="M192 118Q190 138 196 146Q200 152 204 146Q210 138 208 118Z" fill="#C9566A"/><path d="M110 150Q130 104 200 116Q270 104 290 150" fill="none" stroke="#8C2F42" stroke-width="10" opacity=".55"/>`;
   svg+=`<g id="tongue"><path d="${dog?'M96 276C84 206 124 172 166 172Q188 172 200 180Q212 172 234 172C276 172 316 206 304 276Z':'M92 262C78 196 118 156 166 158Q190 159 200 166Q210 159 234 158C282 156 322 196 308 262Z'}" fill="url(#tngG)" stroke="#B84A60" stroke-width="2"/><path d="M200 ${dog?188:172}Q196 206 200 256" stroke="#B84A60" stroke-width="3.5" stroke-linecap="round" fill="none" opacity=".7"/><g fill="#FFD0D4" opacity=".7">${[[150,182],[168,176],[134,198],[232,177],[250,184],[266,199],[180,190],[222,192]].map(q=>`<circle cx="${q[0]}" cy="${q[1]}" r="1.8"/>`).join('')}</g>${dog?'':`<g class="pl"><path d="M140 190q14 -16 32 -8q8 10 -6 16q-20 6 -26 -8ZM222 182q18 -10 34 4q4 12 -12 12q-18 0 -22 -16Z" fill="#EDE3A6" opacity=".85"/><g class="germ">${germ(200,184,12,0)}</g></g>`}</g>`;
   // zabki rosna z dziasel, po luku
-  const UP=dog?[[31,31],[29,30],[30,40],[31,28]]:[[40,50],[34,44],[34,45],[31,37]],LO=dog?[[25,25],[25,25],[28,35],[30,26]]:[[29,37],[31,37],[33,39],[31,33]];
-  const gumY=(d,top)=>dog?(top?123+24*Math.min(1,Math.pow(d/42,.8))-Math.max(0,d-60)*.13:259-Math.pow(d/112,2)*52):top?88+Math.pow(d/134,2)*40:230-Math.pow(d/126,2)*42;
+  const UP=dog?[[31,31],[29,30],[30,40],[31,28]]:[[40,50],[34,44],[34,45],[31,37]],LO=dog?[[26,33],[26,33],[29,42],[31,32]]:[[29,37],[31,37],[33,39],[31,33]];
+  const gumY=(d,top)=>dog?(top?123+24*Math.min(1,Math.pow(d/42,.8))-Math.max(0,d-60)*.13:269-Math.pow(d/112,2)*54):top?88+Math.pow(d/134,2)*40:230-Math.pow(d/126,2)*42;
   const rowT={true:'',false:''},gum={true:[],false:[]};
   [true,false].forEach(top=>{const Z=top?UP:LO,list=[];
     [-1,1].forEach(sd=>{let c=0;Z.forEach(([w,h],k)=>{const d=c+w/2;c+=w-.5;list.push({sd,k,d,w,h});});});
@@ -6877,10 +6878,11 @@ function openTeeth(){
   svg=svg.replace('</defs>','<linearGradient id="tthD" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F0E0C4"/><stop offset=".3" stop-color="#FFFBF2"/><stop offset=".8" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3EAF2"/></linearGradient></defs>');
   // dziasla z zabkowanym brzegiem: brodawki wchodza miedzy zeby
   const gumPath=top=>{const g=gum[top],f=top?1:-1,a=g[0],z=g[g.length-1];let d=`M${top?28:30} ${top?152:140}L${a[0]-a[2]/2-10} ${a[1]+f*13}`;
-    g.forEach((t,i)=>{const l=t[0]-t[2]/2,r=t[0]+t[2]/2,n=g[i+1],yl=i?(g[i-1][1]+t[1])/2:t[1]+f*4,yr=n?(n[1]+t[1])/2:t[1]+f*4;d+=`L${l.toFixed(1)} ${(yl+f*9).toFixed(1)}Q${t[0].toFixed(1)} ${(t[1]-f*15).toFixed(1)} ${r.toFixed(1)} ${(yr+f*9).toFixed(1)}`;});
+    g.forEach((t,i)=>{const l=t[0]-t[2]/2,r=t[0]+t[2]/2,n=g[i+1],yl=i?(g[i-1][1]+t[1])/2:t[1]+f*4,yr=n?(n[1]+t[1])/2:t[1]+f*4;d+=`L${l.toFixed(1)} ${(yl+f*(top?9:12)).toFixed(1)}Q${t[0].toFixed(1)} ${(t[1]-f*(top?13:1)).toFixed(1)} ${r.toFixed(1)} ${(yr+f*(top?9:12)).toFixed(1)}`;});
     return d+`L${z[0]+z[2]/2+10} ${z[1]+f*13}L${top?372:370} ${top?152:140}V${top?20:290}H${top?28:30}Z`;};
-  const gums=top=>`<path d="${gumPath(top)}" fill="url(#gum${top?'U':'L'})" stroke="#C25468" stroke-width="1.4" stroke-linejoin="round" pointer-events="none"/><g stroke="#FFD9DC" stroke-width="3" stroke-linecap="round" opacity=".6" fill="none">${gum[top].map(t=>`<path d="M${t[0]-t[2]*.2} ${t[1]+(top?-17:17)}q${t[2]*.2} ${top?-4:4} ${t[2]*.4} 0"/>`).join('')}</g>`;
-  svg+=rowT[true]+gums(true)+rowT[false]+gums(false);
+  const gums=top=>`<path d="${gumPath(top)}" fill="url(#gum${top?'U':'L'})" stroke="${dog&&!top?'#7A2C40':'#C25468'}" stroke-width="${dog&&!top?2:1.4}" stroke-linejoin="round" pointer-events="none"/><g pointer-events="none" stroke="${dog&&!top?'#F0A9B4':'#FFD9DC'}" stroke-width="3" stroke-linecap="round" opacity=".6" fill="none">${gum[top].map(t=>`<path d="M${t[0]-t[2]*.2} ${t[1]+(top?-17:17)}q${t[2]*.2} ${top?-4:4} ${t[2]*.4} 0"/>`).join('')}</g>`;
+  const under=`<path d="M${gum[false].map(t=>`${t[0].toFixed(1)} ${(t[1]-6).toFixed(1)}`).join('L')}" fill="none" stroke="#5A1526" stroke-opacity=".3" stroke-width="46" stroke-linejoin="round" stroke-linecap="round" pointer-events="none" style="filter:blur(5px)"/>`;
+  svg+=rowT[true]+gums(true)+under+rowT[false]+gums(false);
   svg+=`<rect x="40" y="${dog?96:48}" width="320" height="${dog?62:42}" fill="url(#shU)" pointer-events="none"/><rect x="44" y="40" width="312" height="230" fill="url(#shS)" pointer-events="none"/></g>`;
   // usta
   const lipOut='M29 142C62 76 134 34 174 36Q191 37 200 44Q209 37 226 36C266 34 338 76 371 142C350 234 282 283 200 283C118 283 50 234 29 142Z';
