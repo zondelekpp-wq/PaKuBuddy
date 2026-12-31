@@ -1336,7 +1336,7 @@ function drawAv(pop){$('av').innerHTML=render(S.creature,S.built,OPT({pop,xray})
 function drawSys(){
   const n=nextSys();
   $('systems').innerHTML=SYS.map(k=>{const f=info(S.creature,k);
-    return `<button class="sys ${S.built[k]?'done':''} ${k===n?'next':''} ${k===cur?'cur':''}" data-k="${k}"><span class="ic">${f.ic||TX[k]&&TX[k].ic}</span>${f.t}</button>`}).join('');
+    return `<button class="sys ${S.built[k]?'done':''} ${k===n?'next':''} ${k===cur?'cur':''}" data-k="${k}"><span class="ic">${window.PT&&PT.sys?PT.sys(k,S.creature,f.ic||TX[k]&&TX[k].ic):f.ic||TX[k]&&TX[k].ic}</span>${f.t}</button>`}).join('');
   $('systems').querySelectorAll('.sys').forEach(b=>b.onclick=()=>tapSys(b.dataset.k));
   $('learn').classList.toggle('dim',!cur);
   $('xray').style.display=S.built.coat?'block':'none';
@@ -4519,7 +4519,7 @@ function drawAv(pop){$('av').innerHTML=render(S.creature,S.built,OPT({pop,xray})
 function drawSys(){
   const n=nextSys();
   $('systems').innerHTML=SYS.map(k=>{const f=info(S.creature,k);
-    return `<button class="sys ${S.built[k]?'done':''} ${k===n?'next':''} ${k===cur?'cur':''}" data-k="${k}"><span class="ic">${f.ic||TX[k]&&TX[k].ic}</span>${f.t}</button>`}).join('');
+    return `<button class="sys ${S.built[k]?'done':''} ${k===n?'next':''} ${k===cur?'cur':''}" data-k="${k}"><span class="ic">${window.PT&&PT.sys?PT.sys(k,S.creature,f.ic||TX[k]&&TX[k].ic):f.ic||TX[k]&&TX[k].ic}</span>${f.t}</button>`}).join('');
   $('systems').querySelectorAll('.sys').forEach(b=>b.onclick=()=>tapSys(b.dataset.k));
   $('learn').classList.toggle('dim',!cur);
   $('xray').style.display=S.built.coat?'block':'none';
