@@ -89,3 +89,4 @@ Figure ids that exist in the app (for `figs`): imhotep, hatshepsut, ahmes, hippo
 - 2026-12-21: pack v4 – new subject Literature (lit) with papyrus scroll, quill pen, Braille book; figs: hildegard, shakespeare, lindgren.
 - 2026-12-31: pack v5 – extra big update asked for by the author: five new subjects with 17 exhibits. Physics (forces): lever, magnet, prism, pendulum; Our planet (earth): watercycle, earthlayers, volcano; Animals (animals): elephant, bat, whale; Computers (tech): loom, mouse, robot, laptop; Feelings (feelings): feelbrain, facefeel, teddy.
 - 2026-12-31: pack v6 – asked for by the author: new subject Economics (econ) with coin, banknote, piggybank, market, card.
+- 2027-01-01: painted pictures added for all 32 pack exhibits and 7 classrooms. Painted backgrounds for the future rooms `sport` and `ocean` are already in `art.js` (bg_ssport, bg_socean). New exhibits show their SVG until a painted picture (ex_id) is added.
