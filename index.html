@@ -1411,7 +1411,7 @@ function finale(fresh){
   say(`Hooray! ${S.name} is all built! All the systems work together, like a team. The brain is the boss, the heart pumps, the ${S.creature==='fish'?'gills breathe':S.creature==='bee'?'breathing tubes bring in air':'lungs breathe'}, and the tummy makes energy. Now ${S.name} needs some clothes! Tap the yellow dress-up button. Or choose a job!`);
 }
 function openBuild(returning){
-  show('build');cur=null;level=0;xray=false;$('xray').classList.remove('on');
+  if(window.PT&&PT.bg)PT.bg($('avp'),'room','anatomy');show('build');cur=null;level=0;xray=false;$('xray').classList.remove('on');
   $('avName').textContent=S.name;drawAv(null);drawSys();
   const n=nextSys();
   if(!returning) say(`Hello, ${S.name}! Right now, ${S.name} is just a little ghost outline. Bodies are made of parts that work together, called systems. Let's start with the ${info(S.creature,n).t.toLowerCase()}. Tap the sparkly button!`);
@@ -1662,7 +1662,7 @@ $('photo').onclick=()=>{
 $('av2').onclick=()=>say(rnd(GIGGLE));
 $('backD').onclick=()=>openBuild(true);
 function openDress(){
-  show('dress');S.look=S.look||defLook(S.gender);S.outfit=S.outfit||{};
+  if(window.PT&&PT.bg)PT.bg($('avp2'),'room','dress');show('dress');S.look=S.look||defLook(S.gender);S.outfit=S.outfit||{};
   $('avName2').textContent=S.name;tab='hat';drawDress();
   say(`Time to get dressed, ${S.name}! Tap a picture at the top: hats, glasses, clothes and lots more. Tap the question mark to find out why we wear things!`);
 }
@@ -1853,7 +1853,7 @@ let tmpJ=null;
 function jobOf(){return (JOBS[S.creature]||[]).find(j=>j.id===S.job);}
 function openJobs(){
   show('jobs');tmpJ=null;$('pickJ').classList.add('hidden');
-  $('jobGrid').innerHTML=JOBS[S.creature].map(j=>`<button class="job ${j.id===S.job?'sel':''}" data-j="${j.id}"><span class="je">${j.e}</span>${j.n}</button>`).join('');
+  $('jobGrid').innerHTML=JOBS[S.creature].map(j=>`<button class="job ${j.id===S.job?'sel':''}" data-j="${j.id}"><span class="je">${window.PT&&PT.job?PT.job(j):j.e}</span>${j.n}</button>`).join('');
   $('jobGrid').querySelectorAll('.job').forEach(bt=>bt.onclick=()=>{
     tmpJ=bt.dataset.j;$('jobGrid').querySelectorAll('.job').forEach(x=>x.classList.toggle('sel',x===bt));
     $('pickJ').classList.remove('hidden');
@@ -1876,7 +1876,7 @@ function openWork(){
   W={j,list:shuffle(j.sc.filter((_,i)=>i!==skip)),i:-1,earned:0};
   $('avp3').style.background=j.bg;const ptJ=window.PT&&PT.bg&&PT.bg($('avp3'),'job',j.id);
   $('scene').innerHTML=ptJ?'':j.deco.map((e,i)=>`<span style="left:${[6,78,12,82,45][i]}%;top:${[8,12,70,66,4][i]}%">${e}</span>`).join('');
-  $('avName3').textContent=S.name;$('badge').textContent=j.e;
+  $('avName3').textContent=S.name;$('badge').innerHTML=window.PT&&PT.job?PT.job(j):j.e;
   $('av3').innerHTML=render(S.creature,S.built,OPT());$('av3').classList.add('walkin');setTimeout(()=>$('av3').classList.remove('walkin'),1300);
   updWorkTop();
   $('choices').innerHTML='';$('nextQ').classList.add('hidden');$('goHome').classList.add('hidden');
@@ -2185,7 +2185,7 @@ function drawHome(){
   $('needs').innerHTML=NEEDS.map(([k,e,n])=>{const v=Math.round(S.needs[k]);const col=v>60?'#8BE0B8':v>35?'#FFD95A':'#FF9EB5';
     return `<div class="need"><span>${e}</span><div class="bar"><i style="width:${v}%;background:${col}"></i></div></div>`}).join('');
   const A=A_(),low=lowest(),want=low&&NEED2ACT[low];
-  $('acts4').innerHTML=Object.entries(A).map(([k,a])=>`<button class="act ${k===want?'next':''}" data-a="${k}"><span>${a.e}</span>${a.n}</button>`).join('');
+  $('acts4').innerHTML=Object.entries(A).map(([k,a])=>`<button class="act ${k===want?'next':''}" data-a="${k}"><span>${window.PT&&PT.em?PT.em(a.e,S.creature):a.e}</span>${a.n}</button>`).join('');
   $('acts4').querySelectorAll('.act').forEach(bt=>bt.onclick=()=>doAct(bt.dataset.a));
   $('whyBtn').classList.toggle('hidden',!lastAct);
 }
@@ -2217,7 +2217,7 @@ function openSub(){const s=$('sub');s.classList.remove('hidden');$('homeMain').c
 function closeSub(){document.querySelector('#home .side').classList.remove('reading','subopen');$('sub').innerHTML='';$('sub').classList.add('hidden');$('homeMain').classList.remove('hidden');}
 function openFood(){
   const sub=openSub();
-  sub.innerHTML=`<div class="subhead">What should ${S.name} eat?<button class="x" id="xSub">✖</button></div><div class="foods">`+FOOD[S.creature].map((f,i)=>`<button class="food" data-f="${i}"><span>${f[0]}</span>${f[1]}</button>`).join('')+'</div>';
+  sub.innerHTML=`<div class="subhead">What should ${S.name} eat?<button class="x" id="xSub">✖</button></div><div class="foods">`+FOOD[S.creature].map((f,i)=>`<button class="food" data-f="${i}"><span>${window.PT&&PT.em?PT.em(f[0],S.creature):f[0]}</span>${f[1]}</button>`).join('')+'</div>';
   $('xSub').onclick=closeSub;
   sub.querySelectorAll('.food').forEach(bt=>bt.onclick=()=>{
     const f=FOOD[S.creature][+bt.dataset.f];
@@ -2768,7 +2768,7 @@ function drawTimeline(){
 }
 function drawEra(speak){
   const er=ERAS[curEra],t=er[VOICE_LANG];
-  $('eraPanel').style.background=er.bg;
+  $('eraPanel').style.background=er.bg;if(window.PT&&PT.bg)PT.bg($('eraPanel'),'era',er.id);
   $('eraDeco').innerHTML=er.deco.map((e,i)=>`<span style="left:${[88,72,8,48,92][i]}%;top:${[6,74,80,62,40][i]}%">${e}</span>`).join('');
   $('eraHead').innerHTML=`<span class="eicon">${er.e}</span><div><b>${t[0]}</b><small>${t[1]}</small></div>`;
   $('figs').innerHTML=FIG.filter(f=>f.era===er.id).map(f=>{const d=f[VOICE_LANG];return `<button class="fig ${S.met[f.id]?'met':''}" data-f="${f.id}">${portrait(f)}<b>${d[0]}</b><small>${d[1]}</small><span class="fic">${f.e}</span>${S.met[f.id]?'<span class="stamp">✓</span>':''}</button>`;}).join('');
@@ -4554,7 +4554,7 @@ function finale(fresh){
   say(`Hurra! ${S.name} jest ${G('gotowy','gotowa')}! Wszystkie układy pracują razem, jak drużyna. Mózg jest szefem, serce pompuje, ${S.creature==='fish'?'skrzela oddychają':S.creature==='bee'?'rurki oddechowe wpuszczają powietrze':'płuca oddychają'}, a brzuszek robi energię. Teraz ${S.name} potrzebuje ubranek! Dotknij żółtego przycisku ubierania. Albo wybierz pracę!`);
 }
 function openBuild(returning){
-  show('build');cur=null;level=0;xray=false;$('xray').classList.remove('on');
+  if(window.PT&&PT.bg)PT.bg($('avp'),'room','anatomy');show('build');cur=null;level=0;xray=false;$('xray').classList.remove('on');
   $('avName').textContent=S.name;drawAv(null);drawSys();
   const n=nextSys();
   if(!returning) say(`Cześć, ${S.name}! Na razie ${S.name} to tylko mały duszek. Ciało składa się z części, które pracują razem. Nazywamy je układami. Zacznijmy od części: ${info(S.creature,n).t.toLowerCase()}. Dotknij błyszczącego przycisku!`);
@@ -4805,7 +4805,7 @@ $('photo').onclick=()=>{
 $('av2').onclick=()=>say(rnd(GIGGLE));
 $('backD').onclick=()=>openBuild(true);
 function openDress(){
-  show('dress');S.look=S.look||defLook(S.gender);S.outfit=S.outfit||{};
+  if(window.PT&&PT.bg)PT.bg($('avp2'),'room','dress');show('dress');S.look=S.look||defLook(S.gender);S.outfit=S.outfit||{};
   $('avName2').textContent=S.name;tab='hat';drawDress();
   say(`Czas się ubrać! Dotknij obrazka na górze: czapki, okulary, ubrania i dużo więcej. Dotknij znaku zapytania, żeby dowiedzieć się, po co nosimy różne rzeczy!`);
 }
@@ -4996,7 +4996,7 @@ let tmpJ=null;
 function jobOf(){return (JOBS[S.creature]||[]).find(j=>j.id===S.job);}
 function openJobs(){
   show('jobs');tmpJ=null;$('pickJ').classList.add('hidden');
-  $('jobGrid').innerHTML=JOBS[S.creature].map(j=>`<button class="job ${j.id===S.job?'sel':''}" data-j="${j.id}"><span class="je">${j.e}</span>${j.n}</button>`).join('');
+  $('jobGrid').innerHTML=JOBS[S.creature].map(j=>`<button class="job ${j.id===S.job?'sel':''}" data-j="${j.id}"><span class="je">${window.PT&&PT.job?PT.job(j):j.e}</span>${j.n}</button>`).join('');
   $('jobGrid').querySelectorAll('.job').forEach(bt=>bt.onclick=()=>{
     tmpJ=bt.dataset.j;$('jobGrid').querySelectorAll('.job').forEach(x=>x.classList.toggle('sel',x===bt));
     $('pickJ').classList.remove('hidden');
@@ -5019,7 +5019,7 @@ function openWork(){
   W={j,list:shuffle(j.sc.filter((_,i)=>i!==skip)),i:-1,earned:0};
   $('avp3').style.background=j.bg;const ptJ=window.PT&&PT.bg&&PT.bg($('avp3'),'job',j.id);
   $('scene').innerHTML=ptJ?'':j.deco.map((e,i)=>`<span style="left:${[6,78,12,82,45][i]}%;top:${[8,12,70,66,4][i]}%">${e}</span>`).join('');
-  $('avName3').textContent=S.name;$('badge').textContent=j.e;
+  $('avName3').textContent=S.name;$('badge').innerHTML=window.PT&&PT.job?PT.job(j):j.e;
   $('av3').innerHTML=render(S.creature,S.built,OPT());$('av3').classList.add('walkin');setTimeout(()=>$('av3').classList.remove('walkin'),1300);
   updWorkTop();
   $('choices').innerHTML='';$('nextQ').classList.add('hidden');$('goHome').classList.add('hidden');
@@ -5328,7 +5328,7 @@ function drawHome(){
   $('needs').innerHTML=NEEDS.map(([k,e,n])=>{const v=Math.round(S.needs[k]);const col=v>60?'#8BE0B8':v>35?'#FFD95A':'#FF9EB5';
     return `<div class="need"><span>${e}</span><div class="bar"><i style="width:${v}%;background:${col}"></i></div></div>`}).join('');
   const A=A_(),low=lowest(),want=low&&NEED2ACT[low];
-  $('acts4').innerHTML=Object.entries(A).map(([k,a])=>`<button class="act ${k===want?'next':''}" data-a="${k}"><span>${a.e}</span>${a.n}</button>`).join('');
+  $('acts4').innerHTML=Object.entries(A).map(([k,a])=>`<button class="act ${k===want?'next':''}" data-a="${k}"><span>${window.PT&&PT.em?PT.em(a.e,S.creature):a.e}</span>${a.n}</button>`).join('');
   $('acts4').querySelectorAll('.act').forEach(bt=>bt.onclick=()=>doAct(bt.dataset.a));
   $('whyBtn').classList.toggle('hidden',!lastAct);
 }
@@ -5360,7 +5360,7 @@ function openSub(){const s=$('sub');s.classList.remove('hidden');$('homeMain').c
 function closeSub(){document.querySelector('#home .side').classList.remove('reading','subopen');$('sub').innerHTML='';$('sub').classList.add('hidden');$('homeMain').classList.remove('hidden');}
 function openFood(){
   const sub=openSub();
-  sub.innerHTML=`<div class="subhead">Co zjemy?<button class="x" id="xSub">✖</button></div><div class="foods">`+FOOD[S.creature].map((f,i)=>`<button class="food" data-f="${i}"><span>${f[0]}</span>${f[1]}</button>`).join('')+'</div>';
+  sub.innerHTML=`<div class="subhead">Co zjemy?<button class="x" id="xSub">✖</button></div><div class="foods">`+FOOD[S.creature].map((f,i)=>`<button class="food" data-f="${i}"><span>${window.PT&&PT.em?PT.em(f[0],S.creature):f[0]}</span>${f[1]}</button>`).join('')+'</div>';
   $('xSub').onclick=closeSub;
   sub.querySelectorAll('.food').forEach(bt=>bt.onclick=()=>{
     const f=FOOD[S.creature][+bt.dataset.f];
@@ -5911,7 +5911,7 @@ function drawTimeline(){
 }
 function drawEra(speak){
   const er=ERAS[curEra],t=er[VOICE_LANG];
-  $('eraPanel').style.background=er.bg;
+  $('eraPanel').style.background=er.bg;if(window.PT&&PT.bg)PT.bg($('eraPanel'),'era',er.id);
   $('eraDeco').innerHTML=er.deco.map((e,i)=>`<span style="left:${[88,72,8,48,92][i]}%;top:${[6,74,80,62,40][i]}%">${e}</span>`).join('');
   $('eraHead').innerHTML=`<span class="eicon">${er.e}</span><div><b>${t[0]}</b><small>${t[1]}</small></div>`;
   $('figs').innerHTML=FIG.filter(f=>f.era===er.id).map(f=>{const d=f[VOICE_LANG];return `<button class="fig ${S.met[f.id]?'met':''}" data-f="${f.id}">${portrait(f)}<b>${d[0]}</b><small>${d[1]}</small><span class="fic">${f.e}</span>${S.met[f.id]?'<span class="stamp">✓</span>':''}</button>`;}).join('');
