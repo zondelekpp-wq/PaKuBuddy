@@ -779,6 +779,17 @@ button:active{transform:scale(.93)}
 .gcards .card{height:auto;max-height:none;padding:18px 8px 16px}.gcards .card svg{width:100%;height:auto;max-height:min(46vh,430px);overflow:visible}
 .gcards .card,.cards .card{align-self:center}
 @media(max-height:480px){.gcards .card svg{max-height:38vh}}
+/* 2027-01-01: fixes after the review */
+.exEdge{pointer-events:none}.exz:not(.pic) .exEdge{display:none}
+#work .side .bubble{font-size:18px}
+@media (max-height:520px) and (orientation:landscape){.cards .card b{font-size:15px}}
+@media (min-width:761px){.foods.songs{grid-template-columns:repeat(4,1fr)}.foods.songs .food{padding:6px 4px}#home .piano{height:128px;min-height:128px}}
+@media (max-width:760px) and (orientation:portrait){
+ #work.asking .bubble{display:none}
+ #home .side.subopen .needs{display:none}
+ .foods.songs{display:flex;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.foods.songs::-webkit-scrollbar{display:none}.foods.songs .food{flex:0 0 88px}
+ #home .piano{height:96px;min-height:96px}
+}
 </style>
 </head>
 <body>
@@ -978,7 +989,7 @@ const brain=(cx,cy,rx,ry)=>el(cx,cy,rx,ry,BR,'stroke="#E58CC0" stroke-width="2"'
 /* ---------- creatures ---------- */
 const C={
 human:{
- label:'Person',kind:'a human',emoji:'🧒',
+ label:'Person',kind:'a mammal',emoji:'🧒',
  sil:`<circle cx="90" cy="100" r="11"/><circle cx="210" cy="100" r="11"/><path class="legL" d="M122 238 C118 268 118 290 119 304 C120 316 142 316 143 304 C144 290 146 266 150 242Z"/><path class="legR" d="M178 238 C182 268 182 290 181 304 C180 316 158 316 157 304 C156 290 154 266 150 242Z"/><ellipse cx="129" cy="312" rx="15" ry="8"/><ellipse cx="171" cy="312" rx="15" ry="8"/><path class="armL" d="M116 160 C98 164 86 186 82 218 C80 232 96 238 99 225 C102 204 108 188 120 180Z"/><path class="armR" d="M184 160 C202 164 214 186 218 218 C220 232 204 238 201 225 C198 204 192 188 180 180Z"/><path d="M150 146 C176 146 192 158 192 176 C194 206 194 232 182 246 C170 256 130 256 118 246 C106 232 106 206 108 176 C108 158 124 146 150 146Z"/><circle cx="150" cy="92" r="60"/>`,mouth:[150,121,5,4],
  coat:['#FFD9C2','#EBAE90'],
  coatExtra:'',eyes:[[128,100,1],[172,100,1]],
@@ -2012,17 +2023,18 @@ function starFly(x,y){const s=document.createElement('span');s.className='wstar'
   setTimeout(()=>{s.remove();try{$('stars').animate([{transform:'scale(1)'},{transform:'scale(1.4)'},{transform:'scale(1)'}],{duration:400,easing:SPRING});}catch(e){}ding(1175);},900);}
 function sceneSpeech(s,opts){return s.q+' '+opts.map((o,i)=>(i?'Or: ':'')+o[1]+'?').join(' ');}
 function nextScene(){
-  W.i++;$('nextQ').classList.add('hidden');
+  W.i++;$('nextQ').classList.add('hidden');$('work').classList.remove('asking');try{document.querySelector('#work .side').scrollTop=0;}catch(e){}
   if(W.i>=W.list.length){endDay();return;}
   const s=W.list[W.i],opts=shuffle(s.a);W.opts=opts;W.tries=0;updWorkTop();
   $('qcard').innerHTML=`<span class="qn">Job ${W.i+1} of ${W.list.length}</span>${s.q}`;
   $('choices').innerHTML=opts.map((o,k)=>`<div class="ch" data-k="${k}"><button class="chb" data-k="${k}"><span class="ce">${o[0]}</span><span>${o[1]}</span></button><button class="hear" data-h="${k}" aria-label="Hear this">🔊</button></div>`).join('');
   $('choices').querySelectorAll('.chb').forEach(bt=>bt.onclick=()=>choose(+bt.dataset.k));
   $('choices').querySelectorAll('.hear').forEach(bt=>bt.onclick=()=>say(opts[+bt.dataset.h][1]));
-  wireTokens();
+  wireTokens();$('work').classList.add('asking');
   say(sceneSpeech(s,opts));
 }
 function choose(k){
+  $('work').classList.remove('asking');setTimeout(()=>{try{if(innerWidth<=760)document.querySelector('#work .bubble').scrollIntoView({block:'nearest',behavior:'smooth'});}catch(e){}},80);
   const o=W.opts[k],row=$('choices').querySelector(`.ch[data-k="${k}"]`);
   if(row.classList.contains('no'))return;
   if(o[2]){
@@ -2302,7 +2314,7 @@ function doAct(k,quick){
   if(k==='eat'){openFood();return;}
   if(k==='story'){openStories();return;}
   if(k==='school'){openSchool();return;}
-  if(k==='shop'){openShop();return;}
+  if(k==='shop'){openShop();say(TR('Welcome to the star shop! Use the stars you earned at work to buy songs and furniture.','To sklepik! Za gwiazdki zdobyte w pracy możesz kupić piosenki i meble.'));return;}
   if(k==='furnish'){openFurnish();return;}
   if(k==='music'){openMusic();return;}
   if(k==='sleep'){goSleep();return;}
@@ -2391,14 +2403,14 @@ function MUSIC(){HOME();return SONGS.concat(SHOP_SONGS.filter(s=>S.songs[s.id]))
 function openMusic(){
   const sub=openSub();
   const keys=['C5','D5','E5','F5','G5','A5','B5','C6'],cols=['#FF8FB8','#FFA94D','#FFD43B','#69DB7C','#63E6BE','#74C0FC','#B197FC','#E599F7'];
-  sub.innerHTML=`<div class="subhead">Music time! 🎶<button class="x" id="xSub">✖</button></div><div class="foods">`+
+  sub.innerHTML=`<div class="subhead">Music time! 🎶<button class="x" id="xSub">✖</button></div><div class="foods songs">`+
    MUSIC().map((s,i)=>`<button class="food" data-m="${i}"><span>${s.e}</span>${s.t}</button>`).join('')+`<button class="food" id="moreSongs"><span>🛍️</span>${TR('More songs','Więcej piosenek')}</button></div>
    <div class="piano">`+keys.map((k,i)=>`<button class="pw" data-k="${k}" style="--kc:${cols[i]}"><span>${SOLF[i]}</span></button>`).join('')+
    [['C#5',1],['D#5',2],['F#5',4],['G#5',5],['A#5',6]].map(([k,i])=>`<button class="pb" data-k="${k}" style="left:calc(${i}*100%/8 - 100%/32)"></button>`).join('')+`</div>
    <div class="rbtns"><button id="mStop">⏹ Stop</button></div>`;
   $('xSub').onclick=()=>{stopSong();closeSub();};
   $('mStop').onclick=stopSong;
-  $('moreSongs').onclick=()=>{stopSong();openShop('songs');};
+  $('moreSongs').onclick=()=>{stopSong();openShop('songs');say(TR('Welcome to the star shop! Use the stars you earned at work to buy songs and furniture.','To sklepik! Za gwiazdki zdobyte w pracy możesz kupić piosenki i meble.'));};
   sub.querySelectorAll('[data-m]').forEach(bt=>bt.onclick=()=>{const s=MUSIC()[+bt.dataset.m];tok++;try{speechSynthesis.cancel()}catch(x){};
     caption([`${S.name} is playing: ${s.t} 🎶`],-1);playSong(s,{then:()=>{stat('songs');gain(3);bump('fun',25);afterAct();say(`That was fun! Music makes ${S.name} want to dance!`);}});});
   sub.querySelectorAll('.piano button').forEach(bt=>{
@@ -3545,11 +3557,14 @@ function drawSubject(focus){
 }
 /* ---------- exhibit viewer ---------- */
 let EX=null,ZT={tx:0,ty:0,s:1},zAnim=0;
+function exEdge(p){if(p.r[1]===0)return"";/* real paintings keep their frames */const[x,y,w,h]=p.r,d=22,g=(i,a,b,c,e)=>`<linearGradient id="exE${i}" x1="${a}" y1="${b}" x2="${c}" y2="${e}"><stop offset="0" stop-color="${p.bg}"/><stop offset=".12" stop-color="${p.bg}"/><stop offset="1" stop-color="${p.bg}" stop-opacity="0"/></linearGradient>`,
+  q=(i,X,Y,W,H)=>`<rect x="${X}" y="${Y}" width="${W}" height="${H}" fill="url(#exE${i})"/>`;
+  return `<g class="exEdge">${g(0,0,0,0,1)}${g(1,0,1,0,0)}${g(2,0,0,1,0)}${g(3,1,0,0,0)}${q(0,x-1,y-1,w+2,d)}${q(1,x-1,y+h-d+1,w+2,d)}${q(2,x-1,y-1,d*.6,h+2)}${q(3,x+w-d*.6+1,y-1,d*.6,h+2)}</g>`;}
 function openExhibit(id){
   const x=allExh().find(e=>e.id===id),d=x[VOICE_LANG];EX={x,d,tab:'look',step:-1,pic:GP&&PT.ex(id)};const px=EX.pic;
   $('exh').classList.add('on');
   $('exStage').style.background=px?px.bg:x.bg;
-  $('exStage').innerHTML=`<svg viewBox="0 0 300 240"><g class="exz ${px?'pic':''}" id="exZ">${px?`<image class="exPic" href="${px.u}" x="${px.r[0]}" y="${px.r[1]}" width="${px.r[2]}" height="${px.r[3]}" preserveAspectRatio="none"/><path class="exDim" id="exDim" fill-rule="evenodd" d=""/>`:''}<g class="exArt" stroke="#3A2E4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">${x.svg}</g><g id="exHot"></g></g></svg><button class="zoomOut" id="zOut">🔍 ${TR('Whole picture','Całość')}</button>`;
+  $('exStage').innerHTML=`<svg viewBox="0 0 300 240"><g class="exz ${px?'pic':''}" id="exZ">${px?`<image class="exPic" href="${px.u}" x="${px.r[0]}" y="${px.r[1]}" width="${px.r[2]}" height="${px.r[3]}" preserveAspectRatio="none"/>${exEdge(px)}<path class="exDim" id="exDim" fill-rule="evenodd" d=""/>`:''}<g class="exArt" stroke="#3A2E4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">${x.svg}</g><g id="exHot"></g></g></svg><button class="zoomOut" id="zOut">🔍 ${TR('Whole picture','Całość')}</button>`;
   ZT={tx:0,ty:0,s:1};setZ();
   $('exName').innerHTML=`${x.e} ${d.n}`;$('exWhen').textContent=`${d.w} · ${d.who}`;
   hotspots();
@@ -3659,10 +3674,11 @@ $('backSub').onclick=()=>openSchool();
 function mergePack(p,announce){
   if(!p||!p.v||p.v<=(PACK.v||0))return;
   const oldIds=new Set(allExh().map(x=>x.id).concat(allSubj().map(s=>s.id)));
+  let first=false;try{first=!localStorage.getItem('buddySchoolPack')&&!S.creature;}catch(e){}
   PACK=p;const newIds=allExh().map(x=>x.id).concat(allSubj().map(s=>s.id)).filter(id=>!oldIds.has(id));
-  PACK.newIds=Array.from(new Set((p.newIds||[]).concat(newIds)));
+  PACK.newIds=first?[]:Array.from(new Set((p.newIds||[]).concat(newIds)));
   try{localStorage.setItem('buddySchoolPack',JSON.stringify(PACK));}catch(e){}
-  if(announce&&newIds.length)setTimeout(()=>toast(`🏫 ${TR('New in school','Nowości w szkole')}: <b>${newIds.length}</b>!`),2500);
+  if(announce&&newIds.length&&!first)setTimeout(()=>toast(`🏫 ${TR('New in school','Nowości w szkole')}: <b>${newIds.length}</b>!`),2500);
   if($('school').classList.contains('on'))openSchool();
 }
 function checkPack(){if(!navigator.onLine||location.protocol==='file:')return;
@@ -4064,10 +4080,10 @@ function buy(key,btn){
   const [k,id]=key.split(':'),item=k==='s'?SHOP_SONGS.find(x=>x.id===id):FURN.find(x=>x.id===id),name=k==='s'?item.t:LP(item.en,item.pl);
   if(stars()<item.price){const need=item.price-stars();try{btn.animate([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'none'}],{duration:350});}catch(e){}
     say(TR(`You need ${need} more ${need===1?'star':'stars'}. Go to work to earn more stars!`,`Potrzeba jeszcze ${need} ${need===1?'gwiazdki':'gwiazdek'}. Idź do pracy, żeby zdobyć więcej!`));return;}
-  S.stars-=item.price;if(k==='s')S.songs[id]=1;else S.home.owned[id]=1;stat('shop');save();
+  S.stars-=item.price;if(k==='s')S.songs[id]=1;else S.home.owned[id]=1;stat('shop');save();if($('shopStars'))$('shopStars').textContent='⭐ '+stars();
   praise();confetti($('sub'),40);
-  if(k==='s'){say(TR(`Yay! ${name} is yours! You can find it in Music.`,`Hura! ${name} jest twoja! Znajdziesz ją w Muzyce.`));openShop('songs');}
-  else{say(TR(`Yay! The ${name} is yours! Let's put it in the room.`,`Hura! ${name[0].toUpperCase()+name.slice(1)} jest twoja! Postawmy ją w pokoju.`));setTimeout(()=>{openFurnish();placeFurn(id);},900);}
+  if(k==='s'){say(TR(`Yay! ${name} is yours! You can find it in Music.`,`Hura! Piosenka „${name}” jest twoja! Znajdziesz ją w Muzyce.`));openShop('songs');}
+  else{say(TR(`Yay! The ${name} ${/s$/.test(name)&&name!=='cactus'?'are':'is'} yours! Let's decorate the room.`,`Hura! Kupione: ${name}! Teraz urządzamy pokój.`));setTimeout(()=>{openFurnish();placeFurn(id);},900);}
 }
 /* ---- furniture in the room ---- */
 function drawFurn(edit){
@@ -4104,7 +4120,7 @@ function openFurnish(){
    <div class="ftray" id="ftray"></div><div class="gbtns" style="margin-top:8px"><button id="toShop">🛍️ ${TR('Star shop','Sklepik')}</button><button class="main" id="fDone">✔ ${TR('Done','Gotowe')}</button></div>`;
   drawTray();drawFurn(true);
   const done=()=>{$('avp4').classList.remove('furnishing');drawFurn(false);closeSub();praise(TR('Lovely room!','Piękny pokój!'),$('avp4'));say(TR(`What a lovely room! ${S.name} loves it.`,`Ale piękny pokój! ${S.name} jest zachwycona.`).replace('zachwycona',S.gender==='girl'?'zachwycona':'zachwycony'));};
-  $('xSub').onclick=done;$('fDone').onclick=done;$('toShop').onclick=()=>{$('avp4').classList.remove('furnishing');drawFurn(false);openShop('furn');};
+  $('xSub').onclick=done;$('fDone').onclick=done;$('toShop').onclick=()=>{$('avp4').classList.remove('furnishing');drawFurn(false);openShop('furn');say(TR('Welcome to the star shop! Use the stars you earned at work to buy songs and furniture.','To sklepik! Za gwiazdki zdobyte w pracy możesz kupić piosenki i meble.'));};
   say(TR('Let\'s arrange the room! Tap furniture to put it in, and drag it where you like.','Urządzamy pokój! Dotknij mebla, żeby go postawić, i przesuń palcem tam, gdzie chcesz.'));
 }
 function furnFx(id,el){
@@ -4252,7 +4268,7 @@ const brain=(cx,cy,rx,ry)=>el(cx,cy,rx,ry,BR,'stroke="#E58CC0" stroke-width="2"'
 /* ---------- creatures ---------- */
 const C={
 human:{
- label:'Person',kind:'a human',emoji:'🧒',
+ label:'Person',kind:'a mammal',emoji:'🧒',
  sil:`<circle cx="90" cy="100" r="11"/><circle cx="210" cy="100" r="11"/><path class="legL" d="M122 238 C118 268 118 290 119 304 C120 316 142 316 143 304 C144 290 146 266 150 242Z"/><path class="legR" d="M178 238 C182 268 182 290 181 304 C180 316 158 316 157 304 C156 290 154 266 150 242Z"/><ellipse cx="129" cy="312" rx="15" ry="8"/><ellipse cx="171" cy="312" rx="15" ry="8"/><path class="armL" d="M116 160 C98 164 86 186 82 218 C80 232 96 238 99 225 C102 204 108 188 120 180Z"/><path class="armR" d="M184 160 C202 164 214 186 218 218 C220 232 204 238 201 225 C198 204 192 188 180 180Z"/><path d="M150 146 C176 146 192 158 192 176 C194 206 194 232 182 246 C170 256 130 256 118 246 C106 232 106 206 108 176 C108 158 124 146 150 146Z"/><circle cx="150" cy="92" r="60"/>`,mouth:[150,121,5,4],
  coat:['#FFD9C2','#EBAE90'],
  coatExtra:'',eyes:[[128,100,1],[172,100,1]],
@@ -5286,17 +5302,18 @@ function starFly(x,y){const s=document.createElement('span');s.className='wstar'
   setTimeout(()=>{s.remove();try{$('stars').animate([{transform:'scale(1)'},{transform:'scale(1.4)'},{transform:'scale(1)'}],{duration:400,easing:SPRING});}catch(e){}ding(1175);},900);}
 function sceneSpeech(s,opts){return s.q+' '+opts.map((o,i)=>(i?'Czy: ':'')+o[1]+'?').join(' ');}
 function nextScene(){
-  W.i++;$('nextQ').classList.add('hidden');
+  W.i++;$('nextQ').classList.add('hidden');$('work').classList.remove('asking');try{document.querySelector('#work .side').scrollTop=0;}catch(e){}
   if(W.i>=W.list.length){endDay();return;}
   const s=W.list[W.i],opts=shuffle(s.a);W.opts=opts;W.tries=0;updWorkTop();
   $('qcard').innerHTML=`<span class="qn">Zadanie ${W.i+1} z ${W.list.length}</span>${s.q}`;
   $('choices').innerHTML=opts.map((o,k)=>`<div class="ch" data-k="${k}"><button class="chb" data-k="${k}"><span class="ce">${o[0]}</span><span>${o[1]}</span></button><button class="hear" data-h="${k}" aria-label="Hear this">🔊</button></div>`).join('');
   $('choices').querySelectorAll('.chb').forEach(bt=>bt.onclick=()=>choose(+bt.dataset.k));
   $('choices').querySelectorAll('.hear').forEach(bt=>bt.onclick=()=>say(opts[+bt.dataset.h][1]));
-  wireTokens();
+  wireTokens();$('work').classList.add('asking');
   say(sceneSpeech(s,opts));
 }
 function choose(k){
+  $('work').classList.remove('asking');setTimeout(()=>{try{if(innerWidth<=760)document.querySelector('#work .bubble').scrollIntoView({block:'nearest',behavior:'smooth'});}catch(e){}},80);
   const o=W.opts[k],row=$('choices').querySelector(`.ch[data-k="${k}"]`);
   if(row.classList.contains('no'))return;
   if(o[2]){
@@ -5576,7 +5593,7 @@ function doAct(k,quick){
   if(k==='eat'){openFood();return;}
   if(k==='story'){openStories();return;}
   if(k==='school'){openSchool();return;}
-  if(k==='shop'){openShop();return;}
+  if(k==='shop'){openShop();say(TR('Welcome to the star shop! Use the stars you earned at work to buy songs and furniture.','To sklepik! Za gwiazdki zdobyte w pracy możesz kupić piosenki i meble.'));return;}
   if(k==='furnish'){openFurnish();return;}
   if(k==='music'){openMusic();return;}
   if(k==='sleep'){goSleep();return;}
@@ -5665,14 +5682,14 @@ function MUSIC(){HOME();return SONGS.concat(SHOP_SONGS.filter(s=>S.songs[s.id]))
 function openMusic(){
   const sub=openSub();
   const keys=['C5','D5','E5','F5','G5','A5','B5','C6'],cols=['#FF8FB8','#FFA94D','#FFD43B','#69DB7C','#63E6BE','#74C0FC','#B197FC','#E599F7'];
-  sub.innerHTML=`<div class="subhead">Czas na muzykę! 🎶<button class="x" id="xSub">✖</button></div><div class="foods">`+
+  sub.innerHTML=`<div class="subhead">Czas na muzykę! 🎶<button class="x" id="xSub">✖</button></div><div class="foods songs">`+
    MUSIC().map((s,i)=>`<button class="food" data-m="${i}"><span>${s.e}</span>${s.t}</button>`).join('')+`<button class="food" id="moreSongs"><span>🛍️</span>${TR('More songs','Więcej piosenek')}</button></div>
    <div class="piano">`+keys.map((k,i)=>`<button class="pw" data-k="${k}" style="--kc:${cols[i]}"><span>${SOLF[i]}</span></button>`).join('')+
    [['C#5',1],['D#5',2],['F#5',4],['G#5',5],['A#5',6]].map(([k,i])=>`<button class="pb" data-k="${k}" style="left:calc(${i}*100%/8 - 100%/32)"></button>`).join('')+`</div>
    <div class="rbtns"><button id="mStop">⏹ Stop</button></div>`;
   $('xSub').onclick=()=>{stopSong();closeSub();};
   $('mStop').onclick=stopSong;
-  $('moreSongs').onclick=()=>{stopSong();openShop('songs');};
+  $('moreSongs').onclick=()=>{stopSong();openShop('songs');say(TR('Welcome to the star shop! Use the stars you earned at work to buy songs and furniture.','To sklepik! Za gwiazdki zdobyte w pracy możesz kupić piosenki i meble.'));};
   sub.querySelectorAll('[data-m]').forEach(bt=>bt.onclick=()=>{const s=MUSIC()[+bt.dataset.m];tok++;try{speechSynthesis.cancel()}catch(x){};
     caption([`Teraz gra: ${s.t} 🎶`],-1);playSong(s,{then:()=>{stat('songs');gain(3);bump('fun',25);afterAct();say(`Ale fajnie! Przy muzyce aż chce się tańczyć!`);}});});
   sub.querySelectorAll('.piano button').forEach(bt=>{
@@ -6819,11 +6836,14 @@ function drawSubject(focus){
 }
 /* ---------- exhibit viewer ---------- */
 let EX=null,ZT={tx:0,ty:0,s:1},zAnim=0;
+function exEdge(p){if(p.r[1]===0)return"";/* real paintings keep their frames */const[x,y,w,h]=p.r,d=22,g=(i,a,b,c,e)=>`<linearGradient id="exE${i}" x1="${a}" y1="${b}" x2="${c}" y2="${e}"><stop offset="0" stop-color="${p.bg}"/><stop offset=".12" stop-color="${p.bg}"/><stop offset="1" stop-color="${p.bg}" stop-opacity="0"/></linearGradient>`,
+  q=(i,X,Y,W,H)=>`<rect x="${X}" y="${Y}" width="${W}" height="${H}" fill="url(#exE${i})"/>`;
+  return `<g class="exEdge">${g(0,0,0,0,1)}${g(1,0,1,0,0)}${g(2,0,0,1,0)}${g(3,1,0,0,0)}${q(0,x-1,y-1,w+2,d)}${q(1,x-1,y+h-d+1,w+2,d)}${q(2,x-1,y-1,d*.6,h+2)}${q(3,x+w-d*.6+1,y-1,d*.6,h+2)}</g>`;}
 function openExhibit(id){
   const x=allExh().find(e=>e.id===id),d=x[VOICE_LANG];EX={x,d,tab:'look',step:-1,pic:GP&&PT.ex(id)};const px=EX.pic;
   $('exh').classList.add('on');
   $('exStage').style.background=px?px.bg:x.bg;
-  $('exStage').innerHTML=`<svg viewBox="0 0 300 240"><g class="exz ${px?'pic':''}" id="exZ">${px?`<image class="exPic" href="${px.u}" x="${px.r[0]}" y="${px.r[1]}" width="${px.r[2]}" height="${px.r[3]}" preserveAspectRatio="none"/><path class="exDim" id="exDim" fill-rule="evenodd" d=""/>`:''}<g class="exArt" stroke="#3A2E4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">${x.svg}</g><g id="exHot"></g></g></svg><button class="zoomOut" id="zOut">🔍 ${TR('Whole picture','Całość')}</button>`;
+  $('exStage').innerHTML=`<svg viewBox="0 0 300 240"><g class="exz ${px?'pic':''}" id="exZ">${px?`<image class="exPic" href="${px.u}" x="${px.r[0]}" y="${px.r[1]}" width="${px.r[2]}" height="${px.r[3]}" preserveAspectRatio="none"/>${exEdge(px)}<path class="exDim" id="exDim" fill-rule="evenodd" d=""/>`:''}<g class="exArt" stroke="#3A2E4F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">${x.svg}</g><g id="exHot"></g></g></svg><button class="zoomOut" id="zOut">🔍 ${TR('Whole picture','Całość')}</button>`;
   ZT={tx:0,ty:0,s:1};setZ();
   $('exName').innerHTML=`${x.e} ${d.n}`;$('exWhen').textContent=`${d.w} · ${d.who}`;
   hotspots();
@@ -6933,10 +6953,11 @@ $('backSub').onclick=()=>openSchool();
 function mergePack(p,announce){
   if(!p||!p.v||p.v<=(PACK.v||0))return;
   const oldIds=new Set(allExh().map(x=>x.id).concat(allSubj().map(s=>s.id)));
+  let first=false;try{first=!localStorage.getItem('buddySchoolPack')&&!S.creature;}catch(e){}
   PACK=p;const newIds=allExh().map(x=>x.id).concat(allSubj().map(s=>s.id)).filter(id=>!oldIds.has(id));
-  PACK.newIds=Array.from(new Set((p.newIds||[]).concat(newIds)));
+  PACK.newIds=first?[]:Array.from(new Set((p.newIds||[]).concat(newIds)));
   try{localStorage.setItem('buddySchoolPack',JSON.stringify(PACK));}catch(e){}
-  if(announce&&newIds.length)setTimeout(()=>toast(`🏫 ${TR('New in school','Nowości w szkole')}: <b>${newIds.length}</b>!`),2500);
+  if(announce&&newIds.length&&!first)setTimeout(()=>toast(`🏫 ${TR('New in school','Nowości w szkole')}: <b>${newIds.length}</b>!`),2500);
   if($('school').classList.contains('on'))openSchool();
 }
 function checkPack(){if(!navigator.onLine||location.protocol==='file:')return;
@@ -7338,10 +7359,10 @@ function buy(key,btn){
   const [k,id]=key.split(':'),item=k==='s'?SHOP_SONGS.find(x=>x.id===id):FURN.find(x=>x.id===id),name=k==='s'?item.t:LP(item.en,item.pl);
   if(stars()<item.price){const need=item.price-stars();try{btn.animate([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'none'}],{duration:350});}catch(e){}
     say(TR(`You need ${need} more ${need===1?'star':'stars'}. Go to work to earn more stars!`,`Potrzeba jeszcze ${need} ${need===1?'gwiazdki':'gwiazdek'}. Idź do pracy, żeby zdobyć więcej!`));return;}
-  S.stars-=item.price;if(k==='s')S.songs[id]=1;else S.home.owned[id]=1;stat('shop');save();
+  S.stars-=item.price;if(k==='s')S.songs[id]=1;else S.home.owned[id]=1;stat('shop');save();if($('shopStars'))$('shopStars').textContent='⭐ '+stars();
   praise();confetti($('sub'),40);
-  if(k==='s'){say(TR(`Yay! ${name} is yours! You can find it in Music.`,`Hura! ${name} jest twoja! Znajdziesz ją w Muzyce.`));openShop('songs');}
-  else{say(TR(`Yay! The ${name} is yours! Let's put it in the room.`,`Hura! ${name[0].toUpperCase()+name.slice(1)} jest twoja! Postawmy ją w pokoju.`));setTimeout(()=>{openFurnish();placeFurn(id);},900);}
+  if(k==='s'){say(TR(`Yay! ${name} is yours! You can find it in Music.`,`Hura! Piosenka „${name}” jest twoja! Znajdziesz ją w Muzyce.`));openShop('songs');}
+  else{say(TR(`Yay! The ${name} ${/s$/.test(name)&&name!=='cactus'?'are':'is'} yours! Let's decorate the room.`,`Hura! Kupione: ${name}! Teraz urządzamy pokój.`));setTimeout(()=>{openFurnish();placeFurn(id);},900);}
 }
 /* ---- furniture in the room ---- */
 function drawFurn(edit){
@@ -7378,7 +7399,7 @@ function openFurnish(){
    <div class="ftray" id="ftray"></div><div class="gbtns" style="margin-top:8px"><button id="toShop">🛍️ ${TR('Star shop','Sklepik')}</button><button class="main" id="fDone">✔ ${TR('Done','Gotowe')}</button></div>`;
   drawTray();drawFurn(true);
   const done=()=>{$('avp4').classList.remove('furnishing');drawFurn(false);closeSub();praise(TR('Lovely room!','Piękny pokój!'),$('avp4'));say(TR(`What a lovely room! ${S.name} loves it.`,`Ale piękny pokój! ${S.name} jest zachwycona.`).replace('zachwycona',S.gender==='girl'?'zachwycona':'zachwycony'));};
-  $('xSub').onclick=done;$('fDone').onclick=done;$('toShop').onclick=()=>{$('avp4').classList.remove('furnishing');drawFurn(false);openShop('furn');};
+  $('xSub').onclick=done;$('fDone').onclick=done;$('toShop').onclick=()=>{$('avp4').classList.remove('furnishing');drawFurn(false);openShop('furn');say(TR('Welcome to the star shop! Use the stars you earned at work to buy songs and furniture.','To sklepik! Za gwiazdki zdobyte w pracy możesz kupić piosenki i meble.'));};
   say(TR('Let\'s arrange the room! Tap furniture to put it in, and drag it where you like.','Urządzamy pokój! Dotknij mebla, żeby go postawić, i przesuń palcem tam, gdzie chcesz.'));
 }
 function furnFx(id,el){
@@ -7499,7 +7520,7 @@ setTimeout(()=>{try{window.PaKuFamily&&PaKuFamily.refresh();}catch(e){}},1500);
 
 /* ===== POLSKA WERSJA: dane ===== */
 const G=(m,f)=>S.gender==='girl'?f:m;
-Object.assign(C.human,{label:'Człowiek',kind:'człowiek'});Object.assign(C.bunny,{label:'Króliczek',kind:'ssak'});Object.assign(C.dog,{label:'Piesek',kind:'ssak'});
+Object.assign(C.human,{label:'Człowiek',kind:'ssak'});Object.assign(C.bunny,{label:'Króliczek',kind:'ssak'});Object.assign(C.dog,{label:'Piesek',kind:'ssak'});
 Object.assign(C.chick,{label:'Kurczaczek',kind:'ptak'});Object.assign(C.bee,{label:'Pszczółka',kind:'owad'});Object.assign(C.fish,{label:'Rybka',kind:'ryba'});
 Object.assign(TX.bones,{t:'Kości',give:'kości',
  short:"Kości to rusztowanie ciała, jak pałąki w namiocie. Trzymają nas prosto i chronią miękkie części. Czaszka jest jak kask dla mózgu!",
