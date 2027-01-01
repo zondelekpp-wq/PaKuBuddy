@@ -1,5 +1,5 @@
 {
- "v": 7,
+ "v": 8,
  "updated": "2027-01-01",
  "subjects": [
   {
@@ -125,6 +125,20 @@
    "pl": [
     "Ocean",
     "Witaj w sali oceanu! Łodzie podwodne, nurkowie i koralowe miasta. Weź głęboki oddech, schodzimy pod wodę!"
+   ]
+  },
+  {
+   "id": "lang",
+   "after": "lit",
+   "e": "💬",
+   "bg": "#FFE3DC",
+   "en": [
+    "Linguistics",
+    "Welcome to the linguistics classroom! Secret codes, languages without sound, talking knots and a book nobody can read. Let's find out how people understand each other."
+   ],
+   "pl": [
+    "Językoznawstwo",
+    "Witaj w sali językoznawstwa! Szyfry, języki bez dźwięku, mówiące supełki i księga, której nikt nie umie przeczytać. Sprawdźmy, jak ludzie się ze sobą porozumiewają."
    ]
   }
  ],
@@ -5912,6 +5926,1672 @@
      "Każdy koralowiec to małe zwierzątko, a razem budują z wapienia ogromne rafy."
     ]
    }
+  },
+  {
+   "id": "rosetta",
+   "sub": "lang",
+   "y": -196,
+   "e": "🪨",
+   "bg": "#F7ECD6",
+   "svg": "<g data-p=\"stone\"><path d=\"M62 44 L120 16 L206 30 L238 62 V224 H62 Z\" fill=\"#8E97A8\"/><path d=\"M76 120 H224 M76 170 H224\" stroke=\"#6C7486\" stroke-width=\"2\"/></g>\n<g data-p=\"pictures\"><g stroke=\"#FFF3D3\" stroke-width=\"3\"><path d=\"M84 62 Q94 48 104 62 Q94 72 84 62 M90 62 H98 M118 50 V72 M112 56 H124 M206 92 Q214 80 222 92 M84 88 Q92 78 100 88 T116 88 M84 106 V94 H98 V106 M114 106 L122 94 L130 106 Z M206 62 L216 72 M206 72 L216 62\"/></g></g>\n<g data-p=\"ring\"><rect x=\"136\" y=\"76\" width=\"62\" height=\"28\" rx=\"14\" stroke=\"#FFD43B\" stroke-width=\"5\"/><path d=\"M148 90 H156 M164 84 V96 M174 90 Q180 82 186 90\" stroke=\"#FFF3D3\" stroke-width=\"3\"/></g>\n<g data-p=\"everyday\"><path d=\"M82 134 Q92 126 100 136 T118 134 T138 136 T160 132 T182 136 T214 132 M82 154 Q96 146 106 156 T130 152 T154 156 T180 152 T212 156\" stroke=\"#CFE6FF\" stroke-width=\"3\"/></g>\n<g data-p=\"greek\"><path d=\"M82 186 H216 M82 200 H216 M82 214 H190\" stroke=\"#FFD9E6\" stroke-width=\"5\" stroke-dasharray=\"7 6\"/></g>",
+   "en": {
+    "n": "Rosetta Stone",
+    "w": "196 BC · Egypt",
+    "who": "read by Jean-François Champollion",
+    "i": "For hundreds of years nobody in the world could read Egyptian picture writing. Then somebody found a stone with the same message written in three ways! One of them was Greek, and scholars knew Greek. In 1822 Jean-François Champollion solved the puzzle.",
+    "m": [
+     [
+      "🪨",
+      "hard dark stone",
+      "It is so hard that the signs have survived for more than two thousand years."
+     ],
+     [
+      "🧠",
+      "patience",
+      "Champollion had loved languages since he was a boy, and he learned many of them to read the signs."
+     ]
+    ],
+    "s": [
+     [
+      "A large stone was polished smooth.",
+      "stone"
+     ],
+     [
+      "The message was carved first in solemn picture signs, called hieroglyphs.",
+      "pictures"
+     ],
+     [
+      "Under that, in quick everyday Egyptian writing.",
+      "everyday"
+     ],
+     [
+      "And at the bottom, in Greek.",
+      "greek"
+     ],
+     [
+      "Scholars noticed that the names of kings and queens were in a ring. That was the first clue!",
+      "ring"
+     ]
+    ],
+    "p": {
+     "stone": [
+      "Stone",
+      "It is broken, and a piece of the top is missing. Luckily there was enough left to solve the riddle."
+     ],
+     "pictures": [
+      "Hieroglyphs",
+      "A little owl is not always an owl! Often a picture stands for a sound. The owl is the sound M."
+     ],
+     "ring": [
+      "Ring with a name",
+      "A ring like this is called a cartouche. Inside is the name of a king or queen, here King Ptolemy."
+     ],
+     "everyday": [
+      "Everyday writing",
+      "Nobody had time to draw owls on a shopping list, so Egyptians also had quick, curly writing."
+     ],
+     "greek": [
+      "Greek",
+      "This part could be read at once. Comparing a text with a translation is still a great way to learn a language!"
+     ]
+    },
+    "q": [
+     "Why did the stone help people to read hieroglyphs?",
+     "it had the same message in three kinds of writing",
+     "it could talk",
+     "it had a picture dictionary",
+     "Scholars could read the Greek part, and compared it with the Egyptian signs."
+    ]
+   },
+   "pl": {
+    "n": "Kamień z Rosetty",
+    "w": "196 p.n.e. · Egipt",
+    "who": "odczytał go Jean-François Champollion",
+    "i": "Przez setki lat nikt na świecie nie umiał przeczytać egipskiego pisma obrazkowego. Aż ktoś znalazł kamień z tą samą wiadomością zapisaną na trzy sposoby! Jednym z nich była greka, a grekę uczeni znali. W 1822 roku zagadkę rozwiązał Jean-François Champollion.",
+    "m": [
+     [
+      "🪨",
+      "twardy ciemny kamień",
+      "Jest tak twardy, że znaki przetrwały ponad dwa tysiące lat."
+     ],
+     [
+      "🧠",
+      "cierpliwość",
+      "Champollion kochał języki już jako chłopiec i nauczył się wielu z nich, żeby odczytać te znaki."
+     ]
+    ],
+    "s": [
+     [
+      "Duży kamień wypolerowano na gładko.",
+      "stone"
+     ],
+     [
+      "Najpierw wykuto wiadomość uroczystymi obrazkami, czyli hieroglifami.",
+      "pictures"
+     ],
+     [
+      "Pod spodem szybkim egipskim pismem na co dzień.",
+      "everyday"
+     ],
+     [
+      "A na dole po grecku.",
+      "greek"
+     ],
+     [
+      "Uczeni zauważyli, że imiona królów i królowych są w ramce. To była pierwsza wskazówka!",
+      "ring"
+     ]
+    ],
+    "p": {
+     "stone": [
+      "Kamień",
+      "Jest wyszczerbiony i brakuje mu kawałka u góry. Na szczęście zostało dość znaków, żeby rozwiązać zagadkę."
+     ],
+     "pictures": [
+      "Hieroglify",
+      "Mała sowa to nie zawsze sowa! Obrazek często oznacza dźwięk. Sowa to dźwięk M."
+     ],
+     "ring": [
+      "Ramka z imieniem",
+      "Taka ramka to kartusz. W środku jest imię króla albo królowej, tutaj króla Ptolemeusza."
+     ],
+     "everyday": [
+      "Pismo na co dzień",
+      "Nikt nie miał czasu rysować sów na liście zakupów, więc Egipcjanie mieli też szybkie, zakręcone pismo."
+     ],
+     "greek": [
+      "Greka",
+      "Tę część dało się przeczytać od razu. Porównywanie tekstu z tłumaczeniem to do dziś świetny sposób na naukę języka!"
+     ]
+    },
+    "q": [
+     "Dlaczego kamień pomógł odczytać hieroglify?",
+     "miał tę samą wiadomość w trzech pismach",
+     "umiał mówić",
+     "miał słownik z obrazkami",
+     "Uczeni rozumieli część grecką i porównali ją z egipskimi znakami."
+    ]
+   }
+  },
+  {
+   "id": "voynich",
+   "sub": "lang",
+   "y": 1420,
+   "e": "📖",
+   "bg": "#E6F2DF",
+   "svg": "<g data-p=\"cover\"><path d=\"M20 82 Q86 62 150 86 Q214 62 280 82 V208 Q214 190 150 212 Q86 190 20 208 Z\" fill=\"#8A5A3C\"/></g>\n<g data-p=\"vellum\"><path d=\"M30 78 Q90 60 150 82 V202 Q90 182 30 198 Z\" fill=\"#F6E6C2\"/><path d=\"M270 78 Q210 60 150 82 V202 Q210 182 270 198 Z\" fill=\"#FBEFD3\"/></g>\n<g data-p=\"plant\"><path d=\"M76 176 V112 M76 150 Q52 148 48 128 M76 142 Q100 138 104 118 M76 176 Q62 186 54 182 M76 176 Q90 186 98 180\" stroke=\"#5E9E58\" stroke-width=\"5\"/><circle class=\"a-tw\" cx=\"76\" cy=\"100\" r=\"13\" fill=\"#7CA8FF\"/><circle cx=\"76\" cy=\"100\" r=\"5\" fill=\"#FFD43B\"/></g>\n<g data-p=\"stars\"><circle cx=\"212\" cy=\"108\" r=\"26\" fill=\"#D8ECFF\"/><circle cx=\"212\" cy=\"108\" r=\"10\" fill=\"#FFD43B\"/><path class=\"a-spinS\" d=\"M212 86 V92 M212 124 V130 M190 108 H196 M228 108 H234\" stroke=\"#E0A020\" stroke-width=\"5\"/></g>\n<g data-p=\"writing\"><path d=\"M172 150 Q178 142 184 150 T196 150 T208 150 T220 150 T232 150 T246 148 M172 166 Q178 158 184 166 T196 166 T208 166 T220 166 T244 164 M172 180 Q180 172 188 180 T204 180 T226 178 M108 92 Q114 86 120 94 T134 96 M110 160 Q116 154 122 162 T138 164\" stroke=\"#8A4B2A\" stroke-width=\"3\"/></g>\n<g data-p=\"lens\"><g class=\"a-look\"><circle cx=\"246\" cy=\"40\" r=\"24\" fill=\"#DDF4FF\" fill-opacity=\".8\"/><path d=\"M228 58 L204 80\" stroke-width=\"11\"/><path d=\"M228 58 L204 80\" stroke=\"#C98F5E\" stroke-width=\"6\"/></g></g>",
+   "en": {
+    "n": "The book nobody can read",
+    "w": "about 1420 · Europe",
+    "who": "an unknown author",
+    "i": "Here is a real mystery! This book is about six hundred years old, and nobody has ever managed to read it. Nobody knows who wrote it, or in what language. It is called the Voynich manuscript, after Wilfrid Voynich, who bought it in 1912.",
+    "m": [
+     [
+      "🐄",
+      "vellum",
+      "The pages are made of calf skin. Scientists measured how old it is: about six hundred years."
+     ],
+     [
+      "🖋️",
+      "ink and paints",
+      "Green, blue and brown paints decorate almost every page."
+     ]
+    ],
+    "s": [
+     [
+      "Somebody prepared smooth pages of vellum.",
+      "vellum"
+     ],
+     [
+      "They drew plants that do not grow anywhere.",
+      "plant"
+     ],
+     [
+      "They added circles, suns and stars.",
+      "stars"
+     ],
+     [
+      "And filled it all with writing that nobody knows.",
+      "writing"
+     ],
+     [
+      "Today it is kept in a library, and scholars are still looking for the key!",
+      "cover lens"
+     ]
+    ],
+    "p": {
+     "cover": [
+      "Cover",
+      "The book has about two hundred and forty pages, and some of them fold out like maps."
+     ],
+     "vellum": [
+      "Pages",
+      "Thanks to the age of the skin we know it is not a modern joke."
+     ],
+     "plant": [
+      "Strange plant",
+      "It looks like something from a garden, but botanists do not recognise most of these flowers."
+     ],
+     "stars": [
+      "Circles and stars",
+      "Perhaps it is a calendar, perhaps a map of the sky. Nobody is sure."
+     ],
+     "writing": [
+      "Unknown writing",
+      "The words repeat as they do in a real language. Is it a secret code, a lost language, or just a clever trick?"
+     ],
+     "lens": [
+      "Magnifying glass",
+      "Even the best code breakers and computers have not solved it. Perhaps it will be you!"
+     ]
+    },
+    "q": [
+     "Who can read the Voynich manuscript?",
+     "nobody, so far",
+     "every cat",
+     "only teachers",
+     "It is one of the greatest unsolved language puzzles in the world."
+    ]
+   },
+   "pl": {
+    "n": "Księga, której nikt nie przeczytał",
+    "w": "ok. 1420 · Europa",
+    "who": "nieznany autor",
+    "i": "Oto prawdziwa tajemnica! Ta książka ma około sześciuset lat i nikt jeszcze nie zdołał jej przeczytać. Nie wiadomo, kto ją napisał ani w jakim języku. Nazywa się rękopisem Wojnicza, bo w 1912 roku kupił ją Michał Wojnicz.",
+    "m": [
+     [
+      "🐄",
+      "pergamin",
+      "Karty są z cielęcej skóry. Naukowcy zbadali jej wiek: ma około sześciuset lat."
+     ],
+     [
+      "🖋️",
+      "atrament i farby",
+      "Zielone, niebieskie i brązowe farby zdobią prawie każdą stronę."
+     ]
+    ],
+    "s": [
+     [
+      "Ktoś przygotował gładkie karty pergaminu.",
+      "vellum"
+     ],
+     [
+      "Narysował rośliny, które nigdzie nie rosną.",
+      "plant"
+     ],
+     [
+      "Dodał koła, słońca i gwiazdy.",
+      "stars"
+     ],
+     [
+      "I wszystko zapełnił pismem, którego nikt nie zna.",
+      "writing"
+     ],
+     [
+      "Dziś księga leży w bibliotece, a uczeni wciąż szukają do niej klucza!",
+      "cover lens"
+     ]
+    ],
+    "p": {
+     "cover": [
+      "Okładka",
+      "Księga ma około dwustu czterdziestu stron, a niektóre rozkładają się jak mapy."
+     ],
+     "vellum": [
+      "Karty",
+      "Dzięki badaniu skóry wiemy, że to nie jest współczesny żart."
+     ],
+     "plant": [
+      "Dziwna roślina",
+      "Wygląda jak z ogrodu, ale botanicy nie rozpoznają większości tych kwiatów."
+     ],
+     "stars": [
+      "Koła i gwiazdy",
+      "Może to kalendarz, a może mapa nieba. Nikt nie jest pewien."
+     ],
+     "writing": [
+      "Nieznane pismo",
+      "Słowa powtarzają się tak jak w prawdziwym języku. Czy to szyfr, zaginiony język, czy sprytna sztuczka?"
+     ],
+     "lens": [
+      "Lupa",
+      "Nie poradzili sobie z nią nawet najlepsi łamacze szyfrów i komputery. Może uda się tobie!"
+     ]
+    },
+    "q": [
+     "Kto umie przeczytać rękopis Wojnicza?",
+     "na razie nikt",
+     "każdy kot",
+     "tylko nauczyciele",
+     "To jedna z największych nierozwiązanych zagadek językowych na świecie."
+    ]
+   }
+  },
+  {
+   "id": "quipu",
+   "sub": "lang",
+   "y": 1450,
+   "e": "🪢",
+   "bg": "#FFE9D6",
+   "svg": "<g data-p=\"main\"><path d=\"M14 54 Q150 24 286 54\" stroke-width=\"15\"/><path d=\"M14 54 Q150 24 286 54\" stroke=\"#D9A066\" stroke-width=\"9\"/></g>\n<g data-p=\"cords\"><path class=\"a-sway\" d=\"M52 50 V214 M168 40 V212 M244 48 V206\" stroke=\"#E0B184\" stroke-width=\"7\"/></g>\n<g data-p=\"colours\"><path d=\"M92 44 V204\" stroke=\"#FF6B6B\" stroke-width=\"7\"/><path d=\"M130 41 V190\" stroke=\"#5AA9EE\" stroke-width=\"7\"/><path d=\"M206 43 V196\" stroke=\"#6CC06C\" stroke-width=\"7\"/></g>\n<g data-p=\"units\"><g fill=\"#FFD43B\"><circle cx=\"92\" cy=\"176\" r=\"7\"/><circle cx=\"92\" cy=\"188\" r=\"7\"/><circle cx=\"130\" cy=\"176\" r=\"7\"/><circle cx=\"168\" cy=\"188\" r=\"7\"/><circle cx=\"206\" cy=\"176\" r=\"7\"/><circle cx=\"206\" cy=\"188\" r=\"7\"/></g></g>\n<g data-p=\"tens\"><g fill=\"#B197FC\"><circle cx=\"52\" cy=\"110\" r=\"7\"/><circle cx=\"52\" cy=\"122\" r=\"7\"/><circle cx=\"92\" cy=\"110\" r=\"7\"/><circle cx=\"168\" cy=\"110\" r=\"7\"/><circle cx=\"168\" cy=\"122\" r=\"7\"/><circle cx=\"244\" cy=\"116\" r=\"7\"/></g></g>",
+   "en": {
+    "n": "Talking knots",
+    "w": "about 1450 · Peru",
+    "who": "the Incas",
+    "i": "Can you write a message without a pen and without letters? The Incas could! They tied knots on coloured cords. Such a bundle is called a quipu. It said how much maize was in the store, or how many people lived in a village.",
+    "m": [
+     [
+      "🦙",
+      "llama and alpaca wool, and cotton",
+      "The cords were strong, light and easy to roll up in a bag."
+     ],
+     [
+      "🎨",
+      "dyes from plants",
+      "The colour of the cord was a part of the message too."
+     ]
+    ],
+    "s": [
+     [
+      "First, one thick main cord is made.",
+      "main"
+     ],
+     [
+      "Thinner cords are hung on it.",
+      "cords"
+     ],
+     [
+      "Different colours mean different things.",
+      "colours"
+     ],
+     [
+      "Knots near the bottom are ones.",
+      "units"
+     ],
+     [
+      "Knots higher up are tens, and even higher are hundreds. Ready!",
+      "tens"
+     ]
+    ],
+    "p": {
+     "main": [
+      "Main cord",
+      "It holds the whole message together, like the spine of a book."
+     ],
+     "cords": [
+      "Hanging cords",
+      "Some quipus have a few cords, and others have more than a thousand!"
+     ],
+     "colours": [
+      "Colours",
+      "One colour could mean maize, and another llamas. We have not worked out all the colours yet."
+     ],
+     "units": [
+      "Ones",
+      "Three knots down here are simply the number three."
+     ],
+     "tens": [
+      "Tens",
+      "The same knot higher up is worth ten times more. We do the same when we write numbers!"
+     ]
+    },
+    "q": [
+     "How did the Incas write numbers down?",
+     "with knots on cords",
+     "with crayons",
+     "with footprints",
+     "The kind of knot and its place on the cord showed the number."
+    ]
+   },
+   "pl": {
+    "n": "Mówiące supełki",
+    "w": "ok. 1450 · Peru",
+    "who": "Inkowie",
+    "i": "Czy da się zapisać wiadomość bez długopisu i bez liter? Inkowie umieli! Wiązali supełki na kolorowych sznurkach. Taki pęk nazywa się kipu. Mówił na przykład, ile kukurydzy jest w spichlerzu albo ilu ludzi mieszka w wiosce.",
+    "m": [
+     [
+      "🦙",
+      "wełna lam i alpak oraz bawełna",
+      "Sznurki były mocne, lekkie i dawały się zwinąć do torby."
+     ],
+     [
+      "🎨",
+      "barwniki z roślin",
+      "Kolor sznurka też był częścią wiadomości."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw powstaje jeden gruby sznur główny.",
+      "main"
+     ],
+     [
+      "Wiesza się na nim cieńsze sznurki.",
+      "cords"
+     ],
+     [
+      "Różne kolory oznaczają różne rzeczy.",
+      "colours"
+     ],
+     [
+      "Supełki na dole to jedności.",
+      "units"
+     ],
+     [
+      "Supełki wyżej to dziesiątki, a jeszcze wyżej setki. Gotowe!",
+      "tens"
+     ]
+    ],
+    "p": {
+     "main": [
+      "Sznur główny",
+      "Trzyma całą wiadomość razem, jak grzbiet książki."
+     ],
+     "cords": [
+      "Wiszące sznurki",
+      "Niektóre kipu mają kilka sznurków, a inne ponad tysiąc!"
+     ],
+     "colours": [
+      "Kolory",
+      "Jeden kolor mógł oznaczać kukurydzę, a inny lamy. Wszystkich kolorów jeszcze nie rozszyfrowaliśmy."
+     ],
+     "units": [
+      "Jedności",
+      "Trzy supełki tu na dole to po prostu liczba trzy."
+     ],
+     "tens": [
+      "Dziesiątki",
+      "Taki sam supełek wyżej jest wart dziesięć razy więcej. My też tak robimy, kiedy zapisujemy liczby!"
+     ]
+    },
+    "q": [
+     "Jak Inkowie zapisywali liczby?",
+     "supełkami na sznurkach",
+     "kredkami",
+     "śladami stóp",
+     "Liczbę pokazywał rodzaj supełka i jego miejsce na sznurku."
+    ]
+   }
+  },
+  {
+   "id": "cipherdisc",
+   "sub": "lang",
+   "y": 1467,
+   "e": "🔐",
+   "bg": "#FFF6D9",
+   "svg": "<g data-p=\"outer\"><circle cx=\"150\" cy=\"120\" r=\"106\" fill=\"#FFD77A\"/><circle cx=\"150\" cy=\"120\" r=\"80\" stroke=\"#D99A1C\"/><text x=\"150.0\" y=\"33.4\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"174.8\" y=\"36.8\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"197.8\" y=\"46.8\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"217.2\" y=\"62.6\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">D</text><text x=\"231.7\" y=\"83.1\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">E</text><text x=\"240.1\" y=\"106.7\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"241.8\" y=\"131.7\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">G</text><text x=\"236.7\" y=\"156.2\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">H</text><text x=\"225.2\" y=\"178.5\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">I</text><text x=\"208.1\" y=\"196.8\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">J</text><text x=\"186.7\" y=\"209.8\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">K</text><text x=\"162.5\" y=\"216.5\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">L</text><text x=\"137.5\" y=\"216.5\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">M</text><text x=\"113.3\" y=\"209.8\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">N</text><text x=\"91.9\" y=\"196.8\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">O</text><text x=\"74.8\" y=\"178.5\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">P</text><text x=\"63.3\" y=\"156.2\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">R</text><text x=\"58.2\" y=\"131.7\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">S</text><text x=\"59.9\" y=\"106.7\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">T</text><text x=\"68.3\" y=\"83.1\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">U</text><text x=\"82.8\" y=\"62.6\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">W</text><text x=\"102.2\" y=\"46.8\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">Y</text><text x=\"125.2\" y=\"36.8\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#6B4A12\" stroke=\"none\" text-anchor=\"middle\">Z</text></g>\n<g data-p=\"inner\"><circle cx=\"150\" cy=\"120\" r=\"78\" fill=\"#FFF0C2\"/><circle cx=\"150\" cy=\"120\" r=\"54\" stroke=\"#D99A1C\"/><text x=\"102.5\" y=\"80.3\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"116.2\" y=\"69.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"132.5\" y=\"62.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"150.0\" y=\"59.7\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">D</text><text x=\"167.5\" y=\"62.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">E</text><text x=\"183.8\" y=\"69.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"197.5\" y=\"80.3\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">G</text><text x=\"207.7\" y=\"94.8\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">H</text><text x=\"213.6\" y=\"111.5\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">I</text><text x=\"214.8\" y=\"129.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">J</text><text x=\"211.2\" y=\"146.4\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">K</text><text x=\"203.1\" y=\"162.2\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">L</text><text x=\"191.0\" y=\"175.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">M</text><text x=\"175.9\" y=\"184.3\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">N</text><text x=\"158.9\" y=\"189.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">O</text><text x=\"141.1\" y=\"189.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">P</text><text x=\"124.1\" y=\"184.3\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">R</text><text x=\"109.0\" y=\"175.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">S</text><text x=\"96.9\" y=\"162.2\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">T</text><text x=\"88.8\" y=\"146.4\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">U</text><text x=\"85.2\" y=\"129.1\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">W</text><text x=\"86.4\" y=\"111.5\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">Y</text><text x=\"92.3\" y=\"94.8\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#7C5CDB\" stroke=\"none\" text-anchor=\"middle\">Z</text></g>\n<g data-p=\"pin\"><circle cx=\"150\" cy=\"120\" r=\"12\" fill=\"#C98F5E\"/><circle cx=\"150\" cy=\"120\" r=\"4\" fill=\"#3A2E4F\"/></g>\n<g data-p=\"key\"><path class=\"a-pulse\" d=\"M150 8 L142 18 H158 Z\" fill=\"#FF6B5E\"/></g>\n<g data-p=\"letter\"><rect x=\"222\" y=\"186\" width=\"68\" height=\"44\" rx=\"5\" fill=\"#fff\"/><path d=\"M222 188 L256 212 L290 188\"/><circle cx=\"256\" cy=\"212\" r=\"8\" fill=\"#FF6B5E\"/></g>",
+   "en": {
+    "n": "Cipher disc",
+    "w": "about 1467 · Italy",
+    "who": "Leon Battista Alberti",
+    "i": "Psst! Do you want to send a secret message? Swap every letter for another one! Leon Battista Alberti, an Italian who built churches, made a clever little machine for that: two discs with the alphabet. The science of secret writing is called cryptography.",
+    "m": [
+     [
+      "🥇",
+      "metal plates",
+      "The first discs were metal, but you can make your own out of paper!"
+     ],
+     [
+      "🤫",
+      "a secret",
+      "The most important part cannot be seen. It is the key, and only you and your friend know it."
+     ]
+    ],
+    "s": [
+     [
+      "First, a big disc with the alphabet around the edge.",
+      "outer"
+     ],
+     [
+      "On top goes a smaller disc, with its own alphabet.",
+      "inner"
+     ],
+     [
+      "A pin joins them, so the small disc can turn.",
+      "pin"
+     ],
+     [
+      "You agree on a secret key: how far to turn it.",
+      "key"
+     ],
+     [
+      "Now read letters from the outside in, and the secret letter is ready!",
+      "letter"
+     ]
+    ],
+    "p": {
+     "outer": [
+      "Big disc",
+      "Here you look for the real letter of your message."
+     ],
+     "inner": [
+      "Small disc",
+      "Here you read the secret letter. The purple letters have moved by three places, so A became D!"
+     ],
+     "pin": [
+      "Pin",
+      "Turn the disc in the middle of a letter and the code changes. That is much harder to guess!"
+     ],
+     "key": [
+      "Key",
+      "Without the key your message is a pile of nonsense. With the key it takes only a moment to read."
+     ],
+     "letter": [
+      "Secret letter",
+      "Today phones do this by themselves. Every message to your grandma flies through the air in code!"
+     ]
+    },
+    "q": [
+     "What do you need to read a secret message?",
+     "the key",
+     "a loud voice",
+     "an umbrella",
+     "The key says how the letters were swapped, so you can swap them back."
+    ]
+   },
+   "pl": {
+    "n": "Tarcza szyfrująca",
+    "w": "ok. 1467 · Włochy",
+    "who": "Leon Battista Alberti",
+    "i": "Psst! Chcesz wysłać tajną wiadomość? Zamień każdą literę na inną! Leon Battista Alberti, Włoch, który budował kościoły, wymyślił do tego sprytną maszynkę: dwie tarcze z alfabetem. Nauka o tajnym pisaniu to kryptografia.",
+    "m": [
+     [
+      "🥇",
+      "metalowe krążki",
+      "Pierwsze tarcze były z metalu, ale możesz zrobić własną z papieru!"
+     ],
+     [
+      "🤫",
+      "sekret",
+      "Najważniejszej części nie widać. To klucz, który znasz tylko ty i twój przyjaciel."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw duża tarcza z alfabetem na brzegu.",
+      "outer"
+     ],
+     [
+      "Na niej mniejsza, z własnym alfabetem.",
+      "inner"
+     ],
+     [
+      "Łączy je bolec, żeby mała tarcza mogła się kręcić.",
+      "pin"
+     ],
+     [
+      "Ustalacie tajny klucz, czyli o ile ją przekręcić.",
+      "key"
+     ],
+     [
+      "Teraz czytasz litery z zewnątrz do środka i tajny list gotowy!",
+      "letter"
+     ]
+    ],
+    "p": {
+     "outer": [
+      "Duża tarcza",
+      "Tu szukasz prawdziwej litery ze swojej wiadomości."
+     ],
+     "inner": [
+      "Mała tarcza",
+      "Tu odczytujesz tajną literę. Fioletowe litery przesunęły się o trzy miejsca, więc A zmieniło się w D!"
+     ],
+     "pin": [
+      "Bolec",
+      "Jeśli przekręcisz tarczę w połowie listu, szyfr się zmieni. Wtedy dużo trudniej go odgadnąć!"
+     ],
+     "key": [
+      "Klucz",
+      "Bez klucza wiadomość to kupa bzdur. Z kluczem przeczytasz ją w chwilę."
+     ],
+     "letter": [
+      "Tajny list",
+      "Dziś telefony robią to same. Każda wiadomość do babci leci w powietrzu zaszyfrowana!"
+     ]
+    },
+    "q": [
+     "Czego potrzeba, żeby odczytać tajną wiadomość?",
+     "klucza",
+     "głośnego głosu",
+     "parasola",
+     "Klucz mówi, jak zamieniono litery, więc można je zamienić z powrotem."
+    ]
+   }
+  },
+  {
+   "id": "langtree",
+   "sub": "lang",
+   "y": 1786,
+   "e": "🌳",
+   "bg": "#E4F5E6",
+   "svg": "<g data-p=\"roots\"><path d=\"M150 206 Q120 210 96 232 M150 206 Q150 220 146 236 M150 206 Q184 210 206 232\" stroke-width=\"13\"/><path d=\"M150 206 Q120 210 96 232 M150 206 Q150 220 146 236 M150 206 Q184 210 206 232\" stroke=\"#8A5A3C\" stroke-width=\"7\"/></g>\n<g data-p=\"trunk\"><path d=\"M134 214 Q142 170 136 140 H164 Q158 170 166 214 Z\" fill=\"#B9774A\"/></g>\n<g data-p=\"slavic\"><path d=\"M140 146 Q100 130 60 138\" stroke=\"#B9774A\" stroke-width=\"9\"/><rect x=\"15.0\" y=\"123\" width=\"50\" height=\"25\" rx=\"12\" fill=\"#FFB3C7\" stroke-width=\"2\"/><text x=\"40\" y=\"141\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">matka</text><rect x=\"39.0\" y=\"95\" width=\"50\" height=\"25\" rx=\"12\" fill=\"#FFC9D8\" stroke-width=\"2\"/><text x=\"64\" y=\"113\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">мать</text><rect x=\"59.0\" y=\"151\" width=\"50\" height=\"25\" rx=\"12\" fill=\"#FFC9D8\" stroke-width=\"2\"/><text x=\"84\" y=\"169\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">máma</text></g>\n<g data-p=\"germanic\"><path d=\"M148 142 Q136 90 128 60\" stroke=\"#B9774A\" stroke-width=\"9\"/><rect x=\"70.0\" y=\"53\" width=\"56\" height=\"25\" rx=\"12\" fill=\"#BFE0FF\" stroke-width=\"2\"/><text x=\"98\" y=\"71\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">mother</text><rect x=\"100.0\" y=\"21\" width=\"56\" height=\"25\" rx=\"12\" fill=\"#A8D2FF\" stroke-width=\"2\"/><text x=\"128\" y=\"39\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">Mutter</text></g>\n<g data-p=\"romance\"><path d=\"M156 142 Q176 96 200 70\" stroke=\"#B9774A\" stroke-width=\"9\"/><rect x=\"157.0\" y=\"41\" width=\"50\" height=\"25\" rx=\"12\" fill=\"#FFE08A\" stroke-width=\"2\"/><text x=\"182\" y=\"59\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">madre</text><rect x=\"205.0\" y=\"65\" width=\"50\" height=\"25\" rx=\"12\" fill=\"#FFEBAF\" stroke-width=\"2\"/><text x=\"230\" y=\"83\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">mère</text></g>\n<g data-p=\"indian\"><path d=\"M160 148 Q204 136 244 146\" stroke=\"#B9774A\" stroke-width=\"9\"/><rect x=\"237.0\" y=\"123\" width=\"50\" height=\"25\" rx=\"12\" fill=\"#C9B8F2\" stroke-width=\"2\"/><text x=\"262\" y=\"141\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">mātā</text><rect x=\"199.0\" y=\"153\" width=\"54\" height=\"25\" rx=\"12\" fill=\"#DACDF8\" stroke-width=\"2\"/><text x=\"226\" y=\"171\" font-size=\"13\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">mādar</text></g>",
+   "en": {
+    "n": "Family tree of languages",
+    "w": "1786 · India",
+    "who": "William Jones",
+    "i": "Languages have families, just like people! Say mother in Polish: matka. In German: Mutter. In Spanish: madre. In Hindi: mata. Sounds alike, doesn't it? In 1786 William Jones, a judge in India, said that such languages must have had one great-great-grandmother.",
+    "m": [
+     [
+      "👂",
+      "sounds",
+      "Scholars compare words and listen to how sounds changed over thousands of years."
+     ],
+     [
+      "📜",
+      "old texts",
+      "Old books and stones show what people used to say long ago."
+     ]
+    ],
+    "s": [
+     [
+      "A very long time ago, about six thousand years, there was one old language.",
+      "roots"
+     ],
+     [
+      "The people who spoke it wandered off to different parts of the world.",
+      "trunk"
+     ],
+     [
+      "In one place it changed into Polish, Czech and Russian.",
+      "slavic"
+     ],
+     [
+      "In others into English and German, and into Spanish and French.",
+      "germanic romance"
+     ],
+     [
+      "And far away into Hindi and Persian. They are all cousins!",
+      "indian"
+     ]
+    ],
+    "p": {
+     "roots": [
+      "Old language",
+      "Nobody wrote it down. Scholars work it out from its children, like detectives!"
+     ],
+     "trunk": [
+      "Trunk",
+      "Languages never stand still. Your grandparents used words that you do not use, and the other way round."
+     ],
+     "slavic": [
+      "Slavic branch",
+      "Polish, Czech, Slovak, Ukrainian and Russian are close sisters. That is why you can understand a little bit of each."
+     ],
+     "germanic": [
+      "Germanic branch",
+      "English, German, Dutch and Swedish live here."
+     ],
+     "romance": [
+      "Romance branch",
+      "Spanish, French and Italian are daughters of Latin, the language of the ancient Romans."
+     ],
+     "indian": [
+      "Far away cousins",
+      "Hindi and Persian are far away, but they belong to the same family. Hungarian and Finnish are from a completely different one!"
+     ]
+    },
+    "q": [
+     "Why do matka, mother and madre sound alike?",
+     "these languages are related",
+     "they were copied from a phone",
+     "all mothers look the same",
+     "They come from one very old language, so they are like cousins."
+    ]
+   },
+   "pl": {
+    "n": "Drzewo języków",
+    "w": "1786 · Indie",
+    "who": "William Jones",
+    "i": "Języki mają rodziny, zupełnie jak ludzie! Po polsku matka. Po niemiecku Mutter. Po hiszpańsku madre. W języku hindi mata. Podobne, prawda? W 1786 roku William Jones, sędzia w Indiach, powiedział, że takie języki musiały mieć jedną praprababcię.",
+    "m": [
+     [
+      "👂",
+      "dźwięki",
+      "Uczeni porównują słowa i sprawdzają, jak dźwięki zmieniały się przez tysiące lat."
+     ],
+     [
+      "📜",
+      "stare teksty",
+      "Dawne księgi i kamienie pokazują, jak ludzie mówili przed wiekami."
+     ]
+    ],
+    "s": [
+     [
+      "Bardzo dawno, około sześciu tysięcy lat temu, był jeden stary język.",
+      "roots"
+     ],
+     [
+      "Ludzie, którzy nim mówili, rozeszli się w różne strony świata.",
+      "trunk"
+     ],
+     [
+      "W jednym miejscu zmienił się w polski, czeski i rosyjski.",
+      "slavic"
+     ],
+     [
+      "W innych w angielski i niemiecki oraz w hiszpański i francuski.",
+      "germanic romance"
+     ],
+     [
+      "A daleko stąd w hindi i perski. Wszystkie są kuzynami!",
+      "indian"
+     ]
+    ],
+    "p": {
+     "roots": [
+      "Stary język",
+      "Nikt go nie zapisał. Uczeni odtwarzają go z języków, które z niego powstały, jak detektywi!"
+     ],
+     "trunk": [
+      "Pień",
+      "Język nigdy nie stoi w miejscu. Dziadkowie używali słów, których ty nie używasz, i odwrotnie."
+     ],
+     "slavic": [
+      "Gałąź słowiańska",
+      "Polski, czeski, słowacki, ukraiński i rosyjski to bliskie siostry. Dlatego z każdego trochę zrozumiesz."
+     ],
+     "germanic": [
+      "Gałąź germańska",
+      "Tu mieszkają angielski, niemiecki, niderlandzki i szwedzki."
+     ],
+     "romance": [
+      "Gałąź romańska",
+      "Hiszpański, francuski i włoski to córki łaciny, czyli języka starożytnych Rzymian."
+     ],
+     "indian": [
+      "Dalecy kuzyni",
+      "Hindi i perski są daleko, ale należą do tej samej rodziny. A węgierski i fiński są z zupełnie innej!"
+     ]
+    },
+    "q": [
+     "Dlaczego matka, mother i madre brzmią podobnie?",
+     "te języki są spokrewnione",
+     "ktoś je przepisał z telefonu",
+     "wszystkie mamy wyglądają tak samo",
+     "Pochodzą od jednego bardzo starego języka, więc są jak kuzyni."
+    ]
+   }
+  },
+  {
+   "id": "signlang",
+   "sub": "lang",
+   "y": 1817,
+   "e": "🤟",
+   "bg": "#E0F1FF",
+   "svg": "<g data-p=\"place\"><path d=\"M84 236 Q82 166 150 162 Q218 166 216 236 Z\" fill=\"#FFD77A\"/></g>\n<g data-p=\"face\"><circle cx=\"150\" cy=\"86\" r=\"52\" fill=\"#FFDCC8\"/><path d=\"M98 84 Q98 30 150 30 Q202 30 202 84 Q184 56 150 58 Q116 56 98 84 Z\" fill=\"#7A4B33\"/><circle cx=\"132\" cy=\"88\" r=\"6\" fill=\"#3A2E4F\"/><circle cx=\"168\" cy=\"88\" r=\"6\" fill=\"#3A2E4F\"/><path d=\"M120 72 Q130 64 140 72 M160 72 Q170 64 180 72\" stroke=\"#7A4B33\" stroke-width=\"5\"/><path d=\"M134 106 Q150 124 166 106 Z\" fill=\"#C2476A\"/></g>\n<g data-p=\"shape\"><g class=\"a-wig\"><path d=\"M212 142 V100 M226 138 V90 M240 138 V94 M253 142 V106 M214 160 L196 142\" stroke-width=\"17\"/><path d=\"M206 150 Q206 136 226 134 H246 Q260 136 258 160 Q254 190 232 190 Q212 188 206 150 Z\" fill=\"#FFDCC8\"/><path d=\"M214 160 L196 142 M212 138 V100 M226 138 V90 M240 138 V94 M253 142 V106\" stroke=\"#FFDCC8\" stroke-width=\"11\"/></g></g>\n<g data-p=\"other\"><path d=\"M44 158 Q42 142 62 140 H92 Q108 144 104 166 Q98 188 72 186 Q48 184 44 158 Z\" fill=\"#FFDCC8\"/><path d=\"M60 142 V160 M74 141 V160 M88 143 V160\"/></g>\n<g data-p=\"move\"><path class=\"a-pulse\" d=\"M272 92 Q288 116 274 142 M280 78 Q302 114 284 152\" stroke=\"#7C5CDB\" stroke-width=\"5\"/></g>",
+   "en": {
+    "n": "Sign language",
+    "w": "1817 · Warsaw",
+    "who": "Deaf people, and the teacher Jakub Falkowski",
+    "i": "You can talk without a single sound! Deaf people speak with their hands, faces and whole bodies. In 1817 Jakub Falkowski opened a school for deaf children in Warsaw, after he had taught a boy called Piotr. There, among the pupils, Polish Sign Language grew.",
+    "m": [
+     [
+      "👐",
+      "hands",
+      "They show words. But hands alone are not enough!"
+     ],
+     [
+      "😮",
+      "face",
+      "Raised eyebrows can turn a sentence into a question."
+     ],
+     [
+      "👀",
+      "eyes",
+      "We listen to sign language with our eyes."
+     ]
+    ],
+    "s": [
+     [
+      "A sign begins with the shape of the hand: flat, a fist, or one finger.",
+      "shape"
+     ],
+     [
+      "The place matters: by the head, by the heart, or in front of you.",
+      "place"
+     ],
+     [
+      "Then comes the movement.",
+      "move"
+     ],
+     [
+      "Sometimes both hands work together.",
+      "other"
+     ],
+     [
+      "And the face adds feelings and questions. Now you are talking!",
+      "face"
+     ]
+    ],
+    "p": {
+     "place": [
+      "Place",
+      "The same hand in a different place can be a completely different word."
+     ],
+     "face": [
+      "Face",
+      "The face is a part of the grammar! Without it, signing sounds like talking in one flat voice."
+     ],
+     "shape": [
+      "Hand shape",
+      "Change one finger and you may say something else, just as cat changes into hat when you change one sound."
+     ],
+     "other": [
+      "Second hand",
+      "Sometimes it helps, and sometimes it is like a table for the first hand."
+     ],
+     "move": [
+      "Movement",
+      "You can sign big, small, quickly or softly. You can even whisper or tell jokes and poems!"
+     ]
+    },
+    "q": [
+     "Is there one sign language for the whole world?",
+     "no, there are many different ones",
+     "yes, exactly one",
+     "only on Sundays",
+     "Polish, British and American Sign Language are all different. Each one grew among Deaf people in its own place."
+    ]
+   },
+   "pl": {
+    "n": "Język migowy",
+    "w": "1817 · Warszawa",
+    "who": "osoby Głuche i nauczyciel Jakub Falkowski",
+    "i": "Można rozmawiać bez ani jednego dźwięku! Osoby Głuche mówią rękami, twarzą i całym ciałem. W 1817 roku Jakub Falkowski otworzył w Warszawie szkołę dla głuchych dzieci. Wcześniej uczył chłopca o imieniu Piotr. To tam, wśród uczniów, rozwinął się polski język migowy.",
+    "m": [
+     [
+      "👐",
+      "ręce",
+      "Pokazują słowa. Ale same ręce nie wystarczą!"
+     ],
+     [
+      "😮",
+      "twarz",
+      "Uniesione brwi potrafią zmienić zdanie w pytanie."
+     ],
+     [
+      "👀",
+      "oczy",
+      "Języka migowego słuchamy oczami."
+     ]
+    ],
+    "s": [
+     [
+      "Znak zaczyna się od kształtu dłoni: płaska, pięść albo jeden palec.",
+      "shape"
+     ],
+     [
+      "Ważne jest miejsce: przy głowie, przy sercu albo przed sobą.",
+      "place"
+     ],
+     [
+      "Potem jest ruch.",
+      "move"
+     ],
+     [
+      "Czasem pracują obie ręce naraz.",
+      "other"
+     ],
+     [
+      "A twarz dodaje uczucia i pytania. I już rozmawiasz!",
+      "face"
+     ]
+    ],
+    "p": {
+     "place": [
+      "Miejsce",
+      "Ta sama dłoń w innym miejscu może być zupełnie innym słowem."
+     ],
+     "face": [
+      "Twarz",
+      "Twarz to część gramatyki! Bez niej miganie jest jak mówienie jednym, płaskim głosem."
+     ],
+     "shape": [
+      "Kształt dłoni",
+      "Zmień jeden palec, a możesz powiedzieć coś innego, tak jak kot zmienia się w lot, kiedy zmienisz jedną głoskę."
+     ],
+     "other": [
+      "Druga ręka",
+      "Czasem pomaga, a czasem jest jak stolik dla pierwszej."
+     ],
+     "move": [
+      "Ruch",
+      "Można migać szeroko, drobno, szybko albo delikatnie. Można nawet szeptać, żartować i układać wiersze!"
+     ]
+    },
+    "q": [
+     "Czy na całym świecie jest jeden język migowy?",
+     "nie, jest wiele różnych",
+     "tak, dokładnie jeden",
+     "tylko w niedziele",
+     "Polski, brytyjski i amerykański język migowy są różne. Każdy powstał wśród Głuchych w swoim kraju."
+    ]
+   }
+  },
+  {
+   "id": "braillecity",
+   "sub": "lang",
+   "y": 1829,
+   "e": "🔵",
+   "bg": "#EAF3FF",
+   "svg": "<g data-p=\"abc\"><rect x=\"14\" y=\"16\" width=\"142\" height=\"84\" rx=\"14\" fill=\"#FFF3D0\"/><circle cx=\"34\" cy=\"32\" r=\"5.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"34\" cy=\"45\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"34\" cy=\"58\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"47\" cy=\"32\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"47\" cy=\"45\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"47\" cy=\"58\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"78\" cy=\"32\" r=\"5.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"78\" cy=\"45\" r=\"5.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"78\" cy=\"58\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"91\" cy=\"32\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"91\" cy=\"45\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"91\" cy=\"58\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"122\" cy=\"32\" r=\"5.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"122\" cy=\"45\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"122\" cy=\"58\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"135\" cy=\"32\" r=\"5.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"135\" cy=\"45\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"135\" cy=\"58\" r=\"2.8\" fill=\"#D9D3EA\" stroke=\"none\"/><text x=\"40\" y=\"92\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">a</text><text x=\"84\" y=\"92\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">b</text><text x=\"128\" y=\"92\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">c</text></g>\n<g data-p=\"lift\"><rect x=\"176\" y=\"14\" width=\"62\" height=\"108\" rx=\"12\" fill=\"#C9D3E6\"/><circle cx=\"196\" cy=\"42\" r=\"15\" fill=\"#fff\"/><circle cx=\"196\" cy=\"88\" r=\"15\" fill=\"#FFE27A\"/><text x=\"196\" y=\"48\" font-size=\"17\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">2</text><text x=\"196\" y=\"94\" font-size=\"17\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">1</text></g>\n<g data-p=\"number\"><circle cx=\"216\" cy=\"32\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"216\" cy=\"39\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"216\" cy=\"46\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"223\" cy=\"32\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"223\" cy=\"39\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"223\" cy=\"46\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"228\" cy=\"32\" r=\"2.6\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"228\" cy=\"37\" r=\"2.6\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"228\" cy=\"42\" r=\"1.4\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"233\" cy=\"32\" r=\"1.4\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"233\" cy=\"37\" r=\"1.4\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"233\" cy=\"42\" r=\"1.4\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"216\" cy=\"78\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"216\" cy=\"85\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"216\" cy=\"92\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"223\" cy=\"78\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"223\" cy=\"85\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"223\" cy=\"92\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"228\" cy=\"78\" r=\"2.6\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"228\" cy=\"83\" r=\"1.4\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"228\" cy=\"88\" r=\"1.4\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"233\" cy=\"78\" r=\"1.4\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"233\" cy=\"83\" r=\"1.4\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"233\" cy=\"88\" r=\"1.4\" fill=\"#D9D3EA\" stroke=\"none\"/></g>\n<g data-p=\"medicine\"><path d=\"M30 134 L50 120 H142 L122 134 Z\" fill=\"#FFC9D8\"/><path d=\"M122 134 L142 120 V196 L122 214 Z\" fill=\"#F29DB6\"/><rect x=\"30\" y=\"134\" width=\"92\" height=\"80\" fill=\"#FFE3EB\"/><path d=\"M76 146 V166 M66 156 H86\" stroke=\"#FF6B7F\" stroke-width=\"7\"/><circle cx=\"42\" cy=\"182\" r=\"3.4\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"42\" cy=\"191\" r=\"3.4\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"42\" cy=\"200\" r=\"3.4\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"51\" cy=\"182\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"51\" cy=\"191\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"51\" cy=\"200\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"66\" cy=\"182\" r=\"3.4\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"66\" cy=\"191\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"66\" cy=\"200\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"75\" cy=\"182\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"75\" cy=\"191\" r=\"3.4\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"75\" cy=\"200\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"90\" cy=\"182\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"90\" cy=\"191\" r=\"3.4\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"90\" cy=\"200\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"99\" cy=\"182\" r=\"3.4\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"99\" cy=\"191\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"99\" cy=\"200\" r=\"1.9\" fill=\"#D9D3EA\" stroke=\"none\"/></g>\n<g data-p=\"display\"><rect x=\"160\" y=\"146\" width=\"128\" height=\"74\" rx=\"12\" fill=\"#5B5F7D\"/><rect x=\"170\" y=\"158\" width=\"108\" height=\"28\" rx=\"6\" fill=\"#EEF1FA\"/><g class=\"a-key\"><circle cx=\"178\" cy=\"164\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"178\" cy=\"172\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"178\" cy=\"180\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"186\" cy=\"164\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"186\" cy=\"172\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"186\" cy=\"180\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"200\" cy=\"164\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"200\" cy=\"172\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"200\" cy=\"180\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"208\" cy=\"164\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"208\" cy=\"172\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"208\" cy=\"180\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"222\" cy=\"164\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"222\" cy=\"172\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"222\" cy=\"180\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"230\" cy=\"164\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"230\" cy=\"172\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"230\" cy=\"180\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"244\" cy=\"164\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"244\" cy=\"172\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"244\" cy=\"180\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/><circle cx=\"252\" cy=\"164\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"252\" cy=\"172\" r=\"3.0\" fill=\"#7C5CDB\" stroke=\"none\"/><circle cx=\"252\" cy=\"180\" r=\"1.7\" fill=\"#D9D3EA\" stroke=\"none\"/></g><path d=\"M176 204 H272\" stroke=\"#C9D3E6\" stroke-width=\"8\" stroke-dasharray=\"14 8\"/></g>",
+   "en": {
+    "n": "Braille around us",
+    "w": "1829 · France",
+    "who": "Louis Braille",
+    "i": "Run your finger over the buttons in a lift. Can you feel the dots? That is braille, writing for fingers! Louis Braille, who could not see, published his alphabet in 1829. Braille is not a language. It is an alphabet, and you can write Polish, English or even music with it.",
+    "m": [
+     [
+      "⚫",
+      "six dots",
+      "Just six dots give sixty-three different patterns. That is enough for letters, numbers and notes."
+     ],
+     [
+      "👆",
+      "fingertips",
+      "The skin on your fingertips is very sensitive, so it can feel each tiny bump."
+     ]
+    ],
+    "s": [
+     [
+      "The alphabet begins simply: A is one dot, B is two dots.",
+      "abc"
+     ],
+     [
+      "The first ten letters are also numbers, if you put a special sign in front.",
+      "number"
+     ],
+     [
+      "Now you can find the right floor in a lift.",
+      "lift"
+     ],
+     [
+      "You can recognise a box of medicine.",
+      "medicine"
+     ],
+     [
+      "And read messages on a small display where the dots jump up and down!",
+      "display"
+     ]
+    ],
+    "p": {
+     "abc": [
+      "Letters A, B, C",
+      "Each letter lives in a little house with six places. A has one dot at the top on the left."
+     ],
+     "lift": [
+      "Lift",
+      "Next time look for the dots beside the buttons. They help people who cannot see to travel on their own."
+     ],
+     "number": [
+      "Number sign",
+      "This special sign says: watch out, a number is coming! After it, A means one and B means two."
+     ],
+     "medicine": [
+      "Medicine box",
+      "The name is written in dots, so nobody takes the wrong medicine. You can check it on a box at home with a grown-up."
+     ],
+     "display": [
+      "Braille display",
+      "Tiny pins pop up and make letters. So people who are blind can read messages and books from a phone."
+     ]
+    },
+    "q": [
+     "Is braille a language?",
+     "no, it is an alphabet made of dots",
+     "yes, people speak it in France",
+     "it is a kind of dance",
+     "You can write many languages in braille: Polish, English, Japanese, and music too."
+    ]
+   },
+   "pl": {
+    "n": "Brajl wokół nas",
+    "w": "1829 · Francja",
+    "who": "Louis Braille",
+    "i": "Przesuń palcem po przyciskach w windzie. Czujesz kropki? To brajl, czyli pismo dla palców! Louis Braille, który nie widział, ogłosił swój alfabet w 1829 roku. Brajl to nie język, tylko alfabet. Można nim pisać po polsku, po angielsku, a nawet zapisywać muzykę.",
+    "m": [
+     [
+      "⚫",
+      "sześć kropek",
+      "Tylko sześć kropek daje sześćdziesiąt trzy różne wzory. To wystarczy na litery, cyfry i nuty."
+     ],
+     [
+      "👆",
+      "opuszki palców",
+      "Skóra na opuszkach jest bardzo czuła, więc wyczuwa każdą malutką wypukłość."
+     ]
+    ],
+    "s": [
+     [
+      "Alfabet zaczyna się prosto: A to jedna kropka, a B to dwie.",
+      "abc"
+     ],
+     [
+      "Pierwsze dziesięć liter to też cyfry, jeśli postawi się przed nimi specjalny znak.",
+      "number"
+     ],
+     [
+      "Teraz znajdziesz właściwe piętro w windzie.",
+      "lift"
+     ],
+     [
+      "Rozpoznasz pudełko z lekiem.",
+      "medicine"
+     ],
+     [
+      "I przeczytasz wiadomość na wyświetlaczu, w którym kropki wyskakują i się chowają!",
+      "display"
+     ]
+    ],
+    "p": {
+     "abc": [
+      "Litery A, B, C",
+      "Każda litera mieszka w domku z sześcioma miejscami. A ma jedną kropkę, na górze po lewej."
+     ],
+     "lift": [
+      "Winda",
+      "Następnym razem poszukaj kropek obok przycisków. Dzięki nim osoby niewidome mogą podróżować same."
+     ],
+     "number": [
+      "Znak liczby",
+      "Ten specjalny znak mówi: uwaga, teraz będzie cyfra! Po nim A oznacza jeden, a B dwa."
+     ],
+     "medicine": [
+      "Pudełko z lekiem",
+      "Nazwa jest zapisana kropkami, żeby nikt nie pomylił leków. Sprawdź to w domu razem z dorosłym."
+     ],
+     "display": [
+      "Wyświetlacz brajlowski",
+      "Malutkie bolce wysuwają się i układają w litery. Dzięki temu osoby niewidome czytają wiadomości i książki z telefonu."
+     ]
+    },
+    "q": [
+     "Czy brajl to język?",
+     "nie, to alfabet z kropek",
+     "tak, mówi się nim we Francji",
+     "to rodzaj tańca",
+     "Brajlem można pisać w wielu językach: po polsku, angielsku, japońsku, a nawet zapisać muzykę."
+    ]
+   }
+  },
+  {
+   "id": "morse",
+   "sub": "lang",
+   "y": 1844,
+   "e": "📡",
+   "bg": "#FFF0E3",
+   "svg": "<g data-p=\"base\"><rect x=\"34\" y=\"186\" width=\"160\" height=\"26\" rx=\"8\" fill=\"#B9774A\"/></g>\n<g data-p=\"key\"><g class=\"a-key\"><path d=\"M62 168 H166\" stroke-width=\"13\"/><path d=\"M62 168 H166\" stroke=\"#FFD43B\" stroke-width=\"7\"/><ellipse cx=\"62\" cy=\"150\" rx=\"22\" ry=\"9\" fill=\"#3A2E4F\"/><path d=\"M62 158 V168\" stroke-width=\"7\"/></g><path d=\"M120 186 V170 M150 186 V170\" stroke-width=\"7\"/></g>\n<g data-p=\"wire\"><path d=\"M194 198 Q232 200 236 150 V60 M236 60 H292 M236 60 H150\" stroke-width=\"4\"/><path d=\"M236 216 V34\" stroke-width=\"11\"/><path d=\"M236 216 V34\" stroke=\"#C98F5E\" stroke-width=\"6\"/><path d=\"M214 52 H258\" stroke-width=\"8\"/></g>\n<g data-p=\"tape\"><path d=\"M12 78 H206 V112 H12 Z\" fill=\"#FFFBEF\"/><path d=\"M206 78 Q222 84 206 95 Q222 102 206 112\"/></g>\n<g data-p=\"dots\"><g fill=\"#7C5CDB\" stroke=\"none\"><circle cx=\"34\" cy=\"95\" r=\"6\"/><circle cx=\"50\" cy=\"95\" r=\"6\"/><circle cx=\"66\" cy=\"95\" r=\"6\"/><circle cx=\"162\" cy=\"95\" r=\"6\"/><circle cx=\"178\" cy=\"95\" r=\"6\"/><circle cx=\"194\" cy=\"95\" r=\"6\"/></g></g>\n<g data-p=\"dashes\"><path d=\"M86 95 H98 M110 95 H122 M134 95 H146\" stroke=\"#FF6B7F\" stroke-width=\"10\"/></g>",
+   "en": {
+    "n": "Morse code",
+    "w": "1844 · USA",
+    "who": "Samuel Morse and Alfred Vail",
+    "i": "Beep, beep, beeeep! How do you send letters along a wire, if a wire can only be on or off? Samuel Morse and Alfred Vail used short and long signals: dots and dashes. In 1844 the first message flew from Washington to Baltimore in a moment. A horse needed hours!",
+    "m": [
+     [
+      "⚡",
+      "electricity",
+      "The key switches the current on and off, and the signal runs along the wire."
+     ],
+     [
+      "🔦",
+      "anything that blinks or beeps",
+      "You can also send Morse code with a torch, a whistle, or by tapping on a table."
+     ]
+    ],
+    "s": [
+     [
+      "A metal key is fixed to a wooden board.",
+      "base key"
+     ],
+     [
+      "A long wire runs from town to town on poles.",
+      "wire"
+     ],
+     [
+      "A short press is a dot.",
+      "dots"
+     ],
+     [
+      "A long press is a dash.",
+      "dashes"
+     ],
+     [
+      "At the other end a machine marks them on a paper tape. A message has arrived!",
+      "tape"
+     ]
+    ],
+    "p": {
+     "base": [
+      "Board",
+      "It had to be heavy, so the key would not jump about while tapping."
+     ],
+     "key": [
+      "Key",
+      "A good telegraph operator tapped more than twenty words a minute."
+     ],
+     "wire": [
+      "Wire",
+      "Soon wires ran even along the bottom of the ocean. The world suddenly got smaller!"
+     ],
+     "tape": [
+      "Paper tape",
+      "Here it says S O S: three short, three long, three short. It is the call for help that the whole world knows."
+     ],
+     "dots": [
+      "Dots",
+      "The letter E is just one dot, because it is the one we use most often in English. Clever!"
+     ],
+     "dashes": [
+      "Dashes",
+      "A dash lasts as long as three dots. Three dashes are the letter O."
+     ]
+    },
+    "q": [
+     "What is Morse code made of?",
+     "short and long signals",
+     "sweet and salty ones",
+     "red and green apples",
+     "Every letter is a different pattern of dots and dashes."
+    ]
+   },
+   "pl": {
+    "n": "Alfabet Morse’a",
+    "w": "1844 · USA",
+    "who": "Samuel Morse i Alfred Vail",
+    "i": "Pi, pi, piiii! Jak wysłać litery kablem, skoro prąd w kablu albo płynie, albo nie? Samuel Morse i Alfred Vail użyli krótkich i długich sygnałów, czyli kropek i kresek. W 1844 roku pierwsza wiadomość w jednej chwili przeleciała z Waszyngtonu do Baltimore. Koń potrzebował wielu godzin!",
+    "m": [
+     [
+      "⚡",
+      "prąd",
+      "Klucz włącza i wyłącza prąd, a sygnał biegnie kablem."
+     ],
+     [
+      "🔦",
+      "wszystko, co błyska albo piszczy",
+      "Morsem można też nadawać latarką, gwizdkiem albo stukaniem w stół."
+     ]
+    ],
+    "s": [
+     [
+      "Do drewnianej deski mocuje się metalowy klucz.",
+      "base key"
+     ],
+     [
+      "Długi drut biegnie na słupach od miasta do miasta.",
+      "wire"
+     ],
+     [
+      "Krótkie naciśnięcie to kropka.",
+      "dots"
+     ],
+     [
+      "Długie naciśnięcie to kreska.",
+      "dashes"
+     ],
+     [
+      "Na drugim końcu maszyna zaznacza je na papierowej taśmie. Przyszła wiadomość!",
+      "tape"
+     ]
+    ],
+    "p": {
+     "base": [
+      "Deska",
+      "Musiała być ciężka, żeby klucz nie skakał przy stukaniu."
+     ],
+     "key": [
+      "Klucz",
+      "Dobry telegrafista wystukiwał ponad dwadzieścia słów na minutę."
+     ],
+     "wire": [
+      "Drut",
+      "Wkrótce kable leżały nawet na dnie oceanu. Świat nagle zrobił się mniejszy!"
+     ],
+     "tape": [
+      "Papierowa taśma",
+      "Tu jest napisane S O S: trzy krótkie, trzy długie, trzy krótkie. To wołanie o pomoc zna cały świat."
+     ],
+     "dots": [
+      "Kropki",
+      "Litera E to tylko jedna kropka, bo po angielsku używa się jej najczęściej. Sprytne!"
+     ],
+     "dashes": [
+      "Kreski",
+      "Kreska trwa tyle, co trzy kropki. Trzy kreski to litera O."
+     ]
+    },
+    "q": [
+     "Z czego składa się alfabet Morse’a?",
+     "z krótkich i długich sygnałów",
+     "ze słodkich i słonych",
+     "z czerwonych i zielonych jabłek",
+     "Każda litera to inny układ kropek i kresek."
+    ]
+   }
+  },
+  {
+   "id": "esperanto",
+   "sub": "lang",
+   "y": 1887,
+   "e": "💚",
+   "bg": "#E3F7E6",
+   "svg": "<g data-p=\"star\"><path class=\"a-tw\" d=\"M150 10 L164 48 L204 50 L172 74 L184 112 L150 90 L116 112 L128 74 L96 50 L136 48 Z\" fill=\"#4CB96B\"/></g>\n<g data-p=\"opposite\"><rect x=\"12\" y=\"126\" width=\"62\" height=\"48\" rx=\"10\" fill=\"#FFB3C7\"/><text x=\"43.0\" y=\"159\" font-size=\"24\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">mal</text></g>\n<g data-p=\"root\"><rect x=\"76\" y=\"126\" width=\"62\" height=\"48\" rx=\"10\" fill=\"#FFE08A\"/><text x=\"107.0\" y=\"159\" font-size=\"24\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">san</text></g>\n<g data-p=\"person\"><rect x=\"140\" y=\"126\" width=\"48\" height=\"48\" rx=\"10\" fill=\"#BFE0FF\"/><text x=\"164.0\" y=\"159\" font-size=\"24\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">ul</text></g>\n<g data-p=\"where\"><rect x=\"190\" y=\"126\" width=\"46\" height=\"48\" rx=\"10\" fill=\"#C9B8F2\"/><text x=\"213.0\" y=\"159\" font-size=\"24\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">ej</text></g>\n<g data-p=\"noun\"><rect x=\"238\" y=\"126\" width=\"44\" height=\"48\" rx=\"10\" fill=\"#FFC48A\"/><text x=\"260.0\" y=\"159\" font-size=\"24\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">o</text></g>\n<g data-p=\"house\"><path d=\"M112 232 V204 L150 186 L188 204 V232 Z\" fill=\"#fff\"/><path d=\"M150 204 V222 M141 213 H159\" stroke=\"#FF6B6B\" stroke-width=\"7\"/></g>",
+   "en": {
+    "n": "Esperanto",
+    "w": "1887 · Warsaw",
+    "who": "Ludwik Zamenhof",
+    "i": "Could one person invent a whole language? Yes! Ludwik Zamenhof grew up in Białystok, where people spoke Polish, Russian, Yiddish and German, and often could not understand each other. So he made up an easy language for everybody. Esperanto means: one who hopes.",
+    "m": [
+     [
+      "🧱",
+      "small building blocks",
+      "New words are made from ready pieces, like from toy bricks."
+     ],
+     [
+      "📏",
+      "simple rules",
+      "There were only sixteen rules, and no exceptions at all!"
+     ]
+    ],
+    "s": [
+     [
+      "Take the block san. It means healthy.",
+      "root"
+     ],
+     [
+      "Add mal in front, and it turns into the opposite: ill.",
+      "opposite"
+     ],
+     [
+      "Add ul, and you have a person: an ill person.",
+      "person"
+     ],
+     [
+      "Add ej, and it is a place.",
+      "where"
+     ],
+     [
+      "Put o at the end, because it is a thing. Malsanulejo is a hospital!",
+      "noun house star"
+     ]
+    ],
+    "p": {
+     "star": [
+      "Green star",
+      "It is the sign of Esperanto. Green is for hope, and the five points are for five continents."
+     ],
+     "opposite": [
+      "mal",
+      "A magic block! Bona is good, and malbona is bad. Granda is big, so what is malgranda? Small!"
+     ],
+     "root": [
+      "san",
+      "This is the heart of the word. All the other blocks are added to it."
+     ],
+     "person": [
+      "ul",
+      "It means somebody. Juna is young, and a junulo is a young person."
+     ],
+     "where": [
+      "ej",
+      "It means a place. Lerni is to learn, and lernejo is a school."
+     ],
+     "noun": [
+      "o",
+      "Every thing ends in o: domo is a house, hundo is a dog, and amo is love. Always!"
+     ],
+     "house": [
+      "Hospital",
+      "Letter by letter: a place for people who are the opposite of healthy. And you have understood a long word in a foreign language!"
+     ]
+    },
+    "q": [
+     "Granda means big. What does malgranda mean?",
+     "small",
+     "very big",
+     "grandma",
+     "The block mal turns a word into its opposite."
+    ]
+   },
+   "pl": {
+    "n": "Esperanto",
+    "w": "1887 · Warszawa",
+    "who": "Ludwik Zamenhof",
+    "i": "Czy jeden człowiek może wymyślić cały język? Tak! Ludwik Zamenhof dorastał w Białymstoku, gdzie ludzie mówili po polsku, rosyjsku, niemiecku i w jidysz, i często nie mogli się dogadać. Dlatego wymyślił łatwy język dla wszystkich. Esperanto znaczy: ten, kto ma nadzieję.",
+    "m": [
+     [
+      "🧱",
+      "małe klocki",
+      "Nowe słowa składa się z gotowych kawałków, jak z klocków."
+     ],
+     [
+      "📏",
+      "proste zasady",
+      "Było ich tylko szesnaście i żadnych wyjątków!"
+     ]
+    ],
+    "s": [
+     [
+      "Weź klocek san. Znaczy: zdrowy.",
+      "root"
+     ],
+     [
+      "Dodaj z przodu mal, a zmieni się w przeciwieństwo: chory.",
+      "opposite"
+     ],
+     [
+      "Dodaj ul i masz osobę: chorego.",
+      "person"
+     ],
+     [
+      "Dodaj ej, a będzie to miejsce.",
+      "where"
+     ],
+     [
+      "Na końcu o, bo to rzecz. Malsanulejo to szpital!",
+      "noun house star"
+     ]
+    ],
+    "p": {
+     "star": [
+      "Zielona gwiazda",
+      "To znak esperanta. Zieleń to nadzieja, a pięć ramion to pięć kontynentów."
+     ],
+     "opposite": [
+      "mal",
+      "Magiczny klocek! Bona to dobra, a malbona to zła. Granda to duża, więc co znaczy malgranda? Mała!"
+     ],
+     "root": [
+      "san",
+      "To serce słowa. Wszystkie inne klocki dokłada się do niego."
+     ],
+     "person": [
+      "ul",
+      "Oznacza kogoś. Juna to młody, a junulo to młody człowiek."
+     ],
+     "where": [
+      "ej",
+      "Oznacza miejsce. Lerni to uczyć się, a lernejo to szkoła."
+     ],
+     "noun": [
+      "o",
+      "Każda rzecz kończy się na o: domo to dom, hundo to pies, a amo to miłość. Zawsze!"
+     ],
+     "house": [
+      "Szpital",
+      "Klocek po klocku: miejsce dla ludzi, którzy nie są zdrowi. I już rozumiesz długie słowo w obcym języku!"
+     ]
+    },
+    "q": [
+     "Granda znaczy duża. Co znaczy malgranda?",
+     "mała",
+     "bardzo duża",
+     "babcia",
+     "Klocek mal zmienia słowo w jego przeciwieństwo."
+    ]
+   }
+  },
+  {
+   "id": "enigma",
+   "sub": "lang",
+   "y": 1932,
+   "e": "⌨️",
+   "bg": "#ECE8FB",
+   "svg": "<g data-p=\"box\"><path d=\"M44 70 H256 L280 228 H20 Z\" fill=\"#B9774A\"/><path d=\"M58 82 H242 L262 216 H38 Z\" fill=\"#5B5F7D\"/></g>\n<g data-p=\"rotors\"><g class=\"a-vib\"><rect x=\"98\" y=\"48\" width=\"28\" height=\"50\" rx=\"7\" fill=\"#C9D3E6\"/><rect x=\"136\" y=\"48\" width=\"28\" height=\"50\" rx=\"7\" fill=\"#C9D3E6\"/><rect x=\"174\" y=\"48\" width=\"28\" height=\"50\" rx=\"7\" fill=\"#C9D3E6\"/></g><text x=\"112\" y=\"80\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">K</text><text x=\"150\" y=\"80\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">O</text><text x=\"188\" y=\"80\" font-size=\"18\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">T</text></g>\n<g data-p=\"lamps\"><g fill=\"#8A8FB0\"><circle cx=\"82\" cy=\"122\" r=\"10\"/><circle cx=\"110\" cy=\"122\" r=\"10\"/><circle cx=\"166\" cy=\"122\" r=\"10\"/><circle cx=\"194\" cy=\"122\" r=\"10\"/><circle cx=\"222\" cy=\"122\" r=\"10\"/></g><circle class=\"a-glow\" cx=\"138\" cy=\"122\" r=\"12\" fill=\"#FFE27A\"/><text x=\"138\" y=\"128\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">X</text></g>\n<g data-p=\"keys\"><g class=\"a-key\" fill=\"#fff\"><circle cx=\"76\" cy=\"160\" r=\"11\"/><circle cx=\"106\" cy=\"160\" r=\"11\"/><circle cx=\"136\" cy=\"160\" r=\"11\"/><circle cx=\"166\" cy=\"160\" r=\"11\"/><circle cx=\"196\" cy=\"160\" r=\"11\"/><circle cx=\"226\" cy=\"160\" r=\"11\"/></g><text x=\"76\" y=\"166\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"106\" y=\"166\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"136\" y=\"166\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"166\" y=\"166\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">D</text><text x=\"196\" y=\"166\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">E</text><text x=\"226\" y=\"166\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"700\" fill=\"#3A2E4F\" stroke=\"none\" text-anchor=\"middle\">F</text></g>\n<g data-p=\"plugs\"><path d=\"M72 200 Q100 222 128 200 M148 200 Q188 226 228 200\" stroke=\"#FF6B7F\" stroke-width=\"5\"/><g fill=\"#FFD43B\"><circle cx=\"72\" cy=\"198\" r=\"6\"/><circle cx=\"128\" cy=\"198\" r=\"6\"/><circle cx=\"148\" cy=\"198\" r=\"6\"/><circle cx=\"228\" cy=\"198\" r=\"6\"/></g></g>",
+   "en": {
+    "n": "Solving the Enigma",
+    "w": "1932 · Poland",
+    "who": "Marian Rejewski, Jerzy Różycki and Henryk Zygalski",
+    "i": "Enigma was a machine for secret messages. Everybody thought that its code could not be broken. But three young Polish mathematicians did it! In 1932 Marian Rejewski used pencil and paper to work out how the machine was built inside.",
+    "m": [
+     [
+      "🔩",
+      "metal wheels and wires",
+      "Inside each wheel there was a tangle of wires that swapped the letters."
+     ],
+     [
+      "💡",
+      "little bulbs",
+      "A lamp lit up to show the secret letter."
+     ],
+     [
+      "✏️",
+      "maths",
+      "The best tool for breaking codes turned out to be mathematics!"
+     ]
+    ],
+    "s": [
+     [
+      "In a wooden box there is a keyboard, like in a typewriter.",
+      "box keys"
+     ],
+     [
+      "Under the lid there are turning wheels that swap the letters.",
+      "rotors"
+     ],
+     [
+      "Cables at the front mix them up once more.",
+      "plugs"
+     ],
+     [
+      "You press one letter, and a lamp shows a different one.",
+      "lamps"
+     ]
+    ],
+    "p": {
+     "box": [
+      "Box",
+      "The machine could be carried like a suitcase. Two people needed the same machine with the same settings."
+     ],
+     "rotors": [
+      "Wheels",
+      "After every letter the wheel turned by one step. So the letter A could be X at first, and then M!"
+     ],
+     "lamps": [
+      "Lamps",
+      "Enigma never changed a letter into itself. This small weakness later helped the code breakers a lot."
+     ],
+     "keys": [
+      "Keyboard",
+      "You typed the message normally, letter by letter."
+     ],
+     "plugs": [
+      "Cables",
+      "Altogether there were so many settings that checking them one by one would take longer than the universe has existed!"
+     ]
+    },
+    "q": [
+     "What helped to break the Enigma code?",
+     "mathematics and teamwork",
+     "a magic spell",
+     "a big hammer",
+     "Rejewski, Różycki and Zygalski were mathematicians, and they shared their discovery with friends from other countries."
+    ]
+   },
+   "pl": {
+    "n": "Zagadka Enigmy",
+    "w": "1932 · Polska",
+    "who": "Marian Rejewski, Jerzy Różycki i Henryk Zygalski",
+    "i": "Enigma była maszyną do tajnych wiadomości. Wszyscy myśleli, że jej szyfru nie da się złamać. A jednak zrobiło to trzech młodych polskich matematyków! W 1932 roku Marian Rejewski ołówkiem na papierze obliczył, jak maszyna jest zbudowana w środku.",
+    "m": [
+     [
+      "🔩",
+      "metalowe wirniki i druty",
+      "W każdym wirniku była plątanina drutów, która zamieniała litery."
+     ],
+     [
+      "💡",
+      "małe żarówki",
+      "Zapalająca się lampka pokazywała tajną literę."
+     ],
+     [
+      "✏️",
+      "matematyka",
+      "Najlepszym narzędziem do łamania szyfrów okazała się matematyka!"
+     ]
+    ],
+    "s": [
+     [
+      "W drewnianej skrzynce jest klawiatura, jak w maszynie do pisania.",
+      "box keys"
+     ],
+     [
+      "Pod pokrywą są obracające się wirniki, które zamieniają litery.",
+      "rotors"
+     ],
+     [
+      "Kabelki z przodu mieszają je jeszcze raz.",
+      "plugs"
+     ],
+     [
+      "Naciskasz jedną literę, a lampka pokazuje zupełnie inną.",
+      "lamps"
+     ]
+    ],
+    "p": {
+     "box": [
+      "Skrzynka",
+      "Maszynę można było nosić jak walizkę. Dwie osoby musiały mieć takie same maszyny i takie same ustawienia."
+     ],
+     "rotors": [
+      "Wirniki",
+      "Po każdej literze wirnik obracał się o jeden krok. Dlatego litera A mogła być najpierw X, a potem M!"
+     ],
+     "lamps": [
+      "Lampki",
+      "Enigma nigdy nie zamieniała litery na nią samą. Ta mała słabość bardzo później pomogła łamaczom szyfrów."
+     ],
+     "keys": [
+      "Klawiatura",
+      "Wiadomość wpisywało się zwyczajnie, litera po literze."
+     ],
+     "plugs": [
+      "Kabelki",
+      "Wszystkich ustawień było tak dużo, że sprawdzanie ich po kolei trwałoby dłużej, niż istnieje wszechświat!"
+     ]
+    },
+    "q": [
+     "Co pomogło złamać szyfr Enigmy?",
+     "matematyka i praca zespołowa",
+     "zaklęcie",
+     "wielki młotek",
+     "Rejewski, Różycki i Zygalski byli matematykami i podzielili się odkryciem z przyjaciółmi z innych krajów."
+    ]
+   }
+  },
+  {
+   "id": "silbo",
+   "sub": "lang",
+   "y": 2009,
+   "e": "🎶",
+   "bg": "#DFF3FA",
+   "svg": "<g data-p=\"valley\"><path d=\"M4 236 V128 Q46 74 92 126 L134 218 L180 218 L216 112 Q256 70 296 118 V236 Z\" fill=\"#8FCB8A\"/><path d=\"M4 236 V166 Q40 130 84 168 L112 236 Z M296 236 V156 Q262 124 226 164 L196 236 Z\" fill=\"#6FB573\"/><path d=\"M134 218 H180 L188 236 H126 Z\" fill=\"#7CC8FF\"/></g>\n<g data-p=\"whistler\"><path d=\"M36 128 Q34 92 62 90 Q90 92 88 128 Z\" fill=\"#FF9F68\"/><circle cx=\"62\" cy=\"66\" r=\"25\" fill=\"#FFDCC8\"/><path d=\"M34 58 Q62 40 92 58 L84 44 Q62 28 42 44 Z\" fill=\"#E8C27A\"/><circle cx=\"68\" cy=\"62\" r=\"3\" fill=\"#3A2E4F\"/></g>\n<g data-p=\"fingers\"><path d=\"M88 110 Q104 96 86 78\" stroke-width=\"13\"/><path d=\"M88 110 Q104 96 86 78\" stroke=\"#FFDCC8\" stroke-width=\"7\"/><circle cx=\"84\" cy=\"76\" r=\"4\" fill=\"#C2476A\"/></g>\n<g data-p=\"whistle\"><path class=\"a-pulse\" d=\"M106 62 Q116 74 106 88 M122 54 Q138 74 122 96 M140 46 Q160 74 140 104\" stroke=\"#5AA9EE\" stroke-width=\"5\"/></g>\n<g data-p=\"tune\"><path class=\"a-draw\" d=\"M150 34 Q162 10 174 32 T198 28 T222 34\" stroke=\"#7C5CDB\" stroke-width=\"5\"/></g>\n<g data-p=\"friend\"><path d=\"M222 120 Q220 90 246 88 Q272 90 270 120 Z\" fill=\"#B197FC\"/><circle cx=\"246\" cy=\"68\" r=\"21\" fill=\"#F0C8A8\"/><path d=\"M224 66 Q226 44 248 46 Q270 48 268 68 Q248 54 224 66 Z\" fill=\"#5A3A28\"/><circle cx=\"239\" cy=\"70\" r=\"3\" fill=\"#3A2E4F\"/><path d=\"M226 84 Q216 72 224 62\" stroke=\"#F0C8A8\" stroke-width=\"8\"/></g>",
+   "en": {
+    "n": "Whistled language",
+    "w": "2009 · La Gomera, Canary Islands",
+    "who": "the people of the island",
+    "i": "Imagine whistling: come home, the soup is ready! On the island of La Gomera people really do that. Deep valleys divide the houses, and walking across takes hours, but a whistle flies over in a second. In 2009 this language was added to the list of the world's treasures.",
+    "m": [
+     [
+      "💨",
+      "breath",
+      "Nothing else is needed: no telephone, no electricity."
+     ],
+     [
+      "🗣️",
+      "Spanish",
+      "It is Spanish, only whistled. High and low sounds replace the letters."
+     ]
+    ],
+    "s": [
+     [
+      "There are deep valleys on the island, and it is hard to shout across them.",
+      "valley"
+     ],
+     [
+      "So a shepherd puts a finger in his mouth...",
+      "whistler fingers"
+     ],
+     [
+      "...and whistles words instead of saying them.",
+      "whistle"
+     ],
+     [
+      "High and low notes stand for different sounds.",
+      "tune"
+     ],
+     [
+      "On the other side a friend understands everything, and whistles back!",
+      "friend"
+     ]
+    ],
+    "p": {
+     "valley": [
+      "Valley",
+      "A whistle carries for several kilometres here. A shout would fade away much sooner."
+     ],
+     "whistler": [
+      "Whistler",
+      "Long ago shepherds passed on news this way. Today children on the island learn it at school!"
+     ],
+     "fingers": [
+      "Finger",
+      "A bent finger in the mouth makes the whistle really loud. The other hand works like a trumpet."
+     ],
+     "whistle": [
+      "Whistle",
+      "High sounds travel well and do not get mixed up with the murmur of the wind and the sea."
+     ],
+     "tune": [
+      "Melody",
+      "Two kinds of whistle stand for vowels and four for consonants. You have to guess the rest from the sentence, and it works!"
+     ],
+     "friend": [
+      "Friend",
+      "There are whistled languages in other mountains too, for example in Turkey and Mexico."
+     ]
+    },
+    "q": [
+     "Why did people on La Gomera start to whistle?",
+     "to talk across deep valleys",
+     "to scare the soup",
+     "because they had no mouths",
+     "A whistle flies much further than a voice, so they did not have to climb up and down."
+    ]
+   },
+   "pl": {
+    "n": "Język gwizdany",
+    "w": "2009 · La Gomera, Wyspy Kanaryjskie",
+    "who": "mieszkańcy wyspy",
+    "i": "Wyobraź sobie, że ktoś gwiżdże: wracaj do domu, zupa gotowa! Na wyspie La Gomera ludzie naprawdę tak robią. Domy dzielą głębokie doliny i przejście trwa godzinami, a gwizd przelatuje w sekundę. W 2009 roku ten język trafił na listę skarbów świata.",
+    "m": [
+     [
+      "💨",
+      "oddech",
+      "Nic więcej nie trzeba: ani telefonu, ani prądu."
+     ],
+     [
+      "🗣️",
+      "hiszpański",
+      "To hiszpański, tylko wygwizdany. Wysokie i niskie dźwięki zastępują litery."
+     ]
+    ],
+    "s": [
+     [
+      "Na wyspie są głębokie doliny i trudno przez nie dokrzyczeć.",
+      "valley"
+     ],
+     [
+      "Dlatego pasterz wkłada palec do ust...",
+      "whistler fingers"
+     ],
+     [
+      "...i zamiast mówić, gwiżdże słowa.",
+      "whistle"
+     ],
+     [
+      "Wysokie i niskie tony oznaczają różne głoski.",
+      "tune"
+     ],
+     [
+      "Po drugiej stronie przyjaciel wszystko rozumie i odgwizduje!",
+      "friend"
+     ]
+    ],
+    "p": {
+     "valley": [
+      "Dolina",
+      "Gwizd niesie się tu na kilka kilometrów. Krzyk ucichłby dużo wcześniej."
+     ],
+     "whistler": [
+      "Gwiżdżący pasterz",
+      "Dawniej pasterze tak przekazywali sobie wieści. Dziś dzieci na wyspie uczą się tego w szkole!"
+     ],
+     "fingers": [
+      "Palec",
+      "Zgięty palec w ustach sprawia, że gwizd jest naprawdę głośny. Druga dłoń działa jak trąbka."
+     ],
+     "whistle": [
+      "Gwizd",
+      "Wysokie dźwięki dobrze się niosą i nie mieszają się z szumem wiatru i morza."
+     ],
+     "tune": [
+      "Melodia",
+      "Dwa rodzaje gwizdów to samogłoski, a cztery to spółgłoski. Resztę trzeba odgadnąć ze zdania i to działa!"
+     ],
+     "friend": [
+      "Przyjaciel",
+      "Gwizdane języki są też w innych górach, na przykład w Turcji i w Meksyku."
+     ]
+    },
+    "q": [
+     "Dlaczego na La Gomerze zaczęto gwizdać?",
+     "żeby rozmawiać przez głębokie doliny",
+     "żeby przestraszyć zupę",
+     "bo nie mieli ust",
+     "Gwizd leci dużo dalej niż głos, więc nie trzeba było schodzić i wchodzić na górę."
+    ]
+   }
   }
  ],
  "figs": {
@@ -6032,6 +7712,20 @@
     "leonardo",
     1500
    ]
+  ],
+  "lang": [
+   [
+    "ahmes",
+    -1550
+   ],
+   [
+    "leonardo",
+    1490
+   ],
+   [
+    "shakespeare",
+    1600
+   ]
   ]
  },
  "newIds": [
@@ -6043,6 +7737,7 @@
   "feelings",
   "sport",
   "ocean",
+  "lang",
   "lever",
   "magnet",
   "prism",
@@ -6070,6 +7765,17 @@
   "basketball",
   "submarine",
   "divinghelmet",
-  "coralreef"
+  "coralreef",
+  "rosetta",
+  "voynich",
+  "quipu",
+  "cipherdisc",
+  "langtree",
+  "signlang",
+  "braillecity",
+  "morse",
+  "esperanto",
+  "enigma",
+  "silbo"
  ]
 }

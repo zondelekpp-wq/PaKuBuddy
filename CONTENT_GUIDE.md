@@ -58,7 +58,6 @@ If anything cannot be fixed, do not push a broken pack: leave `school/packs.json
 | lit | 📚 | Literature | Literatura | papyrus scroll, quill pen, illuminated manuscript, typewriter, Braille book |
 | build | 🏗️ | Buildings | Budowle | pyramid, arch bridge, lighthouse, windmill, igloo |
 | food | 🍞 | Food | Jedzenie | bread, chocolate from cacao, honey, cheese, rice |
-| lang | 💬 | Languages | Języki świata | hieroglyphs (Rosetta Stone), sign language, Morse code, alphabet |
 | safety | 🚦 | Safety | Bezpieczeństwo | traffic lights, bicycle helmet, reflector, lifebuoy |
 
 Subjects may have `after`: the id of the subject they stand next to in the school.
@@ -89,3 +88,4 @@ Figure ids that exist in the app (for `figs`): imhotep, hatshepsut, ahmes, hippo
 - 2026-12-31: pack v6 – asked for by the author: new subject Economics (econ) with coin, banknote, piggybank, market, card.
 - 2027-01-01: painted pictures added for all 32 pack exhibits and 7 classrooms. New exhibits show their SVG until a painted picture (ex_id) is added.
 - 2027-01-01: pack v7 – asked for by the author: new subjects Sport (sport: football, bicycle, basketball) and Ocean (ocean: submarine, divinghelmet, coralreef), all painted.
+- 2027-01-01: pack v8 – asked for by the author: new subject Linguistics (lang) with 11 exhibits: rosetta, voynich, quipu, cipherdisc, langtree, signlang, braillecity, morse, esperanto, enigma, silbo. Painted pictures to follow.

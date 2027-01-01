@@ -3567,7 +3567,7 @@ function exBox(g){const b=EX&&EX.pic&&$('exZ').classList.contains('pic')&&EX.pic
 function hotspots(){
   const h=$('exHot');h.innerHTML='';
   $('exStage').querySelectorAll('[data-p]').forEach(g=>{let b;try{b=exBox(g);}catch(e){return;}if(!b.width&&!b.height)return;
-    const cx=Math.min(286,Math.max(14,b.x+b.width/2)),cy=Math.min(226,Math.max(14,b.y+b.height/2));
+    const cx=Math.min(286,Math.max(14,b.x+b.width/2)),cy=Math.min(226,Math.max(14,b.y+b.height*(g.querySelector('text')?1:.5)));/* never cover letters */
     h.insertAdjacentHTML('beforeend',`<g class="hot" data-h="${g.dataset.p}"><circle cx="${cx}" cy="${cy}" r="9" fill="#FFD43B" stroke="#fff" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="3" fill="#fff" stroke="none"/></g>`);});
   h.querySelectorAll('.hot').forEach(n=>n.onclick=ev=>{ev.stopPropagation();if(EX.tab!=='look')exTab('look');lookPart(n.dataset.h);});
 }
@@ -6841,7 +6841,7 @@ function exBox(g){const b=EX&&EX.pic&&$('exZ').classList.contains('pic')&&EX.pic
 function hotspots(){
   const h=$('exHot');h.innerHTML='';
   $('exStage').querySelectorAll('[data-p]').forEach(g=>{let b;try{b=exBox(g);}catch(e){return;}if(!b.width&&!b.height)return;
-    const cx=Math.min(286,Math.max(14,b.x+b.width/2)),cy=Math.min(226,Math.max(14,b.y+b.height/2));
+    const cx=Math.min(286,Math.max(14,b.x+b.width/2)),cy=Math.min(226,Math.max(14,b.y+b.height*(g.querySelector('text')?1:.5)));/* never cover letters */
     h.insertAdjacentHTML('beforeend',`<g class="hot" data-h="${g.dataset.p}"><circle cx="${cx}" cy="${cy}" r="9" fill="#FFD43B" stroke="#fff" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="3" fill="#fff" stroke="none"/></g>`);});
   h.querySelectorAll('.hot').forEach(n=>n.onclick=ev=>{ev.stopPropagation();if(EX.tab!=='look')exTab('look');lookPart(n.dataset.h);});
 }
