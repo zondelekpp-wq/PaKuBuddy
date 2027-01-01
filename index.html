@@ -826,6 +826,17 @@ button:active{transform:scale(.93)}
  .bottom .bubble{max-height:64px;min-height:0;overflow:auto;font-size:15px;padding:6px 14px}
 }
 /* rooms of the house */
+#sdec{position:absolute;inset:0;z-index:0;border-radius:inherit;overflow:hidden;pointer-events:none}
+#sdec .sg{position:absolute;left:0;top:0;width:100%;height:auto;filter:drop-shadow(0 4px 3px rgba(90,60,30,.25))}
+#sdec .sd{position:absolute;pointer-events:auto;padding:0;background:none;box-shadow:none;border:0;filter:drop-shadow(0 5px 4px rgba(90,60,30,.25))}#sdec .sd img{display:block;height:100%;width:auto;pointer-events:none}
+#sdec .s_big{left:1%;bottom:15%;height:52%}#sdec .k_val1{height:48%}#sdec .s_big.k_hal1{height:31%}#sdec .s_big.k_spr1,#sdec .s_big.k_aut1{height:36%}#sdec .s_big.k_sum1{height:38%}#sdec .s_by{left:25%;bottom:12%;height:17%}#sdec .s_rt{right:3%;bottom:14%;height:25%}#sdec .s_lf{left:3%;bottom:14%;height:27%}#sdec .sd.k_spr2{height:44%}
+.avpanel.deco .avname{background:rgba(255,255,255,.88);border-radius:16px;padding:0 14px;width:fit-content;max-width:60%;margin:0 auto;line-height:1.25}
+@media (max-height:520px) and (orientation:landscape){.avpanel.deco .avname{font-size:16px;top:4px}}
+#sdec .sp{position:absolute;top:-6%;height:auto;opacity:.85;animation:seaFall 11s linear infinite}
+@keyframes seaFall{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(22px,30vh) rotate(160deg)}100%{transform:translate(-10px,75vh) rotate(330deg)}}
+.avpanel.furnishing #sdec .sd{opacity:.4;pointer-events:none}.avpanel.night #sdec .sp{display:none}
+#seaBox button.on{background:#FFE3EF;box-shadow:0 0 0 3px #FF8FB8}
+@media (prefers-reduced-motion:reduce){#sdec .sp{display:none}}
 #rback{position:absolute;inset:0;z-index:0;border-radius:inherit;overflow:hidden;pointer-events:none}
 #rback .rs{position:absolute;pointer-events:auto;padding:0;background:none;box-shadow:none;border:0;filter:drop-shadow(0 6px 5px rgba(90,60,30,.22));transition:transform .2s}
 #rback .rs:active{transform:scale(.96)}#rback .rs img{display:block;width:100%;height:auto;pointer-events:none}
@@ -1000,6 +1011,7 @@ button:active{transform:scale(.93)}
   <div class="setl">Speaking speed</div><input type="range" id="rateR" min="0.8" max="1.15" step="0.05">
   <div class="note" id="voiceTip"></div>
   <button class="bigbtn lil" id="sndTest">🔊 Sound test</button><div class="note" id="sndInfo"></div>
+  <div class="setl" id="seaL"></div><div class="morebtns" id="seaBox"></div>
   <div class="setl">MaZuZoBuddy</div>
   <div class="morebtns"><button data-more="about">💜 About</button><button data-more="family">🏡 MaZuZo family</button><button data-more="share">🔗 Share</button><button data-more="terms">📄 Terms and privacy</button><button data-more="coffee">☕ Buy me a coffee</button></div>
   <div class="morebox" id="moreBox"></div>
@@ -2406,6 +2418,63 @@ function onPlate(e){const d=document.createElement('div');d.innerHTML=window.PT&
 /* the toilet door closes, and opens again: everybody likes some privacy */
 function wcDoor(){const d=document.createElement('div');d.className='wcdoor';d.innerHTML=`<svg viewBox="0 0 200 320" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="200" height="320" fill="#C99B6B"/><g fill="#DDB585" stroke="#A9794B" stroke-width="3"><rect x="22" y="20" width="156" height="130" rx="8"/><rect x="22" y="172" width="156" height="128" rx="8"/></g><path d="M100 112 C70 90 74 62 100 76 C126 62 130 90 100 112Z" fill="#FF8FB8"/><circle cx="182" cy="164" r="7" fill="#F5C542" stroke="#B98A1E" stroke-width="2"/></svg><b>${TR('Busy!','Zajęte!')}</b>`;
   $('avp4').appendChild(d);setTimeout(()=>{d.classList.add('open');fx('🫧',6);},2600);setTimeout(()=>d.remove(),3500);}
+/* ---- seasonal decorations: they come and go with the calendar, nothing religious ---- */
+const SEA={
+ win:{n:['Winter and New Year','Zima i Nowy Rok'],e:'🎄',p:'snow',g:['We have a tree with lights at home!','W domku stoi choinka ze światełkami!'],f:[
+  ['How it sparkles! A fir tree is green all winter, because its thin needles lose very little water.','Ale błyszczy! Jodła jest zielona przez całą zimę, bo jej cienkie igły tracą bardzo mało wody.'],
+  ['Presents! Giving a present is just as nice as getting one.','Prezenty! Dawać prezenty jest tak samo miło, jak je dostawać.'],
+  ['A snowman made of plush, so it will not melt! A real snowflake usually has six arms.','Pluszowy bałwanek, więc się nie roztopi! Prawdziwy płatek śniegu ma zwykle sześć ramion.']]},
+ val:{n:["Valentine's Day",'Walentynki'],e:'💗',p:'heart',g:['There are hearts all over our home!','W całym domku wiszą serduszka!'],f:[
+  ['Heart balloons! Your real heart is about as big as your fist.','Balony serduszka! Twoje prawdziwe serce jest mniej więcej takie duże jak twoja piąstka.'],
+  ['The teddy wants a hug. A hug helps us calm down.','Miś chce się przytulić. Przytulanie pomaga się uspokoić.'],
+  ['Chocolate is made from the seeds of the cocoa tree. Never give it to a dog, it makes dogs very ill!','Czekoladę robi się z nasion kakaowca. Nigdy nie dawaj jej psu, bo bardzo mu szkodzi!']]},
+ spr:{n:['Spring','Wiosna'],e:'🌷',p:'petal',g:['Spring has come to our home!','Do domku przyszła wiosna!'],f:[
+  ['Tulips grow from bulbs. The bulb waits in the ground all winter.','Tulipany wyrastają z cebulek. Cebulka czeka w ziemi przez całą zimę.'],
+  ['A blue tit! Its chicks eat hundreds of caterpillars every day.','Sikorka modraszka! Jej pisklęta zjadają setki gąsienic dziennie.'],
+  ['A kite flies, because the wind pushes it up.','Latawiec lata, bo wiatr wypycha go do góry.']]},
+ sum:{n:['Summer','Lato'],e:'🏖️',p:'',g:['It is summer, we have a beach at home!','Jest lato, mamy w domku plażę!'],f:[
+  ['Into the shade! In the sun we wear a hat and use sun cream.','Chodź do cienia! Na słońcu nosimy czapkę i smarujemy się kremem.'],
+  ['Wet sand sticks together, because water holds the grains. Dry sand falls apart.','Mokry piasek się trzyma, bo woda skleja ziarenka. Suchy się rozsypuje.'],
+  ['A watermelon is almost all water. That is why it is so juicy!','Arbuz to prawie sama woda. Dlatego jest taki soczysty!']]},
+ aut:{n:['Autumn','Jesień'],e:'🍂',p:'leaf',g:['Autumn leaves are hanging in our home!','W domku wiszą jesienne liście!'],f:[
+  ['Ask a grown-up to cut an apple across the middle. There is a little star inside!','Poproś kogoś dorosłego, żeby przekroił jabłko w poprzek. W środku jest gwiazdka!'],
+  ['A hedgehog! It sleeps all winter under a pile of leaves, so we do not disturb it.','Jeżyk! Całą zimę przesypia pod stertą liści, więc go nie budzimy.'],
+  ['In autumn the green colour disappears from the leaves. Then we can see the yellow.','Jesienią z liści znika zielony kolor. Wtedy widać żółty.']]},
+ hal:{n:['Halloween','Halloween'],e:'🎃',p:'star',g:['The pumpkins are smiling at you!','Dynie się do ciebie uśmiechają!'],f:[
+  ['A pumpkin is a fruit, because it has seeds inside!','Dynia to owoc, bo ma w środku pestki!'],
+  ['Boo! Do not be afraid, it is only a costume made from a sheet.','Hu, hu! Nie bój się, to tylko przebranie z prześcieradła.'],
+  ['So many sweets! We eat a few, and then we brush our teeth.','Ile cukierków! Zjemy kilka, a potem umyjemy zęby.']]}};
+const seaPick=()=>{try{return localStorage.getItem('buddySeason')||'auto';}catch(e){return window.__sea||'auto';}};
+function season(){
+  const q=(location.search.match(/[?&]season=(\w+)/)||[])[1],c=SEA[q]||q==='off'?q:seaPick();
+  if(c==='off')return null;if(SEA[c])return c;
+  const t=new Date(),d=(t.getMonth()+1)*100+t.getDate();
+  return d>=1201||d<=106?'win':d>=207&&d<=214?'val':d>=320&&d<=430?'spr':d>=621&&d<=831?'sum':d>=1024&&d<=1031?'hal':d>=923&&d<=1130?'aut':null;
+}
+const newYear=()=>{const t=new Date(),d=(t.getMonth()+1)*100+t.getDate();return d===1231||d===101;};
+let seaSaid='';
+function seaHello(){const k=season();if(!k||seaSaid===k)return '';seaSaid=k;return (k==='win'&&newYear()?LP('Happy New Year!','Szczęśliwego Nowego Roku!')+' ':'')+LP(...SEA[k].g)+' ';}
+const SEAP={snow:'<path d="M12 2V22M3.300 7L20.700 17M20.700 7L3.300 17M9.500 3.500L12 6L14.500 3.500M9.500 20.500L12 18L14.500 20.500" stroke="#9CCBEA" stroke-width="2.200" stroke-linecap="round" fill="none"/>',heart:'<path d="M12 21C-3 11 4 1 12 7C20 1 27 11 12 21Z" fill="#FF8FA8"/>',petal:'<path d="M12 2C20 8 19 18 12 22C5 18 4 8 12 2Z" fill="#FFC9DA"/>',leaf:'<path d="M12 2C21 8 20 17 12 20C4 17 3 8 12 2ZM12 8V23" fill="#F0913A" stroke="#B9622A" stroke-width="1.200"/>',star:'<path d="M12 2L14.500 9.500L22 12L14.500 14.500L12 22L9.500 14.500L2 12L9.500 9.500Z" fill="#FFC84A"/>'};
+/* which decoration stands where: [picture, place] */
+const SEAR={liv:[[1,'big'],[2,'by']],bed:[[2,'rt']],kit:[[3,'rt']],lib:[[3,'rt']],play:[[3,'lf'],[2,'rt']],out:[[1,'lf']]};
+function drawSeason(){
+  const p=$('avp4'),k=season();let B=$('sdec');
+  if(!B){B=document.createElement('div');B.id='sdec';p.insertBefore(B,$('rback')?$('rback').nextSibling:p.firstChild);}
+  const u=i=>window.PT&&PT.url?PT.url('d_'+k+i):'';
+  if(!k||!u(0)){B.innerHTML='';p.classList.remove('deco');return;}
+  const Z=SEA[k],wet=S.creature==='fish';
+  let h=room==='out'?'':`<img class="sg" src="${u(0)}" alt="" draggable="false">`;
+  (SEAR[room]||[]).forEach(([i,c])=>{if(c==='by'&&(k==='spr'||k==='sum'))i=3;h+=`<button class="sd s_${c} k_${k}${i}" data-i="${i}" aria-label="${TR(...Z.n)}"><img src="${u(i)}" alt="" draggable="false"></button>`;});
+  if(Z.p&&!wet)for(let i=0;i<9;i++)h+=`<svg class="sp" viewBox="0 0 24 24" style="left:${(i*11.3+4)%96}%;width:${11+i*5%10}px;animation-duration:${9+i*7%6}s;animation-delay:-${(i*2.7).toFixed(1)}s">${SEAP[Z.p]}</svg>`;
+  p.classList.add('deco');B.innerHTML=h;
+  B.querySelectorAll('.sd').forEach(b=>b.onclick=ev=>{ev.stopPropagation();if(night||p.classList.contains('furnishing'))return;
+    try{b.animate([{transform:'rotate(0)'},{transform:'rotate(-5deg) scale(1.06)'},{transform:'rotate(5deg) scale(1.06)'},{transform:'rotate(0)'}],{duration:600});}catch(e){}
+    fx({win:'✨',val:'💗',spr:'🌼',sum:'☀️',aut:'🍁',hal:'⭐'}[k],6);say(LP(...Z.f[+b.dataset.i-1]));});
+}
+function drawSeaPick(){const B=$('seaBox');if(!B)return;const c=seaPick(),o=[['auto','📅',TR('By the calendar','Według kalendarza')]].concat(Object.keys(SEA).map(k=>[k,SEA[k].e,TR(...SEA[k].n)]),[['off','🚫',TR('No decorations','Bez ozdób')]]);
+  $('seaL').textContent=TR('Decorations at home','Ozdoby w domku');
+  B.innerHTML=o.map(([k,e,n])=>`<button data-k="${k}" class="${k===c?'on':''}" aria-pressed="${k===c}">${e} ${n}</button>`).join('');
+  B.querySelectorAll('button').forEach(b=>b.onclick=()=>{window.__sea=b.dataset.k;try{localStorage.setItem('buddySeason',b.dataset.k);}catch(e){}seaSaid='';drawSeaPick();drawSeason();});}
 function drawRoom(){
   const r=room,c=S.creature,p=$('avp4'),own=r==='liv'&&c!=='human',R=RM[r];
   p.style.background=ROOM[c][0];
@@ -2416,8 +2485,9 @@ function drawRoom(){
   let B=$('rback');if(!B){B=document.createElement('div');B.id='rback';p.insertBefore(B,p.firstChild);}
   B.innerHTML=big&&ru(big[0])?`<button class="rs ${big[0]}" aria-label="${A_()[big[1]].n}"><img src="${ru(big[0])}" alt="" draggable="false"></button>`:'';
   if(B.firstChild)B.firstChild.onclick=()=>{if(!night)doAct(big[1]);};
+  try{drawSeason();}catch(e){}
   /* small things to tap */
-  const deco=ROOM[c][1],pos=[[5,12],[82,12],[5,58],[5,34],[82,12]],acts=ROOMACT[c]||[];
+  const deco=ROOM[c][1],pos=[[5,12],[82,12],[5,58],[5,34],[82,12]],acts=ROOMACT[c]||[];if(r==='liv'&&$('avp4').classList.contains('deco'))pos[2]=pos[3]=[82,36];
   let h=deco.map((e,i)=>TAPROOM[acts[i]]===r?`<span class="tap" data-i="${i}" role="button" style="left:${pos[i][0]}%;top:${pos[i][1]}%;animation-delay:-${(i*0.9).toFixed(1)}s">${window.PT&&PT.room?PT.room(c,i,e):e}</span>`:'').join('');
   const X={lib:['💼',82,12],liv:['🎵',5,12],play:['⚽',82,12]}[r];
   if(X)h+=`<span class="tap" data-x="${r}" role="button" style="left:${X[1]}%;top:${X[2]}%">${window.PT&&PT.em?PT.em(X[0],c):X[0]}</span>`;
@@ -2575,7 +2645,7 @@ function openHome(fromWork){
   if(fromWork){bump('food',-20);bump('water',-20);bump('energy',-30);bump('clean',-15);save();}
   closeSub();drawAv4();drawHome();
   const l=lowest();
-  say(fromWork?`Home sweet home! ${S.name} worked hard today. ${l?NEED_LINE[l]:''}`:`Welcome home! ${l?NEED_LINE[l]:`${S.name} feels great. Shall we read a story or play some music?`}`);
+  say(fromWork?`Home sweet home! ${S.name} worked hard today. ${l?NEED_LINE[l]:''}`:`Welcome home! ${seaHello()}${l?NEED_LINE[l]:`${S.name} feels great. Shall we read a story or play some music?`}`);
 }
 $('backH').onclick=()=>{stopSong();openBuild(true);};
 $('hWork').onclick=()=>{stopSong();goWork();};
@@ -2617,7 +2687,7 @@ function drawVoices(){
 $('renOk').onclick=()=>{const v=cleanName($('renIn').value);if(!v||!S.creature)return;S.name=v;save();['avName','avName3','avName4'].forEach(id=>{const e=$(id);if(e)e.textContent=v;});
   const s=document.querySelector('.screen.on');if(s&&s.id==='home'&&$('homeTitle'))drawHome&&openHome(false);toast(`✏️ ${v}!`);say(TR(`Hello! My name is ${v} now.`,`Cześć! Teraz mam na imię ${v}.`),null,$('sndInfo'));};
 document.querySelectorAll('.gear').forEach(b=>b.onclick=()=>{$('settings').classList.add('on');drawVoices();$('renL').textContent=TR("Buddy's name",'Imię przyjaciela');$('renIn').value=S.name||'';$('renIn').placeholder=TR('type a name','wpisz imię');$('sndTest').textContent=TR('🔊 Sound test','🔊 Test dźwięku');$('sndInfo').textContent='';});
-$('setClose').onclick=()=>$('settings').classList.remove('on');
+$('setClose').onclick=()=>$('settings').classList.remove('on');new MutationObserver(()=>{if($('settings').classList.contains('on'))drawSeaPick();}).observe($('settings'),{attributes:true,attributeFilter:['class']});
 function sndDiag(){
   const has='speechSynthesis' in window,all=has?speechSynthesis.getVoices():[],mine=voiceList(),ios=/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)&&'ontouchend' in document,andr=/Android/.test(navigator.userAgent);
   let t='';
@@ -5795,6 +5865,63 @@ function onPlate(e){const d=document.createElement('div');d.innerHTML=window.PT&
 /* the toilet door closes, and opens again: everybody likes some privacy */
 function wcDoor(){const d=document.createElement('div');d.className='wcdoor';d.innerHTML=`<svg viewBox="0 0 200 320" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="200" height="320" fill="#C99B6B"/><g fill="#DDB585" stroke="#A9794B" stroke-width="3"><rect x="22" y="20" width="156" height="130" rx="8"/><rect x="22" y="172" width="156" height="128" rx="8"/></g><path d="M100 112 C70 90 74 62 100 76 C126 62 130 90 100 112Z" fill="#FF8FB8"/><circle cx="182" cy="164" r="7" fill="#F5C542" stroke="#B98A1E" stroke-width="2"/></svg><b>${TR('Busy!','Zajęte!')}</b>`;
   $('avp4').appendChild(d);setTimeout(()=>{d.classList.add('open');fx('🫧',6);},2600);setTimeout(()=>d.remove(),3500);}
+/* ---- seasonal decorations: they come and go with the calendar, nothing religious ---- */
+const SEA={
+ win:{n:['Winter and New Year','Zima i Nowy Rok'],e:'🎄',p:'snow',g:['We have a tree with lights at home!','W domku stoi choinka ze światełkami!'],f:[
+  ['How it sparkles! A fir tree is green all winter, because its thin needles lose very little water.','Ale błyszczy! Jodła jest zielona przez całą zimę, bo jej cienkie igły tracą bardzo mało wody.'],
+  ['Presents! Giving a present is just as nice as getting one.','Prezenty! Dawać prezenty jest tak samo miło, jak je dostawać.'],
+  ['A snowman made of plush, so it will not melt! A real snowflake usually has six arms.','Pluszowy bałwanek, więc się nie roztopi! Prawdziwy płatek śniegu ma zwykle sześć ramion.']]},
+ val:{n:["Valentine's Day",'Walentynki'],e:'💗',p:'heart',g:['There are hearts all over our home!','W całym domku wiszą serduszka!'],f:[
+  ['Heart balloons! Your real heart is about as big as your fist.','Balony serduszka! Twoje prawdziwe serce jest mniej więcej takie duże jak twoja piąstka.'],
+  ['The teddy wants a hug. A hug helps us calm down.','Miś chce się przytulić. Przytulanie pomaga się uspokoić.'],
+  ['Chocolate is made from the seeds of the cocoa tree. Never give it to a dog, it makes dogs very ill!','Czekoladę robi się z nasion kakaowca. Nigdy nie dawaj jej psu, bo bardzo mu szkodzi!']]},
+ spr:{n:['Spring','Wiosna'],e:'🌷',p:'petal',g:['Spring has come to our home!','Do domku przyszła wiosna!'],f:[
+  ['Tulips grow from bulbs. The bulb waits in the ground all winter.','Tulipany wyrastają z cebulek. Cebulka czeka w ziemi przez całą zimę.'],
+  ['A blue tit! Its chicks eat hundreds of caterpillars every day.','Sikorka modraszka! Jej pisklęta zjadają setki gąsienic dziennie.'],
+  ['A kite flies, because the wind pushes it up.','Latawiec lata, bo wiatr wypycha go do góry.']]},
+ sum:{n:['Summer','Lato'],e:'🏖️',p:'',g:['It is summer, we have a beach at home!','Jest lato, mamy w domku plażę!'],f:[
+  ['Into the shade! In the sun we wear a hat and use sun cream.','Chodź do cienia! Na słońcu nosimy czapkę i smarujemy się kremem.'],
+  ['Wet sand sticks together, because water holds the grains. Dry sand falls apart.','Mokry piasek się trzyma, bo woda skleja ziarenka. Suchy się rozsypuje.'],
+  ['A watermelon is almost all water. That is why it is so juicy!','Arbuz to prawie sama woda. Dlatego jest taki soczysty!']]},
+ aut:{n:['Autumn','Jesień'],e:'🍂',p:'leaf',g:['Autumn leaves are hanging in our home!','W domku wiszą jesienne liście!'],f:[
+  ['Ask a grown-up to cut an apple across the middle. There is a little star inside!','Poproś kogoś dorosłego, żeby przekroił jabłko w poprzek. W środku jest gwiazdka!'],
+  ['A hedgehog! It sleeps all winter under a pile of leaves, so we do not disturb it.','Jeżyk! Całą zimę przesypia pod stertą liści, więc go nie budzimy.'],
+  ['In autumn the green colour disappears from the leaves. Then we can see the yellow.','Jesienią z liści znika zielony kolor. Wtedy widać żółty.']]},
+ hal:{n:['Halloween','Halloween'],e:'🎃',p:'star',g:['The pumpkins are smiling at you!','Dynie się do ciebie uśmiechają!'],f:[
+  ['A pumpkin is a fruit, because it has seeds inside!','Dynia to owoc, bo ma w środku pestki!'],
+  ['Boo! Do not be afraid, it is only a costume made from a sheet.','Hu, hu! Nie bój się, to tylko przebranie z prześcieradła.'],
+  ['So many sweets! We eat a few, and then we brush our teeth.','Ile cukierków! Zjemy kilka, a potem umyjemy zęby.']]}};
+const seaPick=()=>{try{return localStorage.getItem('buddySeason')||'auto';}catch(e){return window.__sea||'auto';}};
+function season(){
+  const q=(location.search.match(/[?&]season=(\w+)/)||[])[1],c=SEA[q]||q==='off'?q:seaPick();
+  if(c==='off')return null;if(SEA[c])return c;
+  const t=new Date(),d=(t.getMonth()+1)*100+t.getDate();
+  return d>=1201||d<=106?'win':d>=207&&d<=214?'val':d>=320&&d<=430?'spr':d>=621&&d<=831?'sum':d>=1024&&d<=1031?'hal':d>=923&&d<=1130?'aut':null;
+}
+const newYear=()=>{const t=new Date(),d=(t.getMonth()+1)*100+t.getDate();return d===1231||d===101;};
+let seaSaid='';
+function seaHello(){const k=season();if(!k||seaSaid===k)return '';seaSaid=k;return (k==='win'&&newYear()?LP('Happy New Year!','Szczęśliwego Nowego Roku!')+' ':'')+LP(...SEA[k].g)+' ';}
+const SEAP={snow:'<path d="M12 2V22M3.300 7L20.700 17M20.700 7L3.300 17M9.500 3.500L12 6L14.500 3.500M9.500 20.500L12 18L14.500 20.500" stroke="#9CCBEA" stroke-width="2.200" stroke-linecap="round" fill="none"/>',heart:'<path d="M12 21C-3 11 4 1 12 7C20 1 27 11 12 21Z" fill="#FF8FA8"/>',petal:'<path d="M12 2C20 8 19 18 12 22C5 18 4 8 12 2Z" fill="#FFC9DA"/>',leaf:'<path d="M12 2C21 8 20 17 12 20C4 17 3 8 12 2ZM12 8V23" fill="#F0913A" stroke="#B9622A" stroke-width="1.200"/>',star:'<path d="M12 2L14.500 9.500L22 12L14.500 14.500L12 22L9.500 14.500L2 12L9.500 9.500Z" fill="#FFC84A"/>'};
+/* which decoration stands where: [picture, place] */
+const SEAR={liv:[[1,'big'],[2,'by']],bed:[[2,'rt']],kit:[[3,'rt']],lib:[[3,'rt']],play:[[3,'lf'],[2,'rt']],out:[[1,'lf']]};
+function drawSeason(){
+  const p=$('avp4'),k=season();let B=$('sdec');
+  if(!B){B=document.createElement('div');B.id='sdec';p.insertBefore(B,$('rback')?$('rback').nextSibling:p.firstChild);}
+  const u=i=>window.PT&&PT.url?PT.url('d_'+k+i):'';
+  if(!k||!u(0)){B.innerHTML='';p.classList.remove('deco');return;}
+  const Z=SEA[k],wet=S.creature==='fish';
+  let h=room==='out'?'':`<img class="sg" src="${u(0)}" alt="" draggable="false">`;
+  (SEAR[room]||[]).forEach(([i,c])=>{if(c==='by'&&(k==='spr'||k==='sum'))i=3;h+=`<button class="sd s_${c} k_${k}${i}" data-i="${i}" aria-label="${TR(...Z.n)}"><img src="${u(i)}" alt="" draggable="false"></button>`;});
+  if(Z.p&&!wet)for(let i=0;i<9;i++)h+=`<svg class="sp" viewBox="0 0 24 24" style="left:${(i*11.3+4)%96}%;width:${11+i*5%10}px;animation-duration:${9+i*7%6}s;animation-delay:-${(i*2.7).toFixed(1)}s">${SEAP[Z.p]}</svg>`;
+  p.classList.add('deco');B.innerHTML=h;
+  B.querySelectorAll('.sd').forEach(b=>b.onclick=ev=>{ev.stopPropagation();if(night||p.classList.contains('furnishing'))return;
+    try{b.animate([{transform:'rotate(0)'},{transform:'rotate(-5deg) scale(1.06)'},{transform:'rotate(5deg) scale(1.06)'},{transform:'rotate(0)'}],{duration:600});}catch(e){}
+    fx({win:'✨',val:'💗',spr:'🌼',sum:'☀️',aut:'🍁',hal:'⭐'}[k],6);say(LP(...Z.f[+b.dataset.i-1]));});
+}
+function drawSeaPick(){const B=$('seaBox');if(!B)return;const c=seaPick(),o=[['auto','📅',TR('By the calendar','Według kalendarza')]].concat(Object.keys(SEA).map(k=>[k,SEA[k].e,TR(...SEA[k].n)]),[['off','🚫',TR('No decorations','Bez ozdób')]]);
+  $('seaL').textContent=TR('Decorations at home','Ozdoby w domku');
+  B.innerHTML=o.map(([k,e,n])=>`<button data-k="${k}" class="${k===c?'on':''}" aria-pressed="${k===c}">${e} ${n}</button>`).join('');
+  B.querySelectorAll('button').forEach(b=>b.onclick=()=>{window.__sea=b.dataset.k;try{localStorage.setItem('buddySeason',b.dataset.k);}catch(e){}seaSaid='';drawSeaPick();drawSeason();});}
 function drawRoom(){
   const r=room,c=S.creature,p=$('avp4'),own=r==='liv'&&c!=='human',R=RM[r];
   p.style.background=ROOM[c][0];
@@ -5805,8 +5932,9 @@ function drawRoom(){
   let B=$('rback');if(!B){B=document.createElement('div');B.id='rback';p.insertBefore(B,p.firstChild);}
   B.innerHTML=big&&ru(big[0])?`<button class="rs ${big[0]}" aria-label="${A_()[big[1]].n}"><img src="${ru(big[0])}" alt="" draggable="false"></button>`:'';
   if(B.firstChild)B.firstChild.onclick=()=>{if(!night)doAct(big[1]);};
+  try{drawSeason();}catch(e){}
   /* small things to tap */
-  const deco=ROOM[c][1],pos=[[5,12],[82,12],[5,58],[5,34],[82,12]],acts=ROOMACT[c]||[];
+  const deco=ROOM[c][1],pos=[[5,12],[82,12],[5,58],[5,34],[82,12]],acts=ROOMACT[c]||[];if(r==='liv'&&$('avp4').classList.contains('deco'))pos[2]=pos[3]=[82,36];
   let h=deco.map((e,i)=>TAPROOM[acts[i]]===r?`<span class="tap" data-i="${i}" role="button" style="left:${pos[i][0]}%;top:${pos[i][1]}%;animation-delay:-${(i*0.9).toFixed(1)}s">${window.PT&&PT.room?PT.room(c,i,e):e}</span>`:'').join('');
   const X={lib:['💼',82,12],liv:['🎵',5,12],play:['⚽',82,12]}[r];
   if(X)h+=`<span class="tap" data-x="${r}" role="button" style="left:${X[1]}%;top:${X[2]}%">${window.PT&&PT.em?PT.em(X[0],c):X[0]}</span>`;
@@ -5964,7 +6092,7 @@ function openHome(fromWork){
   if(fromWork){bump('food',-20);bump('water',-20);bump('energy',-30);bump('clean',-15);save();}
   closeSub();drawAv4();drawHome();
   const l=lowest();
-  say(fromWork?`Nareszcie w domu! Dziś była ciężka praca. ${l?NEED_LINE[l]:''}`:`Witaj w domu! ${l?NEED_LINE[l]:`Czuję się świetnie. Poczytamy bajkę albo posłuchamy muzyki?`}`);
+  say(fromWork?`Nareszcie w domu! Dziś była ciężka praca. ${l?NEED_LINE[l]:''}`:`Witaj w domu! ${seaHello()}${l?NEED_LINE[l]:`Czuję się świetnie. Poczytamy bajkę albo posłuchamy muzyki?`}`);
 }
 $('backH').onclick=()=>{stopSong();openBuild(true);};
 $('hWork').onclick=()=>{stopSong();goWork();};
@@ -6006,7 +6134,7 @@ function drawVoices(){
 $('renOk').onclick=()=>{const v=cleanName($('renIn').value);if(!v||!S.creature)return;S.name=v;save();['avName','avName3','avName4'].forEach(id=>{const e=$(id);if(e)e.textContent=v;});
   const s=document.querySelector('.screen.on');if(s&&s.id==='home'&&$('homeTitle'))drawHome&&openHome(false);toast(`✏️ ${v}!`);say(TR(`Hello! My name is ${v} now.`,`Cześć! Teraz mam na imię ${v}.`),null,$('sndInfo'));};
 document.querySelectorAll('.gear').forEach(b=>b.onclick=()=>{$('settings').classList.add('on');drawVoices();$('renL').textContent=TR("Buddy's name",'Imię przyjaciela');$('renIn').value=S.name||'';$('renIn').placeholder=TR('type a name','wpisz imię');$('sndTest').textContent=TR('🔊 Sound test','🔊 Test dźwięku');$('sndInfo').textContent='';});
-$('setClose').onclick=()=>$('settings').classList.remove('on');
+$('setClose').onclick=()=>$('settings').classList.remove('on');new MutationObserver(()=>{if($('settings').classList.contains('on'))drawSeaPick();}).observe($('settings'),{attributes:true,attributeFilter:['class']});
 function sndDiag(){
   const has='speechSynthesis' in window,all=has?speechSynthesis.getVoices():[],mine=voiceList(),ios=/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)&&'ontouchend' in document,andr=/Android/.test(navigator.userAgent);
   let t='';

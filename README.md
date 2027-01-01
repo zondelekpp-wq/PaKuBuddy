@@ -42,3 +42,7 @@ The songs (`m-*.mp3`) are our own orchestral arrangements of traditional and pub
 
 ## Rooms of the house (2027-01-01)
 Seven rooms per buddy (`RM`, `roomsOf` in `index.html`): bedroom, kitchen, bathroom, toilet (people) or garden (animals), living room (animals: their own burrow, hive, hen house...), library, playroom. Care buttons walk the buddy to the right room (`actRoom`) and use the real thing there: bed, bathtub, table, armchair (`poseSvg`). Furniture is kept per room (`S.home.placed[].r`), up to 6 pieces each; `FR` says which room a piece suits, its size and whether it hangs on the wall.
+
+## Seasonal decorations
+
+The house is decorated by the calendar (`season()` in `index.html`): winter 1 Dec - 6 Jan, Valentine's Day 7-14 Feb, spring 20 Mar - 30 Apr, summer 21 Jun - 31 Aug, autumn 23 Sep - 30 Nov, Halloween 24-31 Oct. Nothing religious. Grown-ups can pick a theme or switch decorations off in the settings. Preview: `?season=win|val|spr|sum|aut|hal|off`. Pictures: `d_<season>0` (garland) and `1`-`3` in `art.js`.
