@@ -829,7 +829,7 @@ button:active{transform:scale(.93)}
 #sdec{position:absolute;inset:0;z-index:0;border-radius:inherit;overflow:hidden;pointer-events:none}
 #sdec .sg{position:absolute;left:0;top:0;width:100%;height:auto;filter:drop-shadow(0 4px 3px rgba(90,60,30,.25))}
 #sdec .sd{position:absolute;pointer-events:auto;padding:0;background:none;box-shadow:none;border:0;filter:drop-shadow(0 5px 4px rgba(90,60,30,.25))}#sdec .sd img{display:block;height:100%;width:auto;pointer-events:none}
-#sdec .s_big{left:1%;bottom:calc(var(--fl,80px) + 3%);height:52%}#sdec .k_val1{height:48%}#sdec .s_big.k_hal1{height:31%}#sdec .s_big.k_spr1,#sdec .s_big.k_aut1{height:36%}#sdec .s_big.k_sum1{height:38%}#sdec .s_by{left:25%;bottom:calc(var(--fl,80px) + .5%);height:17%}#sdec .s_rt{right:3%;bottom:calc(var(--fl,80px) + 2%);height:25%}#sdec .s_lf{left:3%;bottom:calc(var(--fl,80px) + 2%);height:27%}#sdec .sd.k_spr2{height:44%}
+#sdec .s_big{left:-3%;bottom:calc(var(--fl,80px) + 3%);height:52%}#sdec .k_val1{height:48%}#sdec .s_big.k_hal1{height:31%}#sdec .s_big.k_spr1,#sdec .s_big.k_aut1{height:36%}#sdec .s_big.k_sum1{height:38%}#sdec .s_by{left:17%;bottom:calc(var(--fl,80px) + .5%);height:17%}#sdec .s_rt{right:3%;bottom:calc(var(--fl,80px) + 2%);height:25%}#sdec .s_lf{left:3%;bottom:calc(var(--fl,80px) + 2%);height:27%}#sdec .sd.k_spr2{height:44%}
 .avpanel.deco .avname{background:rgba(255,255,255,.88);border-radius:16px;padding:0 14px;width:fit-content;max-width:60%;margin:0 auto;line-height:1.25}
 @media (max-height:520px) and (orientation:landscape){.avpanel.deco .avname{font-size:16px;top:4px}}
 #sdec .sp{position:absolute;top:-6%;height:auto;opacity:.85;animation:seaFall 11s linear infinite}
@@ -2457,6 +2457,8 @@ function seaHello(){const k=season();if(!k||seaSaid===k)return '';seaSaid=k;retu
 const SEAP={snow:'<path d="M12 2V22M3.300 7L20.700 17M20.700 7L3.300 17M9.500 3.500L12 6L14.500 3.500M9.500 20.500L12 18L14.500 20.500" stroke="#9CCBEA" stroke-width="2.200" stroke-linecap="round" fill="none"/>',heart:'<path d="M12 21C-3 11 4 1 12 7C20 1 27 11 12 21Z" fill="#FF8FA8"/>',petal:'<path d="M12 2C20 8 19 18 12 22C5 18 4 8 12 2Z" fill="#FFC9DA"/>',leaf:'<path d="M12 2C21 8 20 17 12 20C4 17 3 8 12 2ZM12 8V23" fill="#F0913A" stroke="#B9622A" stroke-width="1.200"/>',star:'<path d="M12 2L14.500 9.500L22 12L14.500 14.500L12 22L9.500 14.500L2 12L9.500 9.500Z" fill="#FFC84A"/>'};
 /* which decoration stands where: [picture, place] */
 const SEAR={liv:[[1,'big'],[2,'by']],bed:[[2,'rt']],kit:[[3,'rt']],lib:[[3,'rt']],play:[[3,'lf'],[2,'rt']],out:[[1,'lf']]};
+document.addEventListener('click',ev=>{const t=ev.target;if(!t.closest||!t.closest('#av4')||night)return;const x=ev.clientX,y=ev.clientY,v=$('av4').getBoundingClientRect(),m=v.left+v.width/2,w=Math.min(v.width,v.height*.9)*.17;
+  if(Math.abs(x-m)<w)return;const hit=[...document.querySelectorAll('#sdec .sd,#rback .rs')].reverse().find(b=>{const q=b.getBoundingClientRect();return x>q.left&&x<q.right&&y>q.top&&y<q.bottom;});if(hit&&hit.offsetParent){ev.stopPropagation();hit.click();}},true);
 function drawSeason(){
   const p=$('avp4'),k=season();let B=$('sdec');
   if(!B){B=document.createElement('div');B.id='sdec';p.insertBefore(B,$('rback')?$('rback').nextSibling:p.firstChild);}
@@ -5907,6 +5909,8 @@ function seaHello(){const k=season();if(!k||seaSaid===k)return '';seaSaid=k;retu
 const SEAP={snow:'<path d="M12 2V22M3.300 7L20.700 17M20.700 7L3.300 17M9.500 3.500L12 6L14.500 3.500M9.500 20.500L12 18L14.500 20.500" stroke="#9CCBEA" stroke-width="2.200" stroke-linecap="round" fill="none"/>',heart:'<path d="M12 21C-3 11 4 1 12 7C20 1 27 11 12 21Z" fill="#FF8FA8"/>',petal:'<path d="M12 2C20 8 19 18 12 22C5 18 4 8 12 2Z" fill="#FFC9DA"/>',leaf:'<path d="M12 2C21 8 20 17 12 20C4 17 3 8 12 2ZM12 8V23" fill="#F0913A" stroke="#B9622A" stroke-width="1.200"/>',star:'<path d="M12 2L14.500 9.500L22 12L14.500 14.500L12 22L9.500 14.500L2 12L9.500 9.500Z" fill="#FFC84A"/>'};
 /* which decoration stands where: [picture, place] */
 const SEAR={liv:[[1,'big'],[2,'by']],bed:[[2,'rt']],kit:[[3,'rt']],lib:[[3,'rt']],play:[[3,'lf'],[2,'rt']],out:[[1,'lf']]};
+document.addEventListener('click',ev=>{const t=ev.target;if(!t.closest||!t.closest('#av4')||night)return;const x=ev.clientX,y=ev.clientY,v=$('av4').getBoundingClientRect(),m=v.left+v.width/2,w=Math.min(v.width,v.height*.9)*.17;
+  if(Math.abs(x-m)<w)return;const hit=[...document.querySelectorAll('#sdec .sd,#rback .rs')].reverse().find(b=>{const q=b.getBoundingClientRect();return x>q.left&&x<q.right&&y>q.top&&y<q.bottom;});if(hit&&hit.offsetParent){ev.stopPropagation();hit.click();}},true);
 function drawSeason(){
   const p=$('avp4'),k=season();let B=$('sdec');
   if(!B){B=document.createElement('div');B.id='sdec';p.insertBefore(B,$('rback')?$('rback').nextSibling:p.firstChild);}
