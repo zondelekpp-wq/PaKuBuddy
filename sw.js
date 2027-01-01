@@ -1,5 +1,5 @@
 /* MaZuZoBuddy service worker – always the newest version when online, full app offline */
-const VERSION='2027.01.01-27';
+const VERSION='2027.01.01-28';
 const CACHE='pakubuddy-'+VERSION;
 const FILES=['./','index.html','paint.js','art.js','family.js','install.js','manifest.webmanifest','icon.svg','start-p.webp','start-l.webp','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png','qr.svg'];
 /* the orchestra lives in its own box, so updates of the app do not download it again */

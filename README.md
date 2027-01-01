@@ -39,3 +39,6 @@ Pictures are 300×240 SVG; every `<g data-p="…">` is a part children can zoom 
 
 ## Music
 The songs (`m-*.mp3`) are our own orchestral arrangements of traditional and public-domain melodies, rendered with the MuseScore General SoundFont (MIT licence, S. Christian Collins and contributors).
+
+## Rooms of the house (2027-01-01)
+Seven rooms per buddy (`RM`, `roomsOf` in `index.html`): bedroom, kitchen, bathroom, toilet (people) or garden (animals), living room (animals: their own burrow, hive, hen house...), library, playroom. Care buttons walk the buddy to the right room (`actRoom`) and use the real thing there: bed, bathtub, table, armchair (`poseSvg`). Furniture is kept per room (`S.home.placed[].r`), up to 6 pieces each; `FR` says which room a piece suits, its size and whether it hangs on the wall.
