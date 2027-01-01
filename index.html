@@ -790,6 +790,41 @@ button:active{transform:scale(.93)}
  .foods.songs{display:flex;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.foods.songs::-webkit-scrollbar{display:none}.foods.songs .food{flex:0 0 88px}
  #home .piano{height:96px;min-height:96px}
 }
+/* big buttons at the bottom: children look for them there */
+.foot{display:flex;gap:12px;justify-content:center;flex:none}
+.foot:empty{display:none}
+.fbtn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;padding:8px 20px;border-radius:22px;background:#fff;color:#6B4FA8;font-size:20px;font-weight:700;line-height:1.15;box-shadow:0 0 0 2px #E6DAFB,0 6px 0 #E6DAFB}
+.fbtn .fi{font-size:28px;line-height:1;flex:none}
+.fbtn.main{background:linear-gradient(#FF9EC4,#FF7AAE);color:#fff;box-shadow:0 6px 0 #E35D96}
+.fbtn:active{transform:translateY(4px);box-shadow:0 2px 0 #E6DAFB}
+#exFoot,#mFoot{grid-column:1/-1}#exFoot .fbtn,#mFoot .fbtn,#qFoot .fbtn{flex:1;max-width:420px}
+.exbox,.meetbox{grid-template-rows:minmax(0,1fr) auto}
+#home .side:not(.subopen) #subFoot{display:none}#subFoot{padding-bottom:6px}#subFoot .fbtn{flex:1}
+#fDone{display:none}
+#home .side.subopen .needs{display:none}
+.growb{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;padding-bottom:6px}.growb .gbtns:empty{display:none}.growb .fbtn{min-height:52px}.growb .gbtns button{min-height:52px}
+.setbox > .bigbtn:last-child{position:sticky;bottom:0;z-index:2}
+@media (orientation:portrait){.exbox{grid-template-rows:38% minmax(0,1fr) auto}.meetbox{grid-template-rows:38% minmax(0,1fr) auto}}
+@media (max-width:760px) and (orientation:portrait){
+ .meetbox{grid-template-rows:30% minmax(0,1fr) auto !important}.exbox{grid-template-rows:34% minmax(0,1fr) auto}
+ .foot{gap:8px}.fbtn{min-height:52px;font-size:16px;padding:6px 10px;border-radius:18px;gap:6px}.fbtn .fi{font-size:24px}
+ #time .bottom,#subject .bottom{flex-direction:column;align-items:stretch}#time .bottom .bubble,#subject .bottom .bubble{flex:0 0 auto}
+ #subFoot .fbtn{min-height:46px}
+ .bottom .fback{order:3;flex:1}.growb{flex-wrap:nowrap}.growb .gbtns{flex-wrap:nowrap;gap:6px}.growb .gbtns button{padding:6px 10px;font-size:14px}
+}
+@media (max-height:520px) and (orientation:landscape){.meetbox{grid-template-rows:minmax(0,1fr) auto !important}.fbtn{min-height:40px;font-size:15px;padding:4px 12px}.fbtn .fi{font-size:20px}
+ .navbar{padding:3px 10px}.navbar button{flex-direction:row;justify-content:center;gap:6px;padding:3px 6px}.navbar .ni{font-size:22px}
+ #home .side.subopen .bubble{display:none}
+ #time .bottom .bubble,#subject .bottom .bubble{min-height:0;height:46px;overflow:auto;font-size:15px;padding:5px 14px}#time .bubble .who,#subject .bubble .who{display:none}
+ #subject .subjHead{padding:4px 12px;margin:2px 0}#subject .subjHead .sem{font-size:24px}#subject .subjHead .sbar{display:none}
+ #subject .sitem .thumb{height:76px}#subject .sitem small{display:none}
+ .tnode b{display:none}.tnode{min-height:0}.tline{flex:none}.fig .pt-por{width:60px;height:60px}.fig small{display:none}
+ .gsay{display:none}.gfoot{padding-top:6px}.gtop{min-height:40px}
+ .gpad{grid-template-columns:repeat(4,64px);grid-template-rows:40px}.gpad .u,.gpad .l,.gpad .d,.gpad .r{grid-row:1;grid-column:auto}
+ .growb .fbtn,.growb .gbtns button{min-height:40px;padding:4px 14px}
+ .qbox{padding:10px 16px !important;gap:6px !important}.qa{padding:8px 12px}
+ .bottom .bubble{max-height:64px;min-height:0;overflow:auto;font-size:15px;padding:6px 14px}
+}
 </style>
 </head>
 <body>
@@ -813,14 +848,14 @@ button:active{transform:scale(.93)}
   <div class="top"><button class="mini" id="backC" aria-label="Back">⬅</button><div class="logo">Pick a <span>name</span></div><div class="sp"></div>
     <button class="mini" data-act="slow" aria-label="Slower voice">🐢</button><button class="mini" data-act="mute" aria-label="Sound">🔊</button></div>
   <div class="namewrap"><div class="avsmall" id="nameAv"></div><div class="names" id="nameGrid"></div></div>
-  <div class="bottom"><div class="bubble" data-cap></div><button class="bigbtn lil hidden" id="pickName">💖 This name!</button></div>
+  <div class="bottom"><div class="bubble" data-cap></div><button class="fbtn fback" id="backC2"></button><button class="bigbtn lil hidden" id="pickName">💖 This name!</button></div>
 </section>
 
 <section class="screen" id="gender">
   <div class="top"><button class="mini" id="backG" aria-label="Back">⬅</button><div class="logo">Girl or <span>boy?</span></div><div class="sp"></div>
     <button class="mini" data-act="slow" aria-label="Slower voice">🐢</button><button class="mini" data-act="mute" aria-label="Sound">🔊</button></div>
   <div class="gcards" id="gcards"></div>
-  <div class="bottom"><div class="bubble" data-cap></div><button class="bigbtn hidden" id="pickG">Yes! 💖</button></div>
+  <div class="bottom"><div class="bubble" data-cap></div><button class="fbtn fback" id="backG2"></button><button class="bigbtn hidden" id="pickG">Yes! 💖</button></div>
 </section>
 
 <section class="screen" id="dress">
@@ -879,6 +914,7 @@ button:active{transform:scale(.93)}
       </div>
       <div id="sub" class="hidden"></div>
       <div class="bubble" data-cap></div>
+      <div class="foot" id="subFoot"></div>
     </div>
   </div>
 </section>
@@ -888,7 +924,7 @@ button:active{transform:scale(.93)}
     <div class="stars" id="tcount"></div><button class="mini" data-act="slow" aria-label="Slower voice">🐢</button><button class="mini" data-act="mute" aria-label="Sound">🔊</button></div>
   <div class="tline" id="tline"></div>
   <div class="eraPanel" id="eraPanel"><div id="eraDeco"></div><div class="eraHead" id="eraHead"></div><div class="figs" id="figs"></div></div>
-  <div class="bottom"><div class="bubble" data-cap></div></div>
+  <div class="bottom"><div class="bubble" data-cap></div><div class="foot" id="timeFoot"></div></div>
 </section>
 
 <section class="screen" id="school">
@@ -902,7 +938,7 @@ button:active{transform:scale(.93)}
     <button class="mini" data-act="slow" aria-label="Slower voice">🐢</button><button class="mini" data-act="mute" aria-label="Sound">🔊</button></div>
   <div class="subjHead" id="subjHead"></div>
   <div class="stl" id="stl"></div>
-  <div class="bottom"><div class="bubble" data-cap></div></div>
+  <div class="bottom"><div class="bubble" data-cap></div><div class="foot" id="subjectFoot"></div></div>
 </section>
 <section class="screen" id="build">
   <div class="top"><div class="logo">MaZuZo<span>Buddy</span></div><div class="sp"></div>
@@ -939,17 +975,17 @@ button:active{transform:scale(.93)}
   <div class="morebox" id="moreBox"></div>
   <button class="bigbtn lil" id="setClose">Done</button></div></div>
 <div class="confirm" id="meet"><div class="meetbox"><button class="mini mclose" id="mClose" aria-label="Close">✖</button>
-  <div class="meetStage" id="meetStage"><div class="mAv" id="mAv"></div><div class="mFig" id="mFig"></div></div><div class="mInfo" id="mInfo"></div></div></div>
+  <div class="meetStage" id="meetStage"><div class="mAv" id="mAv"></div><div class="mFig" id="mFig"></div></div><div class="mInfo" id="mInfo"></div><div class="foot" id="mFoot"></div></div></div>
 <div class="confirm" id="exh"><div class="exbox"><button class="mini mclose" id="exClose" aria-label="Close">✖</button>
   <div class="exStage" id="exStage"></div>
   <div class="exSide"><div><div class="exName" id="exName"></div><div class="exWhen" id="exWhen"></div></div>
    <div class="exTabs" id="exTabs"><button data-t="look"><span>🔎</span><i id="tbLook">Up close</i></button><button data-t="made"><span>🧱</span><i id="tbMade">Made of</i></button><button data-t="how"><span>🛠️</span><i id="tbHow">How it was made</i></button><button data-t="quiz"><span>❓</span><i id="tbQuiz">Quiz</i></button></div>
-   <div class="exBody" id="exBody"></div></div></div></div>
+   <div class="exBody" id="exBody"></div></div><div class="foot" id="exFoot"></div></div></div>
 <div class="gameov" id="gameov"><div class="gtop"><div class="gtitle" id="gTitle"></div><div class="gscore" id="gScore"></div><button class="gclose" id="gClose" aria-label="Close">✖</button></div>
   <div class="gstage" id="gStage"></div>
   <div class="gfoot"><div class="gprog" id="gProg"><span id="gProgT"></span><div class="bar"><i id="gProgB"></i></div></div>
    <div class="gpad" id="gPad"><button class="u" aria-label="Up">⬆️</button><button class="l" aria-label="Left">⬅️</button><button class="d" aria-label="Down">⬇️</button><button class="r" aria-label="Right">➡️</button></div>
-   <div class="gsay" id="gSay"></div><div class="gbtns" id="gBtns"></div></div></div>
+   <div class="gsay" id="gSay"></div><div class="growb"><button class="fbtn" id="gBack"></button><div class="gbtns" id="gBtns"></div></div></div></div>
 <nav class="navbar" id="navbar" aria-label="Places">
   <button data-n="body"><span class="ni">🫀</span><span class="nl">Body</span></button><button data-n="dress"><span class="ni">👚</span><span class="nl">Clothes</span></button><button data-n="home"><span class="ni">🏠</span><span class="nl">Home</span></button><button data-n="work"><span class="ni">💼</span><span class="nl">Work</span></button><button data-n="school"><span class="ni">🏫</span><span class="nl">School</span></button></nav>
 <div class="warp" id="warp"><div class="clock">🕰️</div><div class="wtxt"></div></div>
@@ -2325,7 +2361,7 @@ function doAct(k,quick){
   say(a.do+' Tap the question mark to find out why!',()=>setTimeout(nudgeNeed,600));
 }
 $('whyBtn').onclick=()=>{if(lastAct)say(lastAct.why);};
-function openSub(){const s=$('sub');s.classList.remove('hidden');$('homeMain').classList.add('hidden');document.querySelector('#home .side').classList.add('subopen');return s;}
+function openSub(){const s=$('sub');s.classList.remove('hidden');$('homeMain').classList.add('hidden');document.querySelector('#home .side').classList.add('subopen');foot('subFoot',[['🏠',TR('Back to the house','Wróć do domku'),()=>{const x=$('xRead')||$('xSub');if(x)x.onclick();else closeSub();}]]);return s;}
 function closeSub(){document.querySelector('#home .side').classList.remove('reading','subopen');$('sub').innerHTML='';$('sub').classList.add('hidden');$('homeMain').classList.remove('hidden');}
 function openFood(){
   const sub=openSub();
@@ -2657,14 +2693,17 @@ const QZ_OV={bunny:{coat:FURQ},dog:{coat:FURQ},
 function quizFor(k){const o=QZ_OV[S.creature]&&QZ_OV[S.creature][k];return o||QZ[k];}
 let QS=null;
 function openQuiz(k){QS={k,list:quizFor(k),i:0,ok:0};$('quiz').classList.add('on');quizStep();}
+function closeQuiz(){tok++;try{speechSynthesis.cancel()}catch(e){}talking(false);$('quiz').classList.remove('on');}
 function quizStep(){
   if(QS.i>=QS.list.length){const all=QS.ok===QS.list.length;
-    $('qbox').innerHTML=`<div class="qhead">🧠 ${TR('Quiz','Quiz')}</div><div class="qres">${all?'🏆':'⭐'} ${QS.ok} / ${QS.list.length}</div><button class="bigbtn" id="qDone">${TR('Done','Gotowe')}</button>`;
-    if(all)confetti($('qbox'),60);$('qDone').onclick=()=>$('quiz').classList.remove('on');
+    $('qbox').innerHTML=`<div class="qhead">🧠 ${TR('Quiz','Quiz')}</div><div class="qres">${all?'🏆':'⭐'} ${QS.ok} / ${QS.list.length}</div><div class="foot" id="qFoot"></div>`;
+    foot('qFoot',[['🔁',TR('Once more','Jeszcze raz'),()=>openQuiz(QS.k)],['🫀',T_BACK(),closeQuiz,true]]);
+    if(all)confetti($('qbox'),60);
     say(all?TR('Perfect score! You really know your stuff!','Wszystko dobrze! Naprawdę dużo wiesz!'):TR(`You got ${QS.ok} out of ${QS.list.length}. Great try! You can play again any time.`,`Dobre odpowiedzi: ${QS.ok} z ${QS.list.length}. Super próba! Możesz zagrać jeszcze raz.`));return;}
   const d=QS.list[QS.i][VOICE_LANG],ans=shuffle([1,2,3]);
   $('qbox').innerHTML=`<div class="qhead">🧠 ${TR('Quiz','Quiz')} · ${QS.i+1}/${QS.list.length}</div><div class="qq">${d[0]}</div>`+
-    ans.map(a=>`<button class="qa" data-a="${a}">${d[a]}</button>`).join('')+`<div class="qx" id="qx"></div>`;
+    ans.map(a=>`<button class="qa" data-a="${a}">${d[a]}</button>`).join('')+`<div class="qx" id="qx"></div><div class="foot" id="qFoot"></div>`;
+  foot('qFoot',[['🫀',T_BACK(),closeQuiz]]);
   stag($('qbox').querySelectorAll('.qa'),80);
   let tried=false;
   $('qbox').querySelectorAll('.qa').forEach(b=>b.onclick=()=>{
@@ -2864,7 +2903,7 @@ function travel(i,then){
   setTimeout(()=>{ov.classList.remove('on');then&&then();},1450);
 }
 function openTime(focusFig){
-  show('time');S.met=S.met||{};
+  show('time');S.met=S.met||{};timeFrom='';foot('timeFoot',[fromSchool?['🏫',TR('Back to school','Wróć do szkoły'),()=>$('backT').onclick()]:['🫀',TR('Back to the body','Wróć do ciała'),()=>$('backT').onclick()]]);
   const first=ERAS.findIndex((e,i)=>eraOpen(i)&&!eraDone(e.id));curEra=focusFig?ERAS.findIndex(e=>e.id===FIG.find(f=>f.id===focusFig).era):(first<0?ERAS.length-1:first);
   drawTimeline();drawEra(false);
   if(focusFig){travel(curEra,()=>{drawEra(true);meet(focusFig);});}
@@ -2889,21 +2928,33 @@ function drawEra(speak){
   stag($('figs').querySelectorAll('.fig'),120);
   if(speak)say(`${t[2]} ${TR('Tap someone to meet them!','Dotknij kogoś, żeby go poznać!')}`);
 }
-let MT=null;
+let MT=null,timeFrom='';
+/* big buttons at the bottom of the screen: [picture, label, what it does, main one, id] */
+function foot(id,list){const f=$(id);f.innerHTML='';list.forEach(([e,t,fn,main,bid])=>{const b=document.createElement('button');b.className='fbtn'+(main?' main':'');if(bid)b.id=bid;b.innerHTML=`<span class="fi">${e}</span><span>${t}</span>`;b.onclick=fn;f.appendChild(b);});}
+const T_BACK=()=>TR('Back to learning','Wróć do nauki'),T_NEXT=()=>TR('Next lesson','Następna lekcja');
+/* what comes after this lesson or person */
+function nextLesson(id){if($('subject').classList.contains('on')&&curSub){const l=itemsFor(curSub),i=l.findIndex(x=>x.id===id);return l.slice(i+1).concat(l.slice(0,i)).find(x=>itemOpen(l,l.indexOf(x))&&!itemDone(x))||null;}
+  const l=FIG.filter(f=>f.era===ERAS[curEra].id),i=l.findIndex(f=>f.id===id),n=l.slice(i+1).concat(l.slice(0,i)).find(f=>!S.met[f.id]);return n?{k:'f',id:n.id,f:n}:null;}
+function goLesson(it){tok++;try{speechSynthesis.cancel()}catch(e){}talking(false);SCH().seenNew[it.id]=1;save();
+  if(it.k==='x'){$('meet').classList.remove('on');openExhibit(it.id);}else{$('exh').classList.remove('on');if($('subject').classList.contains('on'))curEra=ERAS.findIndex(e=>e.id===it.f.era);meet(it.id);}}
 function meet(id){
   S.met=S.met||{};
   const f=FIG.find(x=>x.id===id),d=f[VOICE_LANG];MT={f,step:0};
   const m=$('meet');m.classList.add('on');
   $('mAv').innerHTML=render(S.creature,S.built,OPT());$('mFig').innerHTML=portrait(f);
   $('mInfo').innerHTML=`<div class="mname">${f.e} ${d[0]}</div><div class="myears">${d[1]} · ${d[2]}</div><div class="mbio" id="mBio"></div>
-   <div class="mbtns"><button id="mAgain">🔊 ${TR('Again','Jeszcze raz')}</button><button class="bigbtn" id="mQ">❓ ${TR('Question','Pytanie')}</button></div><div id="mQuiz"></div>`;
+   <div class="mbtns"><button id="mAgain">🔊 ${TR('Again','Jeszcze raz')}</button></div><div id="mQuiz"></div>`;
   try{$('mFig').animate([{transform:'translateX(60px) scale(.7)',opacity:0},{transform:'none',opacity:1}],{duration:700,easing:SPRING});$('mAv').animate([{transform:'translateX(-60px) scale(.7)',opacity:0},{transform:'none',opacity:1}],{duration:700,easing:SPRING});}catch(e){}
   setTimeout(()=>{const h=document.createElement('span');h.className='spark';h.textContent='🤝';h.style.left='47%';h.style.top='30%';$('meetStage').appendChild(h);setTimeout(()=>h.remove(),1500);},500);
   const intro=TR(`${S.name} meets ${d[0]}, ${d[2]}. `,`${S.name} poznaje: ${d[0]}, ${d[2]}. `);
   const go=()=>say(intro+d[3],()=>say(TR('Ready for a question? Tap the question button!','Czas na pytanie! Dotknij przycisku: pytanie!')),$('mBio'));
-  go();$('mAgain').onclick=go;$('mQ').onclick=()=>meetQuiz();
+  go();$('mAgain').onclick=go;meetFoot(0);
   $('mClose').onclick=()=>{tok++;try{speechSynthesis.cancel()}catch(e){};talking(false);m.classList.remove('on');drawTimeline();drawEra(false);if($('subject').classList.contains('on'))drawSubject();};
 }
+function meetFoot(st){const body=timeFrom==='body',sub=$('subject').classList.contains('on'),L=[[body?'🫀':sub?'🏫':'🕰️',body||sub?T_BACK():TR('Back to the journey','Wróć do podróży'),()=>{$('mClose').onclick();if(body){timeFrom='';openBuild(true);}},st===2&&body]];
+  if(!st)L.push(['❓',TR('Question','Pytanie'),()=>meetQuiz(),true]);
+  if(st===2&&!body){const n=nextLesson(MT.f.id);if(n)L.push(['➡️',n.k==='f'?TR('Next person','Następna postać'):T_NEXT(),()=>goLesson(n),true]);}
+  foot('mFoot',L);return L.length>1;}
 function meetQuiz(){
   const f=MT.f,d=f[VOICE_LANG];
   const list=[{en:[f.en[4],f.en[5],f.en[6],f.en[7],f.en[8]],pl:[f.pl[4],f.pl[5],f.pl[6],f.pl[7],f.pl[8]]}];
@@ -2913,9 +2964,9 @@ function meetQuiz(){
     if(i>=list.length){
       const first=!S.met[f.id];S.met[f.id]=Date.now();save();
       if(first){gain(20);stat('figures');if($('subject').classList.contains('on')&&curSub)subjGain(curSub,20);}
-      $('mQuiz').innerHTML=`<div class="qres">🎟️ ${ok} / ${list.length}</div>`;confetti($('meetStage'),50);
+      $('mQuiz').innerHTML=`<div class="qres">🎟️ ${ok} / ${list.length}</div>`;confetti($('meetStage'),50);const more=meetFoot(2);
       const er=ERAS[curEra],dn=eraDone(er.id);
-      say(TR(`Brilliant! ${d[0]} gives ${S.name} a stamp for the time passport!`,`Świetnie! ${d[0]} daje pieczątkę do paszportu czasu!`)+(dn&&first?' '+TR('You finished this era! The next one is unlocked.','Ta epoka jest ukończona! Następna jest odblokowana.'):''));
+      say(TR(`Brilliant! ${d[0]} gives ${S.name} a stamp for the time passport!`,`Świetnie! ${d[0]} daje pieczątkę do paszportu czasu!`)+(dn&&first?' '+TR('You finished this era! The next one is unlocked.','Ta epoka jest ukończona! Następna jest odblokowana.'):'')+' '+(more?TR('Tap a button at the bottom: go back, or meet the next one!','Dotknij przycisku na dole: wracamy albo idziemy dalej!'):TR('Tap the button at the bottom to go back!','Dotknij przycisku na dole, żeby wrócić!')));
       if(dn&&first){stat('eras');setTimeout(()=>{toast(`🕰️ ${TR('Era complete','Epoka ukończona')}: <b>${er[VOICE_LANG][0]}</b>!`);confetti(document.body,80);},900);}
       return;}
     const q=list[i][VOICE_LANG],ans=shuffle([1,2,3]);let tried=false;
@@ -2931,11 +2982,11 @@ function meetQuiz(){
     });
     say(q[0]+' '+ans.map(a=>q[a]).join(TR('? Or ','? Czy '))+'?');
   };
-  $('mQ').style.display='none';step();
+  meetFoot(1);step();
 }
 $('backT').onclick=()=>{if(fromSchool){fromSchool=false;openSchool();}else openBuild(true);};
 document.querySelectorAll('.tmBtn').forEach(b=>b.onclick=()=>{stopSong&&stopSong();openSchool();});
-$('quizB').onclick=()=>{if(!cur)return;fromSchool=false;openTime(SYS_FIG[cur]);};
+$('quizB').onclick=()=>{if(!cur)return;fromSchool=false;openTime(SYS_FIG[cur]);timeFrom='body';};
 $('quizB').innerHTML=`<span class="ic">🕰️</span>${TR('Quiz','Quiz')}`;
 BADGES.push(['traveller','🕰️','Time Traveller','Podróżnik w czasie',()=>ERAS.every(e=>eraDone(e.id))],['historian','🎟️','History Buff','Znawca historii',()=>Object.keys(S.met||{}).length>=15]);
 /* ===================== School: subjects, timelines, exhibits ===================== */
@@ -3537,7 +3588,7 @@ function openSubject(id,focus){
   if(!focus)say(s[VOICE_LANG][1]+' '+TR('This is the timeline of this subject, from long ago to today. Tap something to look at it closely!','To oś czasu tej dziedziny, od dawnych czasów do dziś. Dotknij czegoś, żeby przyjrzeć się z bliska!'));
 }
 function drawSubject(focus){
-  if(!curSub)return;paintSubjHead();
+  if(!curSub)return;paintSubjHead();foot('subjectFoot',[['🏫',TR('All classrooms','Wszystkie sale'),()=>openSchool()]]);
   const list=itemsFor(curSub);let nextI=list.findIndex((it,i)=>itemOpen(list,i)&&!itemDone(it));
   $('stl').innerHTML=`<div class="rail"></div>`+list.map((it,i)=>{const op=itemOpen(list,i),dn=itemDone(it);
     let thumb,name,sm,kind;
@@ -3608,10 +3659,16 @@ function lookPart(p){
   say(`${info[0]}. ${info[1]}`,null,$('exText'));
 }
 function showAllParts(){$('exStage').querySelectorAll('[data-p]').forEach(g=>g.classList.remove('hid'));$('exZ')&&$('exZ').classList.remove('building');}
+function exFoot(t,done){const L=[['🏫',T_BACK(),()=>$('exClose').onclick()]];
+  if(t==='look')L.push(['🧱',TR('What is it made of?','Z czego to jest?'),()=>exTab('made'),true]);
+  if(t==='made')L.push(['🛠️',TR('How was it made?','Jak to powstało?'),()=>exTab('how'),true]);
+  if(t==='how')L.push(['▶',TR('Start building','Zacznij budować'),null,true,'stNext']);
+  if(done){const n=nextLesson(EX.x.id);if(n)L.push(['➡️',T_NEXT(),()=>goLesson(n),true]);}
+  foot('exFoot',L);return L.length>1;}
 function exTab(t,quiet){
   EX.tab=t;showAllParts();unzoom();if(EX.pic)$('exZ').classList.toggle('pic',t!=='how');
   document.querySelectorAll('#exTabs button').forEach(b=>b.classList.toggle('sel',b.dataset.t===t));
-  const d=EX.d,B=$('exBody'),sc=SCH();
+  const d=EX.d,B=$('exBody'),sc=SCH();exFoot(t);
   if(t==='look'){
     B.innerHTML=`<div class="chips">${Object.entries(d.p).map(([k,v])=>`<button data-p="${k}" class="${sc.parts[EX.x.id+':'+k]?'seen':''}">${v[0]}</button>`).join('')}</div><div class="exText" id="exText">${d.i}</div>`;
     B.querySelectorAll('.chips button').forEach(c=>c.onclick=()=>lookPart(c.dataset.p));stag(B.querySelectorAll('.chips button'),40);
@@ -3625,7 +3682,7 @@ function exTab(t,quiet){
   }
   if(t==='how'){
     EX.step=-1;
-    B.innerHTML=`<div class="steps">${d.s.map((s,i)=>`<div class="step" data-i="${i}"><span class="sn">${i+1}</span><span>${s[0]}</span></div>`).join('')}</div><div class="exBtns"><button class="bigbtn" id="stNext">▶ ${TR('Start building','Zacznij budować')}</button></div>`;
+    B.innerHTML=`<div class="steps">${d.s.map((s,i)=>`<div class="step" data-i="${i}"><span class="sn">${i+1}</span><span>${s[0]}</span></div>`).join('')}</div>`;
     $('exZ').classList.add('building');
     $('exStage').querySelectorAll('[data-p]').forEach(g=>g.classList.add('hid'));
     $('stNext').onclick=nextStep;
@@ -3638,8 +3695,8 @@ function exTab(t,quiet){
     B.querySelectorAll('.qa').forEach(b=>b.onclick=()=>{
       if(b.classList.contains('no')||B.querySelector('.qa.yes'))return;
       if(+b.dataset.a===1){b.classList.add('yes');confetti(b,30);B.querySelector('.qx').textContent=q[4];
-        const first=!sc.done[EX.x.id];if(first){sc.done[EX.x.id]=Date.now();save();subjGain(EX.x.sub,tried?10:15);stat('quiz');stat('exhibits');}
-        say(TR('Correct! ','Dobrze! ')+q[4]+(first?' '+TR('You unlocked the next thing on the timeline!','Odblokowujesz kolejny punkt na osi czasu!'):''));}
+        const first=!sc.done[EX.x.id];if(first){sc.done[EX.x.id]=Date.now();save();subjGain(EX.x.sub,tried?10:15);stat('quiz');stat('exhibits');}const more=exFoot('quiz',true);
+        say(TR('Correct! ','Dobrze! ')+q[4]+(first?' '+TR('You unlocked the next thing on the timeline!','Odblokowujesz kolejny punkt na osi czasu!'):'')+' '+(more?TR('Tap a button at the bottom: back to learning, or the next lesson!','Dotknij przycisku na dole: wróć do nauki albo następna lekcja!'):TR('Tap the button at the bottom to go back to learning!','Dotknij przycisku na dole, żeby wrócić do nauki!')));}
       else{tried=true;b.classList.add('no');try{b.animate([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'none'}],{duration:350});}catch(e){}say(TR('Not quite. Try again!','Jeszcze nie. Spróbuj ponownie!'));}
     });
     say(q[0]+' '+ans.map(a=>q[a]).join(TR('? Or ','? Czy '))+'?');
@@ -3721,15 +3778,16 @@ function gEnd(kind,score,stars,msg){if(stars>=2)fanfare(.35);
   gStop();S.games=S.games||{};const best=S.games[kind]||0;const isBest=score>best;if(isBest)S.games[kind]=score;
   bump('fun',kind==='teeth'?10:35);if(kind!=='teeth'){bump('energy',-8);bump('food',-4);}
   careDone();gain(5+stars*3);stat('games');save();
-  if(kind==='teeth'){confetti($('gStage'),60);praise(TR('Super! Sparkly teeth!','Super! Ząbki lśnią!'));gButtons([[`🔁 ${TR('Brush again','Myj jeszcze raz')}`,openTeeth,true],[`🏠 ${TR('Home','Domek')}`,gClose]]);gSay(msg);return;}
+  if(kind==='teeth'){confetti($('gStage'),60);praise(TR('Super! Sparkly teeth!','Super! Ząbki lśnią!'));gButtons([[`🔁 ${TR('Brush again','Myj jeszcze raz')}`,openTeeth,true]]);gSay(msg);return;}
   const d=document.createElement('div');d.className='gend';
   d.innerHTML=`<div><div class="gstars">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div><b>${score}</b>${isBest&&best?`<div>🏆 ${TR('New record!','Nowy rekord!')}</div>`:best?`<div>${TR('Record','Rekord')}: ${Math.max(best,score)}</div>`:''}</div>`;
   $('gStage').appendChild(d);try{d.firstChild.animate([{transform:'scale(.4)',opacity:0},{transform:'scale(1.08)',opacity:1,offset:.7},{transform:'none'}],{duration:650,easing:SPRING});}catch(e){}
   if(stars>=2)confetti($('gStage'),60);if(stars>=1)praise();
-  gButtons([[`🔁 ${TR('Play again','Jeszcze raz')}`,()=>GAMES[kind].start(),true],[`🎮 ${TR('Other games','Inne gry')}`,()=>{gClose();openGames();}],[`🏠 ${TR('Home','Domek')}`,gClose]]);
+  gButtons([[`🔁 ${TR('Play again','Jeszcze raz')}`,()=>GAMES[kind].start(),true],[`🎮 ${TR('Other games','Inne gry')}`,()=>{gClose();openGames();}]]);
   gSay(msg+' '+TR('Playing makes your brain and muscles stronger, and it makes you happy too!','Zabawa wzmacnia mózg i mięśnie, i do tego daje dużo radości!'));
 }
-$('gClose').onclick=gClose;
+$('gClose').onclick=gClose;$('gBack').innerHTML=`<span class="fi">🏠</span><span>${TR('Home','Domek')}</span>`;$('gBack').onclick=gClose;
+['backC','backG'].forEach(k=>{const b=$(k+'2');b.innerHTML=`<span class="fi">⬅️</span><span>${TR('Back','Wróć')}</span>`;b.onclick=()=>$(k).onclick();});
 /* ---------- picker ---------- */
 function openGames(){
   const sub=openSub();
@@ -5604,7 +5662,7 @@ function doAct(k,quick){
   say(a.do+' Dotknij znaku zapytania, żeby dowiedzieć się dlaczego!',()=>setTimeout(nudgeNeed,600));
 }
 $('whyBtn').onclick=()=>{if(lastAct)say(lastAct.why);};
-function openSub(){const s=$('sub');s.classList.remove('hidden');$('homeMain').classList.add('hidden');document.querySelector('#home .side').classList.add('subopen');return s;}
+function openSub(){const s=$('sub');s.classList.remove('hidden');$('homeMain').classList.add('hidden');document.querySelector('#home .side').classList.add('subopen');foot('subFoot',[['🏠',TR('Back to the house','Wróć do domku'),()=>{const x=$('xRead')||$('xSub');if(x)x.onclick();else closeSub();}]]);return s;}
 function closeSub(){document.querySelector('#home .side').classList.remove('reading','subopen');$('sub').innerHTML='';$('sub').classList.add('hidden');$('homeMain').classList.remove('hidden');}
 function openFood(){
   const sub=openSub();
@@ -5936,14 +5994,17 @@ const QZ_OV={bunny:{coat:FURQ},dog:{coat:FURQ},
 function quizFor(k){const o=QZ_OV[S.creature]&&QZ_OV[S.creature][k];return o||QZ[k];}
 let QS=null;
 function openQuiz(k){QS={k,list:quizFor(k),i:0,ok:0};$('quiz').classList.add('on');quizStep();}
+function closeQuiz(){tok++;try{speechSynthesis.cancel()}catch(e){}talking(false);$('quiz').classList.remove('on');}
 function quizStep(){
   if(QS.i>=QS.list.length){const all=QS.ok===QS.list.length;
-    $('qbox').innerHTML=`<div class="qhead">🧠 ${TR('Quiz','Quiz')}</div><div class="qres">${all?'🏆':'⭐'} ${QS.ok} / ${QS.list.length}</div><button class="bigbtn" id="qDone">${TR('Done','Gotowe')}</button>`;
-    if(all)confetti($('qbox'),60);$('qDone').onclick=()=>$('quiz').classList.remove('on');
+    $('qbox').innerHTML=`<div class="qhead">🧠 ${TR('Quiz','Quiz')}</div><div class="qres">${all?'🏆':'⭐'} ${QS.ok} / ${QS.list.length}</div><div class="foot" id="qFoot"></div>`;
+    foot('qFoot',[['🔁',TR('Once more','Jeszcze raz'),()=>openQuiz(QS.k)],['🫀',T_BACK(),closeQuiz,true]]);
+    if(all)confetti($('qbox'),60);
     say(all?TR('Perfect score! You really know your stuff!','Wszystko dobrze! Naprawdę dużo wiesz!'):TR(`You got ${QS.ok} out of ${QS.list.length}. Great try! You can play again any time.`,`Dobre odpowiedzi: ${QS.ok} z ${QS.list.length}. Super próba! Możesz zagrać jeszcze raz.`));return;}
   const d=QS.list[QS.i][VOICE_LANG],ans=shuffle([1,2,3]);
   $('qbox').innerHTML=`<div class="qhead">🧠 ${TR('Quiz','Quiz')} · ${QS.i+1}/${QS.list.length}</div><div class="qq">${d[0]}</div>`+
-    ans.map(a=>`<button class="qa" data-a="${a}">${d[a]}</button>`).join('')+`<div class="qx" id="qx"></div>`;
+    ans.map(a=>`<button class="qa" data-a="${a}">${d[a]}</button>`).join('')+`<div class="qx" id="qx"></div><div class="foot" id="qFoot"></div>`;
+  foot('qFoot',[['🫀',T_BACK(),closeQuiz]]);
   stag($('qbox').querySelectorAll('.qa'),80);
   let tried=false;
   $('qbox').querySelectorAll('.qa').forEach(b=>b.onclick=()=>{
@@ -6143,7 +6204,7 @@ function travel(i,then){
   setTimeout(()=>{ov.classList.remove('on');then&&then();},1450);
 }
 function openTime(focusFig){
-  show('time');S.met=S.met||{};
+  show('time');S.met=S.met||{};timeFrom='';foot('timeFoot',[fromSchool?['🏫',TR('Back to school','Wróć do szkoły'),()=>$('backT').onclick()]:['🫀',TR('Back to the body','Wróć do ciała'),()=>$('backT').onclick()]]);
   const first=ERAS.findIndex((e,i)=>eraOpen(i)&&!eraDone(e.id));curEra=focusFig?ERAS.findIndex(e=>e.id===FIG.find(f=>f.id===focusFig).era):(first<0?ERAS.length-1:first);
   drawTimeline();drawEra(false);
   if(focusFig){travel(curEra,()=>{drawEra(true);meet(focusFig);});}
@@ -6168,21 +6229,33 @@ function drawEra(speak){
   stag($('figs').querySelectorAll('.fig'),120);
   if(speak)say(`${t[2]} ${TR('Tap someone to meet them!','Dotknij kogoś, żeby go poznać!')}`);
 }
-let MT=null;
+let MT=null,timeFrom='';
+/* big buttons at the bottom of the screen: [picture, label, what it does, main one, id] */
+function foot(id,list){const f=$(id);f.innerHTML='';list.forEach(([e,t,fn,main,bid])=>{const b=document.createElement('button');b.className='fbtn'+(main?' main':'');if(bid)b.id=bid;b.innerHTML=`<span class="fi">${e}</span><span>${t}</span>`;b.onclick=fn;f.appendChild(b);});}
+const T_BACK=()=>TR('Back to learning','Wróć do nauki'),T_NEXT=()=>TR('Next lesson','Następna lekcja');
+/* what comes after this lesson or person */
+function nextLesson(id){if($('subject').classList.contains('on')&&curSub){const l=itemsFor(curSub),i=l.findIndex(x=>x.id===id);return l.slice(i+1).concat(l.slice(0,i)).find(x=>itemOpen(l,l.indexOf(x))&&!itemDone(x))||null;}
+  const l=FIG.filter(f=>f.era===ERAS[curEra].id),i=l.findIndex(f=>f.id===id),n=l.slice(i+1).concat(l.slice(0,i)).find(f=>!S.met[f.id]);return n?{k:'f',id:n.id,f:n}:null;}
+function goLesson(it){tok++;try{speechSynthesis.cancel()}catch(e){}talking(false);SCH().seenNew[it.id]=1;save();
+  if(it.k==='x'){$('meet').classList.remove('on');openExhibit(it.id);}else{$('exh').classList.remove('on');if($('subject').classList.contains('on'))curEra=ERAS.findIndex(e=>e.id===it.f.era);meet(it.id);}}
 function meet(id){
   S.met=S.met||{};
   const f=FIG.find(x=>x.id===id),d=f[VOICE_LANG];MT={f,step:0};
   const m=$('meet');m.classList.add('on');
   $('mAv').innerHTML=render(S.creature,S.built,OPT());$('mFig').innerHTML=portrait(f);
   $('mInfo').innerHTML=`<div class="mname">${f.e} ${d[0]}</div><div class="myears">${d[1]} · ${d[2]}</div><div class="mbio" id="mBio"></div>
-   <div class="mbtns"><button id="mAgain">🔊 ${TR('Again','Jeszcze raz')}</button><button class="bigbtn" id="mQ">❓ ${TR('Question','Pytanie')}</button></div><div id="mQuiz"></div>`;
+   <div class="mbtns"><button id="mAgain">🔊 ${TR('Again','Jeszcze raz')}</button></div><div id="mQuiz"></div>`;
   try{$('mFig').animate([{transform:'translateX(60px) scale(.7)',opacity:0},{transform:'none',opacity:1}],{duration:700,easing:SPRING});$('mAv').animate([{transform:'translateX(-60px) scale(.7)',opacity:0},{transform:'none',opacity:1}],{duration:700,easing:SPRING});}catch(e){}
   setTimeout(()=>{const h=document.createElement('span');h.className='spark';h.textContent='🤝';h.style.left='47%';h.style.top='30%';$('meetStage').appendChild(h);setTimeout(()=>h.remove(),1500);},500);
   const intro=TR(`${S.name} meets ${d[0]}, ${d[2]}. `,`${S.name} poznaje: ${d[0]}, ${d[2]}. `);
   const go=()=>say(intro+d[3],()=>say(TR('Ready for a question? Tap the question button!','Czas na pytanie! Dotknij przycisku: pytanie!')),$('mBio'));
-  go();$('mAgain').onclick=go;$('mQ').onclick=()=>meetQuiz();
+  go();$('mAgain').onclick=go;meetFoot(0);
   $('mClose').onclick=()=>{tok++;try{speechSynthesis.cancel()}catch(e){};talking(false);m.classList.remove('on');drawTimeline();drawEra(false);if($('subject').classList.contains('on'))drawSubject();};
 }
+function meetFoot(st){const body=timeFrom==='body',sub=$('subject').classList.contains('on'),L=[[body?'🫀':sub?'🏫':'🕰️',body||sub?T_BACK():TR('Back to the journey','Wróć do podróży'),()=>{$('mClose').onclick();if(body){timeFrom='';openBuild(true);}},st===2&&body]];
+  if(!st)L.push(['❓',TR('Question','Pytanie'),()=>meetQuiz(),true]);
+  if(st===2&&!body){const n=nextLesson(MT.f.id);if(n)L.push(['➡️',n.k==='f'?TR('Next person','Następna postać'):T_NEXT(),()=>goLesson(n),true]);}
+  foot('mFoot',L);return L.length>1;}
 function meetQuiz(){
   const f=MT.f,d=f[VOICE_LANG];
   const list=[{en:[f.en[4],f.en[5],f.en[6],f.en[7],f.en[8]],pl:[f.pl[4],f.pl[5],f.pl[6],f.pl[7],f.pl[8]]}];
@@ -6192,9 +6265,9 @@ function meetQuiz(){
     if(i>=list.length){
       const first=!S.met[f.id];S.met[f.id]=Date.now();save();
       if(first){gain(20);stat('figures');if($('subject').classList.contains('on')&&curSub)subjGain(curSub,20);}
-      $('mQuiz').innerHTML=`<div class="qres">🎟️ ${ok} / ${list.length}</div>`;confetti($('meetStage'),50);
+      $('mQuiz').innerHTML=`<div class="qres">🎟️ ${ok} / ${list.length}</div>`;confetti($('meetStage'),50);const more=meetFoot(2);
       const er=ERAS[curEra],dn=eraDone(er.id);
-      say(TR(`Brilliant! ${d[0]} gives ${S.name} a stamp for the time passport!`,`Świetnie! ${d[0]} daje pieczątkę do paszportu czasu!`)+(dn&&first?' '+TR('You finished this era! The next one is unlocked.','Ta epoka jest ukończona! Następna jest odblokowana.'):''));
+      say(TR(`Brilliant! ${d[0]} gives ${S.name} a stamp for the time passport!`,`Świetnie! ${d[0]} daje pieczątkę do paszportu czasu!`)+(dn&&first?' '+TR('You finished this era! The next one is unlocked.','Ta epoka jest ukończona! Następna jest odblokowana.'):'')+' '+(more?TR('Tap a button at the bottom: go back, or meet the next one!','Dotknij przycisku na dole: wracamy albo idziemy dalej!'):TR('Tap the button at the bottom to go back!','Dotknij przycisku na dole, żeby wrócić!')));
       if(dn&&first){stat('eras');setTimeout(()=>{toast(`🕰️ ${TR('Era complete','Epoka ukończona')}: <b>${er[VOICE_LANG][0]}</b>!`);confetti(document.body,80);},900);}
       return;}
     const q=list[i][VOICE_LANG],ans=shuffle([1,2,3]);let tried=false;
@@ -6210,11 +6283,11 @@ function meetQuiz(){
     });
     say(q[0]+' '+ans.map(a=>q[a]).join(TR('? Or ','? Czy '))+'?');
   };
-  $('mQ').style.display='none';step();
+  meetFoot(1);step();
 }
 $('backT').onclick=()=>{if(fromSchool){fromSchool=false;openSchool();}else openBuild(true);};
 document.querySelectorAll('.tmBtn').forEach(b=>b.onclick=()=>{stopSong&&stopSong();openSchool();});
-$('quizB').onclick=()=>{if(!cur)return;fromSchool=false;openTime(SYS_FIG[cur]);};
+$('quizB').onclick=()=>{if(!cur)return;fromSchool=false;openTime(SYS_FIG[cur]);timeFrom='body';};
 $('quizB').innerHTML=`<span class="ic">🕰️</span>${TR('Quiz','Quiz')}`;
 BADGES.push(['traveller','🕰️','Time Traveller','Podróżnik w czasie',()=>ERAS.every(e=>eraDone(e.id))],['historian','🎟️','History Buff','Znawca historii',()=>Object.keys(S.met||{}).length>=15]);
 /* ===================== School: subjects, timelines, exhibits ===================== */
@@ -6816,7 +6889,7 @@ function openSubject(id,focus){
   if(!focus)say(s[VOICE_LANG][1]+' '+TR('This is the timeline of this subject, from long ago to today. Tap something to look at it closely!','To oś czasu tej dziedziny, od dawnych czasów do dziś. Dotknij czegoś, żeby przyjrzeć się z bliska!'));
 }
 function drawSubject(focus){
-  if(!curSub)return;paintSubjHead();
+  if(!curSub)return;paintSubjHead();foot('subjectFoot',[['🏫',TR('All classrooms','Wszystkie sale'),()=>openSchool()]]);
   const list=itemsFor(curSub);let nextI=list.findIndex((it,i)=>itemOpen(list,i)&&!itemDone(it));
   $('stl').innerHTML=`<div class="rail"></div>`+list.map((it,i)=>{const op=itemOpen(list,i),dn=itemDone(it);
     let thumb,name,sm,kind;
@@ -6887,10 +6960,16 @@ function lookPart(p){
   say(`${info[0]}. ${info[1]}`,null,$('exText'));
 }
 function showAllParts(){$('exStage').querySelectorAll('[data-p]').forEach(g=>g.classList.remove('hid'));$('exZ')&&$('exZ').classList.remove('building');}
+function exFoot(t,done){const L=[['🏫',T_BACK(),()=>$('exClose').onclick()]];
+  if(t==='look')L.push(['🧱',TR('What is it made of?','Z czego to jest?'),()=>exTab('made'),true]);
+  if(t==='made')L.push(['🛠️',TR('How was it made?','Jak to powstało?'),()=>exTab('how'),true]);
+  if(t==='how')L.push(['▶',TR('Start building','Zacznij budować'),null,true,'stNext']);
+  if(done){const n=nextLesson(EX.x.id);if(n)L.push(['➡️',T_NEXT(),()=>goLesson(n),true]);}
+  foot('exFoot',L);return L.length>1;}
 function exTab(t,quiet){
   EX.tab=t;showAllParts();unzoom();if(EX.pic)$('exZ').classList.toggle('pic',t!=='how');
   document.querySelectorAll('#exTabs button').forEach(b=>b.classList.toggle('sel',b.dataset.t===t));
-  const d=EX.d,B=$('exBody'),sc=SCH();
+  const d=EX.d,B=$('exBody'),sc=SCH();exFoot(t);
   if(t==='look'){
     B.innerHTML=`<div class="chips">${Object.entries(d.p).map(([k,v])=>`<button data-p="${k}" class="${sc.parts[EX.x.id+':'+k]?'seen':''}">${v[0]}</button>`).join('')}</div><div class="exText" id="exText">${d.i}</div>`;
     B.querySelectorAll('.chips button').forEach(c=>c.onclick=()=>lookPart(c.dataset.p));stag(B.querySelectorAll('.chips button'),40);
@@ -6904,7 +6983,7 @@ function exTab(t,quiet){
   }
   if(t==='how'){
     EX.step=-1;
-    B.innerHTML=`<div class="steps">${d.s.map((s,i)=>`<div class="step" data-i="${i}"><span class="sn">${i+1}</span><span>${s[0]}</span></div>`).join('')}</div><div class="exBtns"><button class="bigbtn" id="stNext">▶ ${TR('Start building','Zacznij budować')}</button></div>`;
+    B.innerHTML=`<div class="steps">${d.s.map((s,i)=>`<div class="step" data-i="${i}"><span class="sn">${i+1}</span><span>${s[0]}</span></div>`).join('')}</div>`;
     $('exZ').classList.add('building');
     $('exStage').querySelectorAll('[data-p]').forEach(g=>g.classList.add('hid'));
     $('stNext').onclick=nextStep;
@@ -6917,8 +6996,8 @@ function exTab(t,quiet){
     B.querySelectorAll('.qa').forEach(b=>b.onclick=()=>{
       if(b.classList.contains('no')||B.querySelector('.qa.yes'))return;
       if(+b.dataset.a===1){b.classList.add('yes');confetti(b,30);B.querySelector('.qx').textContent=q[4];
-        const first=!sc.done[EX.x.id];if(first){sc.done[EX.x.id]=Date.now();save();subjGain(EX.x.sub,tried?10:15);stat('quiz');stat('exhibits');}
-        say(TR('Correct! ','Dobrze! ')+q[4]+(first?' '+TR('You unlocked the next thing on the timeline!','Odblokowujesz kolejny punkt na osi czasu!'):''));}
+        const first=!sc.done[EX.x.id];if(first){sc.done[EX.x.id]=Date.now();save();subjGain(EX.x.sub,tried?10:15);stat('quiz');stat('exhibits');}const more=exFoot('quiz',true);
+        say(TR('Correct! ','Dobrze! ')+q[4]+(first?' '+TR('You unlocked the next thing on the timeline!','Odblokowujesz kolejny punkt na osi czasu!'):'')+' '+(more?TR('Tap a button at the bottom: back to learning, or the next lesson!','Dotknij przycisku na dole: wróć do nauki albo następna lekcja!'):TR('Tap the button at the bottom to go back to learning!','Dotknij przycisku na dole, żeby wrócić do nauki!')));}
       else{tried=true;b.classList.add('no');try{b.animate([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'none'}],{duration:350});}catch(e){}say(TR('Not quite. Try again!','Jeszcze nie. Spróbuj ponownie!'));}
     });
     say(q[0]+' '+ans.map(a=>q[a]).join(TR('? Or ','? Czy '))+'?');
@@ -7000,15 +7079,16 @@ function gEnd(kind,score,stars,msg){if(stars>=2)fanfare(.35);
   gStop();S.games=S.games||{};const best=S.games[kind]||0;const isBest=score>best;if(isBest)S.games[kind]=score;
   bump('fun',kind==='teeth'?10:35);if(kind!=='teeth'){bump('energy',-8);bump('food',-4);}
   careDone();gain(5+stars*3);stat('games');save();
-  if(kind==='teeth'){confetti($('gStage'),60);praise(TR('Super! Sparkly teeth!','Super! Ząbki lśnią!'));gButtons([[`🔁 ${TR('Brush again','Myj jeszcze raz')}`,openTeeth,true],[`🏠 ${TR('Home','Domek')}`,gClose]]);gSay(msg);return;}
+  if(kind==='teeth'){confetti($('gStage'),60);praise(TR('Super! Sparkly teeth!','Super! Ząbki lśnią!'));gButtons([[`🔁 ${TR('Brush again','Myj jeszcze raz')}`,openTeeth,true]]);gSay(msg);return;}
   const d=document.createElement('div');d.className='gend';
   d.innerHTML=`<div><div class="gstars">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div><b>${score}</b>${isBest&&best?`<div>🏆 ${TR('New record!','Nowy rekord!')}</div>`:best?`<div>${TR('Record','Rekord')}: ${Math.max(best,score)}</div>`:''}</div>`;
   $('gStage').appendChild(d);try{d.firstChild.animate([{transform:'scale(.4)',opacity:0},{transform:'scale(1.08)',opacity:1,offset:.7},{transform:'none'}],{duration:650,easing:SPRING});}catch(e){}
   if(stars>=2)confetti($('gStage'),60);if(stars>=1)praise();
-  gButtons([[`🔁 ${TR('Play again','Jeszcze raz')}`,()=>GAMES[kind].start(),true],[`🎮 ${TR('Other games','Inne gry')}`,()=>{gClose();openGames();}],[`🏠 ${TR('Home','Domek')}`,gClose]]);
+  gButtons([[`🔁 ${TR('Play again','Jeszcze raz')}`,()=>GAMES[kind].start(),true],[`🎮 ${TR('Other games','Inne gry')}`,()=>{gClose();openGames();}]]);
   gSay(msg+' '+TR('Playing makes your brain and muscles stronger, and it makes you happy too!','Zabawa wzmacnia mózg i mięśnie, i do tego daje dużo radości!'));
 }
-$('gClose').onclick=gClose;
+$('gClose').onclick=gClose;$('gBack').innerHTML=`<span class="fi">🏠</span><span>${TR('Home','Domek')}</span>`;$('gBack').onclick=gClose;
+['backC','backG'].forEach(k=>{const b=$(k+'2');b.innerHTML=`<span class="fi">⬅️</span><span>${TR('Back','Wróć')}</span>`;b.onclick=()=>$(k).onclick();});
 /* ---------- picker ---------- */
 function openGames(){
   const sub=openSub();
