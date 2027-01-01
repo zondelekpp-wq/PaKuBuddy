@@ -1,6 +1,6 @@
 {
- "v": 6,
- "updated": "2026-12-31",
+ "v": 7,
+ "updated": "2027-01-01",
  "subjects": [
   {
    "id": "lit",
@@ -97,6 +97,34 @@
    "pl": [
     "Emocje",
     "Witaj w sali emocji! Radość, smutek, złość i strach. Sprawdźmy, skąd się biorą i co pomaga."
+   ]
+  },
+  {
+   "id": "sport",
+   "after": "feelings",
+   "e": "⚽",
+   "bg": "#FFE8D6",
+   "en": [
+    "Sport",
+    "Welcome to the sports classroom! Balls, bicycles and games. Let's find out where they came from, and get moving!"
+   ],
+   "pl": [
+    "Sport",
+    "Witaj w sali sportu! Piłki, rowery i gry. Sprawdźmy, skąd się wzięły, i ruszajmy się!"
+   ]
+  },
+  {
+   "id": "ocean",
+   "after": "animals",
+   "e": "🐳",
+   "bg": "#D8F1F0",
+   "en": [
+    "Ocean",
+    "Welcome to the ocean classroom! Submarines, divers and coral cities. Take a deep breath, we are going under the water!"
+   ],
+   "pl": [
+    "Ocean",
+    "Witaj w sali oceanu! Łodzie podwodne, nurkowie i koralowe miasta. Weź głęboki oddech, schodzimy pod wodę!"
    ]
   }
  ],
@@ -5000,6 +5028,890 @@
      "W karcie nie ma pieniędzy. Karta prosi bank, żeby przekazał je z konta do sklepu."
     ]
    }
+  },
+  {
+   "id": "football",
+   "sub": "sport",
+   "y": 1862,
+   "e": "⚽",
+   "bg": "#E6F5E1",
+   "svg": "<g data-p=\"bladder\"><circle cx=\"128\" cy=\"122\" r=\"70\" fill=\"#FF9DB5\"/><path d=\"M90 92 Q100 74 120 70\" stroke=\"#FFD3DE\" stroke-width=\"7\"/></g>\n<g data-p=\"panels\"><path d=\"M128 40 A82 82 0 1 0 206 148 L150 122 L196 78 A82 82 0 0 0 128 40 Z\" fill=\"#B9774A\"/><path d=\"M60 78 Q104 96 150 92 M48 134 Q96 140 150 122 M72 182 Q108 160 176 168 M104 44 Q92 64 98 90 M100 138 Q92 168 104 200\" stroke=\"#7E4C2B\"/></g>\n<g data-p=\"lace\"><path d=\"M74 112 H130 M82 104 V120 M94 104 V120 M106 104 V120 M118 104 V120\" stroke=\"#FFF0D6\" stroke-width=\"4\"/></g>\n<g data-p=\"pump\"><rect x=\"232\" y=\"104\" width=\"26\" height=\"102\" rx=\"6\" fill=\"#FFD43B\"/><g class=\"a-key\"><path d=\"M245 104 V74 M222 74 H268\" stroke-width=\"8\"/></g><path d=\"M232 198 Q214 214 196 206\" stroke-width=\"6\"/></g>",
+   "en": {
+    "n": "Football",
+    "w": "1862 · England",
+    "who": "Richard Lindon, a shoemaker",
+    "i": "Balls used to be a funny shape, a bit like a plum! A shoemaker from the English town of Rugby, Richard Lindon, had a better idea. He put a rubber balloon inside a leather ball and made a brass pump to fill it. Now the ball was round and bouncy.",
+    "m": [
+     [
+      "🐄",
+      "leather",
+      "Strong pieces of leather were sewn together by hand. Today balls are made of smooth plastic that does not soak up rain."
+     ],
+     [
+      "🎈",
+      "rubber",
+      "Rubber stretches and keeps the air in."
+     ],
+     [
+      "🌬️",
+      "air",
+      "It is the squashed air that makes the ball bounce!"
+     ]
+    ],
+    "s": [
+     [
+      "First, a round balloon is made of rubber.",
+      "bladder"
+     ],
+     [
+      "Leather panels are sewn around it.",
+      "panels"
+     ],
+     [
+      "The pump pushes air inside, until the ball is firm.",
+      "pump"
+     ],
+     [
+      "The opening is laced up like a shoe. Ready to play!",
+      "lace"
+     ]
+    ],
+    "p": {
+     "bladder": [
+      "Air balloon",
+      "When you kick the ball, the air inside gets squashed for a moment. Then it springs back, and the ball flies off."
+     ],
+     "panels": [
+      "Panels",
+      "Flat pieces sewn together can make a ball. Count them on your own football: there are often thirty-two!"
+     ],
+     "lace": [
+      "Lace",
+      "Heading a ball with a lace hurt! Modern balls have a tiny valve instead."
+     ],
+     "pump": [
+      "Pump",
+      "Rubber was too tough to blow up by mouth, so Lindon made a brass pump. You push the handle down, and the air goes into the ball."
+     ]
+    },
+    "q": [
+     "What makes a ball bounce?",
+     "the squashed air inside",
+     "a tiny kangaroo",
+     "the colour of the leather",
+     "Air gets squashed when the ball hits the ground, and then pushes back."
+    ]
+   },
+   "pl": {
+    "n": "Piłka",
+    "w": "1862 · Anglia",
+    "who": "szewc Richard Lindon",
+    "i": "Kiedyś piłki miały śmieszny kształt, trochę jak śliwka! Szewc z angielskiego miasta Rugby, Richard Lindon, wpadł na lepszy pomysł. Do skórzanej piłki włożył gumowy balon i zrobił mosiężną pompkę, żeby go napełnić. Teraz piłka była okrągła i świetnie się odbijała.",
+    "m": [
+     [
+      "🐄",
+      "skóra",
+      "Mocne kawałki skóry zszywano ręcznie. Dziś piłki są z gładkiego tworzywa, które nie nasiąka deszczem."
+     ],
+     [
+      "🎈",
+      "guma",
+      "Guma się rozciąga i nie wypuszcza powietrza."
+     ],
+     [
+      "🌬️",
+      "powietrze",
+      "To ściśnięte powietrze sprawia, że piłka się odbija!"
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw z gumy powstaje okrągły balon.",
+      "bladder"
+     ],
+     [
+      "Dookoła zszywa się kawałki skóry.",
+      "panels"
+     ],
+     [
+      "Pompka wtłacza powietrze, aż piłka zrobi się twarda.",
+      "pump"
+     ],
+     [
+      "Otwór sznuruje się jak but. Można grać!",
+      "lace"
+     ]
+    ],
+    "p": {
+     "bladder": [
+      "Balon w środku",
+      "Kiedy kopiesz piłkę, powietrze w środku na chwilę się ściska. Potem się rozpręża i piłka leci."
+     ],
+     "panels": [
+      "Łaty",
+      "Z płaskich kawałków można zszyć kulę. Policz je na swojej piłce, często jest ich trzydzieści dwa!"
+     ],
+     "lace": [
+      "Sznurówka",
+      "Odbijanie głową piłki ze sznurówką bolało! Dzisiejsze piłki mają zamiast niej malutki zaworek."
+     ],
+     "pump": [
+      "Pompka",
+      "Gumy nie dało się nadmuchać ustami, więc Lindon zrobił mosiężną pompkę. Naciskasz rączkę, a powietrze wpada do piłki."
+     ]
+    },
+    "q": [
+     "Dlaczego piłka się odbija?",
+     "bo w środku jest ściśnięte powietrze",
+     "bo mieszka w niej mały kangur",
+     "bo skóra ma ładny kolor",
+     "Przy uderzeniu o ziemię powietrze się ściska, a potem odpycha piłkę."
+    ]
+   }
+  },
+  {
+   "id": "bicycle",
+   "sub": "sport",
+   "y": 1885,
+   "e": "🚲",
+   "bg": "#FFEDE2",
+   "svg": "<g data-p=\"wheels\"><circle cx=\"72\" cy=\"160\" r=\"56\" fill=\"#FFF8F2\"/><circle cx=\"228\" cy=\"160\" r=\"56\" fill=\"#FFF8F2\"/><path class=\"a-spinS\" d=\"M72 106 V214 M18 160 H126 M34 122 L110 198 M110 122 L34 198\" stroke=\"#9AA6BC\" stroke-width=\"2\"/><path class=\"a-spinS\" d=\"M228 106 V214 M174 160 H282 M190 122 L266 198 M266 122 L190 198\" stroke=\"#9AA6BC\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"160\" r=\"6\" fill=\"#FFD43B\"/><circle cx=\"228\" cy=\"160\" r=\"6\" fill=\"#FFD43B\"/></g>\n<g data-p=\"frame\"><path d=\"M72 160 L108 88 L198 80 L140 164 L108 88 M72 160 H140 M198 80 L228 160\" stroke-width=\"11\"/><path d=\"M72 160 L108 88 L198 80 L140 164 L108 88 M72 160 H140 M198 80 L228 160\" stroke=\"#FF6B7F\" stroke-width=\"6\"/></g>\n<g data-p=\"chain\"><path d=\"M72 150 L140 146 M72 170 L140 182\" stroke=\"#6C5B96\" stroke-width=\"4\" stroke-dasharray=\"5 5\"/><circle cx=\"140\" cy=\"164\" r=\"18\" fill=\"#D9DEE8\"/></g>\n<g data-p=\"pedals\"><path d=\"M140 164 L154 196 M140 164 L126 132\" stroke-width=\"6\"/><rect x=\"142\" y=\"194\" width=\"26\" height=\"8\" rx=\"3\" fill=\"#6C5B96\"/><rect x=\"112\" y=\"126\" width=\"26\" height=\"8\" rx=\"3\" fill=\"#6C5B96\"/></g>\n<g data-p=\"saddle\"><path d=\"M86 74 Q108 64 134 78 Q112 88 90 84 Z\" fill=\"#8A5A3C\"/><path d=\"M108 84 V92\" stroke-width=\"5\"/></g>\n<g data-p=\"bars\"><path d=\"M198 80 L194 56 Q216 44 226 58\" stroke-width=\"7\"/><path d=\"M216 50 L228 60\" stroke=\"#8A5A3C\" stroke-width=\"9\"/></g>",
+   "en": {
+    "n": "Bicycle",
+    "w": "1885 · England",
+    "who": "John Kemp Starley",
+    "i": "Early bicycles had one gigantic wheel in front, and falling off was easy! In 1885 John Kemp Starley built a bicycle with two equal wheels and a chain. It was so much safer that people simply called it the safety bicycle. Yours looks almost the same!",
+    "m": [
+     [
+      "🔩",
+      "steel",
+      "Thin steel tubes are strong and light at the same time."
+     ],
+     [
+      "⚫",
+      "rubber",
+      "Rubber tyres hold the road. Three years later they were filled with air, and riding became soft."
+     ],
+     [
+      "🐄",
+      "leather",
+      "A leather saddle slowly takes the shape of the rider."
+     ]
+    ],
+    "s": [
+     [
+      "We start with a frame of tubes.",
+      "frame"
+     ],
+     [
+      "Then two equal wheels with thin spokes.",
+      "wheels"
+     ],
+     [
+      "Now pedals, and a chain that carries the movement to the back wheel.",
+      "pedals chain"
+     ],
+     [
+      "A saddle to sit on, and handlebars to steer with. Helmet on, and off we go!",
+      "saddle bars"
+     ]
+    ],
+    "p": {
+     "wheels": [
+      "Wheels",
+      "Thin wire spokes hold the rim from all sides. They are light, but together they can carry a grown-up."
+     ],
+     "frame": [
+      "Frame",
+      "The frame is built from triangles. A triangle does not bend, and that is why bridges and cranes use them too."
+     ],
+     "chain": [
+      "Chain",
+      "The big cog turns once, and the small one turns two or three times. So you pedal slowly, and the bicycle goes fast!"
+     ],
+     "pedals": [
+      "Pedals",
+      "Your legs are the engine. Cycling makes your heart and your muscles stronger."
+     ],
+     "saddle": [
+      "Saddle",
+      "Set it so that your feet can touch the ground. Then it is easier to learn."
+     ],
+     "bars": [
+      "Handlebars",
+      "You steer with your hands, and with your whole body too. A moving bicycle is much easier to balance than a standing one!"
+     ]
+    },
+    "q": [
+     "What carries the movement from the pedals to the back wheel?",
+     "the chain",
+     "the saddle",
+     "the bell",
+     "The chain joins the cog at the pedals with the cog at the back wheel."
+    ]
+   },
+   "pl": {
+    "n": "Rower",
+    "w": "1885 · Anglia",
+    "who": "John Kemp Starley",
+    "i": "Dawne rowery miały z przodu jedno olbrzymie koło i łatwo było z nich spaść! W 1885 roku John Kemp Starley zbudował rower z dwoma równymi kołami i łańcuchem. Był o tyle bezpieczniejszy, że nazwano go po prostu rowerem bezpiecznym. Twój wygląda prawie tak samo!",
+    "m": [
+     [
+      "🔩",
+      "stal",
+      "Cienkie stalowe rurki są jednocześnie mocne i lekkie."
+     ],
+     [
+      "⚫",
+      "guma",
+      "Gumowe opony trzymają się drogi. Trzy lata później napełniono je powietrzem i jazda zrobiła się miękka."
+     ],
+     [
+      "🐄",
+      "skóra",
+      "Skórzane siodełko powoli dopasowuje się do rowerzysty."
+     ]
+    ],
+    "s": [
+     [
+      "Zaczynamy od ramy z rurek.",
+      "frame"
+     ],
+     [
+      "Potem dwa równe koła z cienkimi szprychami.",
+      "wheels"
+     ],
+     [
+      "Teraz pedały i łańcuch, który przenosi ruch na tylne koło.",
+      "pedals chain"
+     ],
+     [
+      "Siodełko do siedzenia i kierownica do skręcania. Kask na głowę i w drogę!",
+      "saddle bars"
+     ]
+    ],
+    "p": {
+     "wheels": [
+      "Koła",
+      "Cienkie druciane szprychy trzymają obręcz ze wszystkich stron. Są lekkie, ale razem uniosą dorosłego."
+     ],
+     "frame": [
+      "Rama",
+      "Rama zbudowana jest z trójkątów. Trójkąt się nie wygina, dlatego mają je też mosty i dźwigi."
+     ],
+     "chain": [
+      "Łańcuch",
+      "Duża zębatka obraca się raz, a mała dwa lub trzy razy. Dlatego pedałujesz powoli, a rower jedzie szybko!"
+     ],
+     "pedals": [
+      "Pedały",
+      "Silnikiem są twoje nogi. Jazda na rowerze wzmacnia serce i mięśnie."
+     ],
+     "saddle": [
+      "Siodełko",
+      "Ustaw je tak, żeby stopy sięgały ziemi. Wtedy łatwiej się uczyć."
+     ],
+     "bars": [
+      "Kierownica",
+      "Skręcasz rękami, ale też całym ciałem. Na rowerze, który jedzie, dużo łatwiej utrzymać równowagę niż na stojącym!"
+     ]
+    },
+    "q": [
+     "Co przenosi ruch z pedałów na tylne koło?",
+     "łańcuch",
+     "siodełko",
+     "dzwonek",
+     "Łańcuch łączy zębatkę przy pedałach z zębatką przy tylnym kole."
+    ]
+   }
+  },
+  {
+   "id": "basketball",
+   "sub": "sport",
+   "y": 1891,
+   "e": "🏀",
+   "bg": "#FFF6D9",
+   "svg": "<g data-p=\"pole\"><rect x=\"176\" y=\"20\" width=\"18\" height=\"206\" rx=\"5\" fill=\"#B9774A\"/><path d=\"M150 228 H222\" stroke-width=\"5\"/></g>\n<g data-p=\"board\"><path d=\"M136 34 H238 V108 H136 Z\" fill=\"#E0B184\"/><path d=\"M136 58 H238 M136 84 H238\" stroke=\"#B97F45\"/><rect x=\"164\" y=\"60\" width=\"44\" height=\"34\" stroke=\"#FF6B5E\" stroke-width=\"4\"/></g>\n<g data-p=\"basket\"><path d=\"M108 104 H182 L172 152 H118 Z\" fill=\"#D9A066\"/><ellipse cx=\"145\" cy=\"104\" rx=\"37\" ry=\"9\" fill=\"#8A5A3C\"/><path d=\"M114 122 H178 M117 138 H174 M128 112 V150 M145 113 V152 M162 112 V150\" stroke=\"#A56F3B\"/></g>\n<g data-p=\"ball\"><g class=\"a-bob\"><circle cx=\"72\" cy=\"66\" r=\"25\" fill=\"#E8833A\"/><path d=\"M47 66 H97 M72 41 V91 M54 48 Q68 66 54 84 M90 48 Q76 66 90 84\"/></g></g>\n<g data-p=\"ladder\"><path d=\"M206 226 L198 118 M240 226 L220 118\" stroke=\"#8A5A3C\" stroke-width=\"6\"/><path d=\"M200 138 H224 M201 158 H228 M203 178 H232 M204 198 H235\" stroke=\"#8A5A3C\" stroke-width=\"5\"/></g>",
+   "en": {
+    "n": "Basketball",
+    "w": "1891 · USA",
+    "who": "James Naismith",
+    "i": "It was a snowy winter, and the pupils were bored indoors. Their teacher, James Naismith, got two weeks to invent a new game. He asked the caretaker for two boxes, but there were only peach baskets. He hung them up high, and basketball was born!",
+    "m": [
+     [
+      "🧺",
+      "peach baskets",
+      "They were ordinary baskets for carrying fruit, with a bottom!"
+     ],
+     [
+      "⚽",
+      "a football",
+      "At first people played with a football. Special basketballs came a few years later."
+     ]
+    ],
+    "s": [
+     [
+      "A basket has to hang high, so that nobody gets pushed around under it.",
+      "pole board"
+     ],
+     [
+      "Naismith fixed a peach basket about three metres above the floor.",
+      "basket"
+     ],
+     [
+      "Two teams try to throw the ball in.",
+      "ball"
+     ],
+     [
+      "But the basket had a bottom! After every goal somebody had to climb up a ladder.",
+      "ladder"
+     ]
+    ],
+    "p": {
+     "pole": [
+      "Pole",
+      "The very first baskets hung from a balcony in the gym. Its rail was about three metres up, and that is still the height today!"
+     ],
+     "board": [
+      "Board",
+      "The board stops the ball flying away. If you aim at the square, the ball often bounces in."
+     ],
+     "basket": [
+      "Basket",
+      "Later somebody cut the bottom out, and the ball could fall through. Now there is a net."
+     ],
+     "ball": [
+      "Ball",
+      "You may not run with the ball in your hands. You have to bounce it or pass it to a friend."
+     ],
+     "ladder": [
+      "Ladder",
+      "Climbing up after every goal took ages. A good idea often gets better little by little!"
+     ]
+    },
+    "q": [
+     "What did players throw the ball into at first?",
+     "peach baskets",
+     "a bath",
+     "a hat",
+     "The caretaker had no boxes, so he brought two peach baskets."
+    ]
+   },
+   "pl": {
+    "n": "Koszykówka",
+    "w": "1891 · USA",
+    "who": "James Naismith",
+    "i": "Była śnieżna zima i uczniowie nudzili się w budynku. Ich nauczyciel, James Naismith, dostał dwa tygodnie na wymyślenie nowej gry. Poprosił woźnego o dwa pudełka, ale znalazły się tylko kosze na brzoskwinie. Zawiesił je wysoko i tak powstała koszykówka!",
+    "m": [
+     [
+      "🧺",
+      "kosze na brzoskwinie",
+      "Były to zwykłe kosze na owoce, i to z dnem!"
+     ],
+     [
+      "⚽",
+      "piłka nożna",
+      "Na początku grano piłką nożną. Specjalne piłki do kosza pojawiły się kilka lat później."
+     ]
+    ],
+    "s": [
+     [
+      "Kosz musi wisieć wysoko, żeby nikt się pod nim nie przepychał.",
+      "pole board"
+     ],
+     [
+      "Naismith zawiesił kosz na brzoskwinie około trzech metrów nad podłogą.",
+      "basket"
+     ],
+     [
+      "Dwie drużyny próbują wrzucić do niego piłkę.",
+      "ball"
+     ],
+     [
+      "Ale kosz miał dno! Po każdym trafieniu ktoś musiał wchodzić po drabinie.",
+      "ladder"
+     ]
+    ],
+    "p": {
+     "pole": [
+      "Słup",
+      "Pierwsze kosze wisiały na balkonie sali gimnastycznej. Jego poręcz była na wysokości około trzech metrów i tak zostało do dziś!"
+     ],
+     "board": [
+      "Tablica",
+      "Tablica zatrzymuje piłkę, żeby nie odleciała. Jeśli celujesz w kwadrat, piłka często wpada do kosza."
+     ],
+     "basket": [
+      "Kosz",
+      "Później ktoś wyciął dno i piłka mogła przelecieć na dół. Dziś jest tam siatka."
+     ],
+     "ball": [
+      "Piłka",
+      "Nie wolno biegać z piłką w rękach. Trzeba ją kozłować albo podać koledze lub koleżance."
+     ],
+     "ladder": [
+      "Drabina",
+      "Wchodzenie po każdym trafieniu trwało wieki. Dobry pomysł często ulepsza się po trochu!"
+     ]
+    },
+    "q": [
+     "Do czego na początku wrzucano piłkę?",
+     "do koszy na brzoskwinie",
+     "do wanny",
+     "do kapelusza",
+     "Woźny nie miał pudełek, więc przyniósł dwa kosze na brzoskwinie."
+    ]
+   }
+  },
+  {
+   "id": "submarine",
+   "sub": "ocean",
+   "y": 1620,
+   "e": "🛥️",
+   "bg": "#DCF3F2",
+   "svg": "<g data-p=\"float\"><path class=\"a-slide\" d=\"M10 44 Q34 34 58 44 T106 44 T154 44 T202 44 T250 44 T290 44\" stroke=\"#5AA9EE\" stroke-width=\"4\"/><rect x=\"184\" y=\"28\" width=\"48\" height=\"22\" rx=\"10\" fill=\"#D9A066\"/></g>\n<g data-p=\"tubes\"><path d=\"M200 50 Q176 74 190 108 M218 50 Q196 76 208 110\" stroke=\"#8A5A3C\" stroke-width=\"6\"/></g>\n<g data-p=\"rudder\"><path d=\"M44 128 L14 112 V184 L44 168 Z\" fill=\"#B9774A\"/></g>\n<g data-p=\"hull\"><path d=\"M36 148 Q84 92 164 98 Q246 104 278 148 Q244 196 164 198 Q84 200 36 148 Z\" fill=\"#C98F5E\"/><path d=\"M92 112 Q82 148 92 184 M146 99 Q136 148 146 198 M206 106 Q216 148 206 190\" stroke=\"#8A5A3C\"/></g>\n<g data-p=\"porthole\"><circle cx=\"80\" cy=\"140\" r=\"15\" fill=\"#BFE8FF\"/><path d=\"M73 136 Q76 130 83 130\" stroke=\"#fff\"/></g>\n<g data-p=\"oars\"><g class=\"a-wig\"><path d=\"M130 158 L104 222 M176 160 L152 226 M222 156 L200 222\" stroke=\"#8A5A3C\" stroke-width=\"7\"/></g></g>",
+   "en": {
+    "n": "First submarine",
+    "w": "1620 · England",
+    "who": "Cornelis Drebbel",
+    "i": "Can you row a boat under the water? Yes! In 1620 the Dutch inventor Cornelis Drebbel covered a wooden rowing boat with greased leather and dived into the River Thames in London. Crowds stood on the bank and stared. Nobody knows exactly what it looked like, so this is our guess.",
+    "m": [
+     [
+      "🪵",
+      "wood",
+      "The boat was wooden, like an ordinary rowing boat with a lid."
+     ],
+     [
+      "🧴",
+      "greased leather",
+      "Grease keeps water out. Leather was stretched tightly over the whole boat."
+     ]
+    ],
+    "s": [
+     [
+      "First, a wooden boat is closed from above and covered with greased leather.",
+      "hull"
+     ],
+     [
+      "The oars stick out through tight leather sleeves.",
+      "oars"
+     ],
+     [
+      "A rudder is added for steering, and in our picture a little window too.",
+      "rudder porthole"
+     ],
+     [
+      "Tubes carry air down from above, held up by a float. Now we can dive!",
+      "tubes float"
+     ]
+    ],
+    "p": {
+     "float": [
+      "Float",
+      "The float kept the ends of the tubes above the water, so only air came in."
+     ],
+     "tubes": [
+      "Air tubes",
+      "The rowers breathed through them. A snorkel works in the same way!"
+     ],
+     "rudder": [
+      "Rudder",
+      "Turn the rudder, and the water pushes the back of the boat to one side."
+     ],
+     "hull": [
+      "Hull",
+      "To dive, a submarine has to become heavier. Today special tanks fill up with water. To come up, they fill with air again."
+     ],
+     "porthole": [
+      "Window",
+      "It gets dark quickly under the water. Modern submarines look around with sound, like bats and dolphins."
+     ],
+     "oars": [
+      "Oars",
+      "There was no engine yet, so strong rowers moved the boat. Leather sleeves stopped the water getting in."
+     ]
+    },
+    "q": [
+     "How did the first submarine move?",
+     "people rowed it",
+     "a whale pulled it",
+     "it had wheels",
+     "There were no engines in 1620, so rowers moved it with oars."
+    ]
+   },
+   "pl": {
+    "n": "Pierwsza łódź podwodna",
+    "w": "1620 · Anglia",
+    "who": "Cornelis Drebbel",
+    "i": "Czy można wiosłować pod wodą? Tak! W 1620 roku holenderski wynalazca Cornelis Drebbel obił drewnianą łódź natłuszczoną skórą i zanurzył się w Tamizie w Londynie. Na brzegu stały tłumy i nie mogły się nadziwić. Nikt nie wie dokładnie, jak wyglądała ta łódź, więc tak ją sobie wyobrażamy.",
+    "m": [
+     [
+      "🪵",
+      "drewno",
+      "Łódź była drewniana, jak zwykła łódka z przykrywką."
+     ],
+     [
+      "🧴",
+      "natłuszczona skóra",
+      "Tłuszcz nie przepuszcza wody. Skórą obito całą łódź."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw drewnianą łódź zamyka się od góry i obija natłuszczoną skórą.",
+      "hull"
+     ],
+     [
+      "Wiosła wystają przez szczelne skórzane rękawy.",
+      "oars"
+     ],
+     [
+      "Dochodzi ster do skręcania, a na naszym obrazku jeszcze małe okienko.",
+      "rudder porthole"
+     ],
+     [
+      "Rurki doprowadzają powietrze z góry, a trzyma je pływak. Można nurkować!",
+      "tubes float"
+     ]
+    ],
+    "p": {
+     "float": [
+      "Pływak",
+      "Pływak trzymał końce rurek nad wodą, żeby wpadało przez nie tylko powietrze."
+     ],
+     "tubes": [
+      "Rurki z powietrzem",
+      "Przez nie oddychali wioślarze. Tak samo działa rurka do nurkowania!"
+     ],
+     "rudder": [
+      "Ster",
+      "Kiedy przekręcisz ster, woda spycha tył łodzi na bok."
+     ],
+     "hull": [
+      "Kadłub",
+      "Żeby się zanurzyć, łódź musi zrobić się cięższa. Dziś specjalne zbiorniki napełnia się wodą, a żeby wypłynąć, znowu powietrzem."
+     ],
+     "porthole": [
+      "Okienko",
+      "Pod wodą szybko robi się ciemno. Dzisiejsze łodzie podwodne rozglądają się dźwiękiem, jak nietoperze i delfiny."
+     ],
+     "oars": [
+      "Wiosła",
+      "Silników jeszcze nie było, więc łódź poruszali silni wioślarze. Skórzane rękawy nie wpuszczały wody do środka."
+     ]
+    },
+    "q": [
+     "Jak poruszała się pierwsza łódź podwodna?",
+     "ludzie wiosłowali",
+     "ciągnął ją wieloryb",
+     "miała kółka",
+     "W 1620 roku nie było silników, więc napędzali ją wioślarze."
+    ]
+   }
+  },
+  {
+   "id": "divinghelmet",
+   "sub": "ocean",
+   "y": 1837,
+   "e": "🤿",
+   "bg": "#FBF0DC",
+   "svg": "<g data-p=\"hose\"><path d=\"M196 62 Q226 52 222 10\" stroke-width=\"15\"/><path d=\"M196 62 Q226 52 222 10\" stroke=\"#6C7486\" stroke-width=\"8\" stroke-dasharray=\"6 4\"/></g>\n<g data-p=\"collar\"><path d=\"M76 168 H224 L256 220 Q150 244 44 220 Z\" fill=\"#E8A35C\"/><circle cx=\"74\" cy=\"212\" r=\"6\" fill=\"#FFD43B\"/><circle cx=\"112\" cy=\"220\" r=\"6\" fill=\"#FFD43B\"/><circle cx=\"188\" cy=\"220\" r=\"6\" fill=\"#FFD43B\"/><circle cx=\"226\" cy=\"212\" r=\"6\" fill=\"#FFD43B\"/></g>\n<g data-p=\"shell\"><path d=\"M76 172 Q52 40 150 36 Q248 40 224 172 Z\" fill=\"#E08A4A\"/><path d=\"M88 84 Q102 58 128 52\" stroke=\"#FFD0A0\" stroke-width=\"8\"/></g>\n<g data-p=\"side\"><ellipse cx=\"76\" cy=\"118\" rx=\"14\" ry=\"24\" fill=\"#FFD43B\"/><ellipse cx=\"76\" cy=\"118\" rx=\"7\" ry=\"15\" fill=\"#BFE8FF\"/><ellipse cx=\"224\" cy=\"118\" rx=\"14\" ry=\"24\" fill=\"#FFD43B\"/><ellipse cx=\"224\" cy=\"118\" rx=\"7\" ry=\"15\" fill=\"#BFE8FF\"/></g>\n<g data-p=\"glass\"><circle cx=\"150\" cy=\"118\" r=\"45\" fill=\"#FFD43B\"/><circle cx=\"150\" cy=\"118\" r=\"33\" fill=\"#BFE8FF\"/><path class=\"a-shine\" d=\"M134 102 L148 92\" stroke=\"#fff\" stroke-width=\"7\"/></g>",
+   "en": {
+    "n": "Diving helmet",
+    "w": "1837 · England",
+    "who": "Augustus Siebe",
+    "i": "How can you walk on the bottom of the sea? You need a helmet full of air! Augustus Siebe joined a copper helmet to a waterproof suit. Friends on the ship pumped fresh air down a long hose. Divers in such suits looked for treasure and repaired harbours.",
+    "m": [
+     [
+      "🥉",
+      "copper and brass",
+      "They do not rust in salt water, and they are easy to shape."
+     ],
+     [
+      "🪟",
+      "thick glass",
+      "The water presses on the windows very hard, so the glass has to be thick."
+     ],
+     [
+      "🧥",
+      "rubber and canvas",
+      "The suit was sewn from strong cloth with rubber, so the diver stayed dry."
+     ]
+    ],
+    "s": [
+     [
+      "First, a round shell is hammered out of copper.",
+      "shell"
+     ],
+     [
+      "Thick windows are fixed in the front and at the sides.",
+      "glass side"
+     ],
+     [
+      "A wide collar joins the helmet tightly to the suit.",
+      "collar"
+     ],
+     [
+      "And a hose brings air from the ship. Down we go!",
+      "hose"
+     ]
+    ],
+    "p": {
+     "hose": [
+      "Air hose",
+      "On the ship somebody had to turn the pump all the time. The diver trusted them completely!"
+     ],
+     "collar": [
+      "Collar",
+      "It was screwed down so tightly that not a drop could get in. The heavy metal also helped the diver to sink."
+     ],
+     "shell": [
+      "Helmet",
+      "It is round, because a round shape spreads the pressure of the water evenly. An egg is strong for the same reason."
+     ],
+     "side": [
+      "Side windows",
+      "The helmet does not turn when you move your head, so the side windows help you to look around."
+     ],
+     "glass": [
+      "Front window",
+      "The front window could be opened up on the ship, so the diver could have a chat and a drink."
+     ]
+    },
+    "q": [
+     "Where did the diver get air from?",
+     "through a hose from the ship",
+     "from a fish",
+     "from a balloon in a pocket",
+     "People on the ship kept pumping fresh air down the hose."
+    ]
+   },
+   "pl": {
+    "n": "Hełm nurka",
+    "w": "1837 · Anglia",
+    "who": "Augustus Siebe",
+    "i": "Jak spacerować po dnie morza? Trzeba mieć hełm pełen powietrza! Augustus Siebe połączył miedziany hełm z nieprzemakalnym kombinezonem. Pomocnicy na statku pompowali świeże powietrze długim wężem. Nurkowie w takich strojach szukali skarbów i naprawiali porty.",
+    "m": [
+     [
+      "🥉",
+      "miedź i mosiądz",
+      "Nie rdzewieją w słonej wodzie i łatwo nadać im kształt."
+     ],
+     [
+      "🪟",
+      "grube szkło",
+      "Woda bardzo mocno naciska na okienka, więc szkło musi być grube."
+     ],
+     [
+      "🧥",
+      "guma i płótno",
+      "Kombinezon szyto z mocnego gumowanego płótna, więc nurek był suchy."
+     ]
+    ],
+    "s": [
+     [
+      "Najpierw z miedzi wykuwa się okrągłą skorupę.",
+      "shell"
+     ],
+     [
+      "Z przodu i po bokach wstawia się grube okienka.",
+      "glass side"
+     ],
+     [
+      "Szeroki kołnierz szczelnie łączy hełm z kombinezonem.",
+      "collar"
+     ],
+     [
+      "A wąż doprowadza powietrze ze statku. Schodzimy na dno!",
+      "hose"
+     ]
+    ],
+    "p": {
+     "hose": [
+      "Wąż z powietrzem",
+      "Na statku ktoś musiał bez przerwy pompować. Nurek całkowicie mu ufał!"
+     ],
+     "collar": [
+      "Kołnierz",
+      "Przykręcano go tak mocno, że nie przeciekła ani kropla. Ciężki metal pomagał też nurkowi opaść na dno."
+     ],
+     "shell": [
+      "Hełm",
+      "Jest okrągły, bo wtedy woda naciska równo ze wszystkich stron. Z tego samego powodu mocne jest jajko."
+     ],
+     "side": [
+      "Boczne okienka",
+      "Hełm się nie obraca, kiedy ruszasz głową, więc boczne okienka pomagają się rozejrzeć."
+     ],
+     "glass": [
+      "Przednie okienko",
+      "Na statku można je było otworzyć, żeby nurek mógł porozmawiać i napić się wody."
+     ]
+    },
+    "q": [
+     "Skąd nurek miał powietrze?",
+     "z węża, prosto ze statku",
+     "od ryby",
+     "z balonika w kieszeni",
+     "Ludzie na statku bez przerwy pompowali świeże powietrze do węża."
+    ]
+   }
+  },
+  {
+   "id": "coralreef",
+   "sub": "ocean",
+   "y": 1842,
+   "e": "🪸",
+   "bg": "#DDF4F2",
+   "svg": "<g class=\"deco\" stroke=\"none\"><path d=\"M6 212 Q80 196 150 206 T294 208 V236 H6 Z\" fill=\"#FFEBC2\"/></g>\n<g data-p=\"fan\"><path class=\"a-sway\" d=\"M238 208 V150 M238 180 Q206 160 204 118 M238 170 Q232 130 240 96 M238 180 Q272 160 276 120 M222 160 Q218 130 224 106 M254 160 Q260 130 256 106\" stroke=\"#9B6BE0\" stroke-width=\"7\"/></g>\n<g data-p=\"branch\"><path d=\"M74 210 V150 M74 180 Q44 160 40 112 M74 160 Q70 120 78 76 M74 176 Q110 154 112 104 M50 146 Q34 136 26 120 M104 140 Q120 130 126 116\" stroke-width=\"15\"/><path d=\"M74 210 V150 M74 180 Q44 160 40 112 M74 160 Q70 120 78 76 M74 176 Q110 154 112 104 M50 146 Q34 136 26 120 M104 140 Q120 130 126 116\" stroke=\"#FF6B6B\" stroke-width=\"9\"/></g>\n<g data-p=\"brain\"><path d=\"M92 214 Q92 170 130 170 Q168 170 168 214 Z\" fill=\"#FFB98A\"/><path d=\"M104 204 Q106 186 118 192 Q128 200 130 184 Q138 176 142 192 Q148 204 158 196\" stroke=\"#D9824A\"/></g>\n<g data-p=\"anemone\"><g class=\"a-wig\"><path d=\"M184 190 Q172 166 178 150 M194 188 Q188 162 194 144 M204 188 Q206 162 210 146 M214 190 Q224 168 224 152\" stroke=\"#FF8FC0\" stroke-width=\"8\"/></g><path d=\"M176 190 H222 L216 216 H182 Z\" fill=\"#E86AA0\"/></g>\n<g data-p=\"fish\"><g class=\"a-bob\"><path d=\"M152 132 Q170 112 190 132 Q170 152 152 132 Z\" fill=\"#FF9F43\"/><path d=\"M152 132 L138 120 V144 Z\" fill=\"#FF9F43\"/><path d=\"M164 121 V143\" stroke=\"#fff\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"129\" r=\"2.500\" fill=\"#3A2E4F\"/></g></g>\n<g data-p=\"turtle\"><g class=\"a-look\"><path d=\"M150 62 L132 84 M196 62 L214 84\" stroke-width=\"9\"/><ellipse cx=\"174\" cy=\"52\" rx=\"34\" ry=\"20\" fill=\"#7FB77E\"/><path d=\"M156 46 L168 58 L182 46 L194 56\" stroke=\"#4F8A58\"/><circle cx=\"218\" cy=\"48\" r=\"10\" fill=\"#B6DDA4\"/><circle cx=\"221\" cy=\"46\" r=\"2\" fill=\"#3A2E4F\"/></g></g>",
+   "en": {
+    "n": "Coral reef",
+    "w": "1842 · tropical seas",
+    "who": "described by Charles Darwin",
+    "i": "It looks like a garden, but it is a city built by tiny animals! Corals are small creatures that make themselves houses of stone. Charles Darwin wrote a book about coral reefs in 1842 and worked out how their rings grow in the middle of the ocean.",
+    "m": [
+     [
+      "🪨",
+      "limestone",
+      "Corals take it from sea water and build their skeletons with it, a bit like we build with bricks."
+     ],
+     [
+      "🌞",
+      "sunlight",
+      "Tiny algae live inside the corals. They catch sunlight and share their food."
+     ],
+     [
+      "🌡️",
+      "warm, clean water",
+      "Corals like it warm, but not too hot, and very clean."
+     ]
+    ],
+    "s": [
+     [
+      "One little coral settles on a rock and builds itself a stone cup.",
+      "brain"
+     ],
+     [
+      "New corals grow next to it, and after many years there are branches and fans.",
+      "branch fan"
+     ],
+     [
+      "Sea anemones move in.",
+      "anemone"
+     ],
+     [
+      "And then fish and turtles arrive. The city is alive!",
+      "fish turtle"
+     ]
+    ],
+    "p": {
+     "fan": [
+      "Sea fan",
+      "It grows across the current and catches tiny food with its net. It is a coral too!"
+     ],
+     "branch": [
+      "Branching coral",
+      "It grows only a few centimetres a year, so a big reef may be thousands of years old. We never break or take corals."
+     ],
+     "brain": [
+      "Brain coral",
+      "It looks like a brain, but it cannot think! It is hundreds of tiny animals living side by side."
+     ],
+     "anemone": [
+      "Anemone",
+      "It looks like a flower, but it is an animal. Its arms can sting."
+     ],
+     "fish": [
+      "Clownfish",
+      "The anemone does not sting the clownfish, because the fish is covered in special slime. They help each other!"
+     ],
+     "turtle": [
+      "Sea turtle",
+      "Turtles have lungs, so they come up for air. They sometimes mistake plastic bags for food, so let us keep rubbish out of the sea!"
+     ]
+    },
+    "q": [
+     "What is a coral?",
+     "a tiny animal",
+     "a stone from space",
+     "a kind of sweet",
+     "Each coral is a little animal, and together they build huge reefs out of limestone."
+    ]
+   },
+   "pl": {
+    "n": "Rafa koralowa",
+    "w": "1842 · ciepłe morza",
+    "who": "opisał ją Karol Darwin",
+    "i": "Wygląda jak ogród, a to miasto, które zbudowały malutkie zwierzęta! Koralowce robią sobie domki z kamienia. Karol Darwin napisał w 1842 roku książkę o rafach i wyjaśnił, jak na środku oceanu rosną ich wielkie pierścienie.",
+    "m": [
+     [
+      "🪨",
+      "wapień",
+      "Koralowce biorą go z morskiej wody i budują z niego szkielety, trochę jak my z cegieł."
+     ],
+     [
+      "🌞",
+      "światło słońca",
+      "W koralowcach mieszkają maleńkie glony. Łapią światło i dzielą się jedzeniem."
+     ],
+     [
+      "🌡️",
+      "ciepła, czysta woda",
+      "Koralowce lubią, kiedy jest ciepło, ale nie za gorąco, i bardzo czysto."
+     ]
+    ],
+    "s": [
+     [
+      "Jeden mały koralowiec osiada na skale i buduje sobie kamienny kubeczek.",
+      "brain"
+     ],
+     [
+      "Obok wyrastają następne, a po wielu latach są już gałązki i wachlarze.",
+      "branch fan"
+     ],
+     [
+      "Wprowadzają się ukwiały.",
+      "anemone"
+     ],
+     [
+      "A potem przypływają ryby i żółwie. Miasto żyje!",
+      "fish turtle"
+     ]
+    ],
+    "p": {
+     "fan": [
+      "Morski wachlarz",
+      "Ustawia się w poprzek prądu i siateczką łapie drobne jedzenie. To też koralowiec!"
+     ],
+     "branch": [
+      "Koralowiec gałęzisty",
+      "Rośnie tylko kilka centymetrów rocznie, więc duża rafa może mieć tysiące lat. Koralowców nigdy nie łamiemy ani nie zabieramy."
+     ],
+     "brain": [
+      "Koralowiec mózgowy",
+      "Wygląda jak mózg, ale nie umie myśleć! To setki malutkich zwierząt, które mieszkają obok siebie."
+     ],
+     "anemone": [
+      "Ukwiał",
+      "Wygląda jak kwiat, a jest zwierzęciem. Jego ramiona potrafią parzyć."
+     ],
+     "fish": [
+      "Błazenek",
+      "Ukwiał nie parzy błazenka, bo rybkę chroni specjalny śluz. Pomagają sobie nawzajem!"
+     ],
+     "turtle": [
+      "Żółw morski",
+      "Żółwie mają płuca, więc wypływają po powietrze. Czasem mylą foliowe torebki z jedzeniem, dlatego nie wyrzucamy śmieci do morza!"
+     ]
+    },
+    "q": [
+     "Czym jest koralowiec?",
+     "malutkim zwierzęciem",
+     "kamieniem z kosmosu",
+     "rodzajem cukierka",
+     "Każdy koralowiec to małe zwierzątko, a razem budują z wapienia ogromne rafy."
+    ]
+   }
   }
  ],
  "figs": {
@@ -5100,6 +6012,26 @@
     "newton",
     1696
    ]
+  ],
+  "sport": [
+   [
+    "hippocrates",
+    -400
+   ],
+   [
+    "galen",
+    170
+   ]
+  ],
+  "ocean": [
+   [
+    "aristotle",
+    -340
+   ],
+   [
+    "leonardo",
+    1500
+   ]
   ]
  },
  "newIds": [
@@ -5109,6 +6041,8 @@
   "tech",
   "econ",
   "feelings",
+  "sport",
+  "ocean",
   "lever",
   "magnet",
   "prism",
@@ -5130,6 +6064,12 @@
   "banknote",
   "piggybank",
   "market",
-  "card"
+  "card",
+  "football",
+  "bicycle",
+  "basketball",
+  "submarine",
+  "divinghelmet",
+  "coralreef"
  ]
 }
