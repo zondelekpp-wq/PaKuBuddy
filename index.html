@@ -282,7 +282,7 @@ button:active{transform:scale(.93)}
 .shadow{transform-box:fill-box;transform-origin:center;animation:shad 3.4s ease-in-out infinite}
 @keyframes shad{0%,100%{transform:scaleX(1)}50%{transform:scaleX(1.04)}}
 #av.talk .bodyg,#av2.talk .bodyg,#av3.talk .bodyg,#av4.talk .bodyg{animation:talkb .9s ease-in-out infinite !important}
-@keyframes talkb{0%,100%{transform:rotate(0) translateY(0)}30%{transform:rotate(-1.6deg) translateY(-3px)}70%{transform:rotate(1.4deg) translateY(-2px)}}
+@keyframes talkb{0%,100%{transform:rotate(0) translateY(0)}30%{transform:rotate(-1deg) scale(1.006,1.012)}70%{transform:rotate(.9deg) scale(1.004,1.008)}}
 .mouthO{opacity:0;transform-box:fill-box;transform-origin:center}
 .talk .mouthO{animation:mouth .26s ease-in-out infinite alternate}
 @keyframes mouth{from{opacity:0;transform:scaleY(.3)}to{opacity:1;transform:scaleY(1.05)}}
@@ -829,7 +829,7 @@ button:active{transform:scale(.93)}
 #sdec{position:absolute;inset:0;z-index:0;border-radius:inherit;overflow:hidden;pointer-events:none}
 #sdec .sg{position:absolute;left:0;top:0;width:100%;height:auto;filter:drop-shadow(0 4px 3px rgba(90,60,30,.25))}
 #sdec .sd{position:absolute;pointer-events:auto;padding:0;background:none;box-shadow:none;border:0;filter:drop-shadow(0 5px 4px rgba(90,60,30,.25))}#sdec .sd img{display:block;height:100%;width:auto;pointer-events:none}
-#sdec .s_big{left:1%;bottom:15%;height:52%}#sdec .k_val1{height:48%}#sdec .s_big.k_hal1{height:31%}#sdec .s_big.k_spr1,#sdec .s_big.k_aut1{height:36%}#sdec .s_big.k_sum1{height:38%}#sdec .s_by{left:25%;bottom:12%;height:17%}#sdec .s_rt{right:3%;bottom:14%;height:25%}#sdec .s_lf{left:3%;bottom:14%;height:27%}#sdec .sd.k_spr2{height:44%}
+#sdec .s_big{left:1%;bottom:calc(var(--fl,80px) + 3%);height:52%}#sdec .k_val1{height:48%}#sdec .s_big.k_hal1{height:31%}#sdec .s_big.k_spr1,#sdec .s_big.k_aut1{height:36%}#sdec .s_big.k_sum1{height:38%}#sdec .s_by{left:25%;bottom:calc(var(--fl,80px) + .5%);height:17%}#sdec .s_rt{right:3%;bottom:calc(var(--fl,80px) + 2%);height:25%}#sdec .s_lf{left:3%;bottom:calc(var(--fl,80px) + 2%);height:27%}#sdec .sd.k_spr2{height:44%}
 .avpanel.deco .avname{background:rgba(255,255,255,.88);border-radius:16px;padding:0 14px;width:fit-content;max-width:60%;margin:0 auto;line-height:1.25}
 @media (max-height:520px) and (orientation:landscape){.avpanel.deco .avname{font-size:16px;top:4px}}
 #sdec .sp{position:absolute;top:-6%;height:auto;opacity:.85;animation:seaFall 11s linear infinite}
@@ -840,9 +840,9 @@ button:active{transform:scale(.93)}
 #rback{position:absolute;inset:0;z-index:0;border-radius:inherit;overflow:hidden;pointer-events:none}
 #rback .rs{position:absolute;pointer-events:auto;padding:0;background:none;box-shadow:none;border:0;filter:drop-shadow(0 6px 5px rgba(90,60,30,.22));transition:transform .2s}
 #rback .rs:active{transform:scale(.96)}#rback .rs img{display:block;width:100%;height:auto;pointer-events:none}
-#rback .r_bed{left:2%;bottom:13%;width:min(38%,300px)}#rback .r_tub{left:1%;bottom:13%;width:min(44%,330px)}#rback .r_table{left:1%;bottom:13%;width:min(42%,320px)}#rback .r_chair{left:2%;bottom:13%;width:min(34%,250px)}
+#rback .r_bed{left:2%;bottom:calc(var(--fl,80px) + 1.5%);width:min(38%,300px)}#rback .r_tub{left:1%;bottom:calc(var(--fl,80px) + 1.5%);width:min(44%,330px)}#rback .r_table{left:1%;bottom:calc(var(--fl,80px) + 1.5%);width:min(42%,320px)}#rback .r_chair{left:2%;bottom:calc(var(--fl,80px) + 1.5%);width:min(34%,250px)}
 .avpanel.inpose #rback .rs{display:none}
-#avp4 #av4{position:relative;z-index:1;pointer-events:none;padding:44px 10px 84px !important}
+#avp4 #av4{position:relative;z-index:1;pointer-events:none;padding:44px 10px 56px !important}
 #avp4 #av4 svg{pointer-events:none}#avp4 #av4 svg *{pointer-events:auto}
 #avp4 #scene4{z-index:2}#avp4 .avname,#avp4 #wake{z-index:5}#avp4 .fxpop,#avp4 .spark,#avp4 .praise{z-index:6}
 #avp4 #av4 .sleeper{animation:slp 3.6s ease-in-out infinite;transform-box:view-box}@keyframes slp{50%{translate:0 2px}}
@@ -861,11 +861,11 @@ button:active{transform:scale(.93)}
 .wcdoor.open{transform:perspective(900px) rotateY(-100deg)}@keyframes wcIn{from{transform:perspective(900px) rotateY(-100deg)}to{transform:none}}
 .ftray i .pt-ic{height:1.2em}
 @media (max-width:760px) and (orientation:portrait){
- #home .avpanel{flex-basis:39vh}#home .avpanel svg{max-height:none !important}#avp4 #av4{padding:26px 6px 50px !important}
+ #home .avpanel{flex-basis:39vh}#home .avpanel svg{max-height:none !important}#avp4 #av4{padding:26px 6px 34px !important}
  #rooms4{gap:4px;left:4px;right:4px;bottom:5px}#rooms4 button{height:40px;min-width:38px;padding:2px 6px;border-radius:14px;font-size:20px;gap:3px;box-shadow:0 2px 0 #E0D2F7}#rooms4 button b{font-size:12px;max-width:62px}#rooms4 button.on{box-shadow:0 0 0 2px #FF8FB8}
  #avp4 #furn .fu{font-size:calc(27px*var(--fs,1))}#avp4 #furn .fx{width:24px;height:24px;font-size:11px}.wcdoor b{font-size:18px;margin-top:24%}
 }
-@media (max-height:520px) and (orientation:landscape){#avp4 #wake{font-size:14px;padding:6px 14px;bottom:6px !important}#avp4 #av4{padding:24px 4px 42px !important}#home .avpanel{flex:0 0 46%}#rooms4{gap:3px;bottom:4px}#rooms4 button{height:34px;min-width:34px;padding:2px 5px;font-size:17px;border-radius:12px}#rooms4 button b{font-size:11px;max-width:54px}#avp4 #furn .fu{font-size:calc(22px*var(--fs,1))}}
+@media (max-height:520px) and (orientation:landscape){#avp4 #wake{font-size:14px;padding:6px 14px;bottom:6px !important}#avp4 #av4{padding:24px 4px 28px !important}#home .avpanel{flex:0 0 46%}#rooms4{gap:3px;bottom:4px}#rooms4 button{height:34px;min-width:34px;padding:2px 5px;font-size:17px;border-radius:12px}#rooms4 button b{font-size:11px;max-width:54px}#avp4 #furn .fu{font-size:calc(22px*var(--fs,1))}}
 </style>
 </head>
 <body>
@@ -2513,7 +2513,10 @@ function drawHome(){
   $('acts4').querySelectorAll('.act').forEach(bt=>bt.onclick=()=>doAct(bt.dataset.a));
   $('whyBtn').classList.toggle('hidden',!lastAct);
 }
-function drawAv4(){const P=pose?poseSvg():'';$('av4').innerHTML=P||render(S.creature,S.built,OPT({mood:night?'asleep':moodNow()}));$('avp4').classList.toggle('inpose',!!P);$('avp4').classList.toggle('asleep',!!night);}
+/* the floor line: where the soles are. Everything that stands in the room is placed a little behind it */
+function floorLine(){const p=$('avp4'),e=$('av4').querySelector('.shadow');if(!p||!e)return;const a=p.getBoundingClientRect(),b=e.getBoundingClientRect();if(a.height>50&&b.width)p.style.setProperty('--fl',Math.max(20,Math.round((a.bottom-(b.top+b.height/2))/(a.height/p.offsetHeight)))+'px');}
+window.addEventListener('resize',()=>setTimeout(floorLine,120));
+function drawAv4(){const P=pose?poseSvg():'';$('av4').innerHTML=P||render(S.creature,S.built,OPT({mood:night?'asleep':moodNow()}));$('avp4').classList.toggle('inpose',!!P);$('avp4').classList.toggle('asleep',!!night);floorLine();}
 function fx(e,n=1){const p=$('avp4');for(let i=0;i<n;i++){const s=document.createElement('span');s.className='fxpop';s.textContent=e;s.style.left=(n>1?20+Math.random()*60:45)+'%';s.style.top=(n>1?30+Math.random()*50:40)+'%';s.style.animationDelay=(i*0.12)+'s';p.appendChild(s);setTimeout(()=>s.remove(),1800);}}
 function bump(k,v){S.needs[k]=Math.max(15,Math.min(100,S.needs[k]+v));}
 function afterAct(){save();drawHome();drawAv4();}
@@ -5960,7 +5963,10 @@ function drawHome(){
   $('acts4').querySelectorAll('.act').forEach(bt=>bt.onclick=()=>doAct(bt.dataset.a));
   $('whyBtn').classList.toggle('hidden',!lastAct);
 }
-function drawAv4(){const P=pose?poseSvg():'';$('av4').innerHTML=P||render(S.creature,S.built,OPT({mood:night?'asleep':moodNow()}));$('avp4').classList.toggle('inpose',!!P);$('avp4').classList.toggle('asleep',!!night);}
+/* the floor line: where the soles are. Everything that stands in the room is placed a little behind it */
+function floorLine(){const p=$('avp4'),e=$('av4').querySelector('.shadow');if(!p||!e)return;const a=p.getBoundingClientRect(),b=e.getBoundingClientRect();if(a.height>50&&b.width)p.style.setProperty('--fl',Math.max(20,Math.round((a.bottom-(b.top+b.height/2))/(a.height/p.offsetHeight)))+'px');}
+window.addEventListener('resize',()=>setTimeout(floorLine,120));
+function drawAv4(){const P=pose?poseSvg():'';$('av4').innerHTML=P||render(S.creature,S.built,OPT({mood:night?'asleep':moodNow()}));$('avp4').classList.toggle('inpose',!!P);$('avp4').classList.toggle('asleep',!!night);floorLine();}
 function fx(e,n=1){const p=$('avp4');for(let i=0;i<n;i++){const s=document.createElement('span');s.className='fxpop';s.textContent=e;s.style.left=(n>1?20+Math.random()*60:45)+'%';s.style.top=(n>1?30+Math.random()*50:40)+'%';s.style.animationDelay=(i*0.12)+'s';p.appendChild(s);setTimeout(()=>s.remove(),1800);}}
 function bump(k,v){S.needs[k]=Math.max(15,Math.min(100,S.needs[k]+v));}
 function afterAct(){save();drawHome();drawAv4();}
